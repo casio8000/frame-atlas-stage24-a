@@ -1,8 +1,5 @@
 'use strict';
-const SCOPE_PATH = new URL(self.registration.scope).pathname;
-const SCOPE_TOKEN = SCOPE_PATH.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"") || "root";
-const CACHE_PREFIX = "fa3-" + SCOPE_TOKEN + "-";
-const V = CACHE_PREFIX + "v14-25-image-display-fixes-20261202-r02";
+const V="fa3-v14-25-image-display-fixes-20261202-r02";
 const SHELL=[
   "./",
   "index.html",
@@ -75,7 +72,7 @@ const COHORT=new Set(["assets/shootcase-evidence-v14.16.js","assets/location-res
 const shellUrl=f=>new URL(f,self.registration.scope).href;
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL.map(f=>new Request(shellUrl(f),{cache:'reload'}))))));
 // Do not take control of documents still open under the older release.
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(CACHE_PREFIX)&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('fa3-')&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
  const u=new URL(e.request.url),scope=new URL(self.registration.scope);
  if(e.request.method!=='GET'||u.origin!==scope.origin||!u.pathname.startsWith(scope.pathname))return;

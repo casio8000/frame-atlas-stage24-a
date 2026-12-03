@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+results/
+edge-profile/
+local-migration/
+server-logs/
+*.log
+*.jsonl
+*.backup.json
+*.backup-*.json
+*-backup-*.json
+*.user-data
+.DS_Store
+Thumbs.db
