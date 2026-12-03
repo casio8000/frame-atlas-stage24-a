@@ -272,19 +272,3 @@ html body .shell #caseResults .case .copy {
     width: 100%;
   }
 }
-
-.fa-photo-display-status {
-  margin: 0.6rem 0 0;
-  color: #64706a;
-  font-size: 0.82rem;
-  line-height: 1.5;
-}
-.photo-image-retry {
-  min-height: 40px;
-  padding: 0.45rem 0.75rem;
-  border: 1px solid currentColor;
-  border-radius: 0.65rem;
-  background: transparent;
-  color: inherit;
-  cursor: pointer;
-}

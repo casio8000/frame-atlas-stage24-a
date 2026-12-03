@@ -119,11 +119,9 @@
     return region==='metro' ? metro : !metro;
   }
   function rankPlaces(places, criteria, references, taxonomy, limit){
-    const keywordTokens = [...new Set(tokens(criteria && criteria.query || ''))];
-    const requireAllKeywords = keywordTokens.length > 1;
     const rows=asArray(places).filter(Boolean).filter(p=>regionMatches(p,criteria && criteria.region)).map((place,index)=>({
       place,index,match:scorePlace(place,criteria,references,taxonomy)
-    })).filter(x=>x.match.score>0 && (!requireAllKeywords || keywordTokens.every(word=>x.match.matchedKeywords.includes(word))));
+    })).filter(x=>x.match.score>0);
     rows.sort((a,b)=>b.match.score-a.match.score || b.match.matchedCount-a.match.matchedCount || (Number(b.place.photoPotentialScore)||0)-(Number(a.place.photoPotentialScore)||0) || a.index-b.index);
     return rows.slice(0,Math.max(1,Math.min(50,Number(limit)||12)));
   }

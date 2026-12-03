@@ -1,0 +1,13 @@
+{
+  "build": "R09.14.9",
+  "cacheKey": "fa3-v14-25-20261202-card-return-02-r01",
+  "status": "GITHUB_REPLACEMENT_PACKAGE_PREPARED_NOT_DEPLOYED",
+  "programBuildId": "v14.25-20261202-card-return-02",
+  "serviceWorkerCacheKey": "fa3-v14-25-20261202-card-return-02-r01",
+  "version": "v14.25",
+  "buildDate": "2026-12-02",
+  "sourceWorkspace": "APP_COMPLETENESS_DEV_20261201",
+  "sourceArchiveSha256": "600129632039CC49F8F35599C7D8EDC18BD4079DDE7228264036A01BA543A48F",
+  "releaseName": "APP_COMPLETENESS_DEV_20261201 source · card-return-02 · public replacement package",
+  "releaseNotes": "Prepared 2026-12-03 from the supplied APP_COMPLETENESS_DEV_20261201 working-copy archive. Runtime assets are taken from that archive, not from github-public-candidate.zip. Public-copy-only privacy cleanup removed 18 personal mobile numbers (28 occurrences) and 5 personal-provider email addresses (6 occurrences). Service-worker cache namespace was advanced to ensure the replaced GitHub Pages build is fetched. No GitHub upload or live deployment was performed."
+}
