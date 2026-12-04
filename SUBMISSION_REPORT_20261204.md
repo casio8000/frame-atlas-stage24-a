@@ -80,3 +80,23 @@
 ### R02 verification boundaries
 - Source/schema, record counts, JavaScript syntax, and static map-bound composition are checked in `VALIDATION_REPORT_20261204_R02.json`.
 - No live Edge/Kakao visual verification or physical iPhone Safari verification was performed. The change is prepared for review and is not published to GitHub Pages or Cloudflare.
+
+
+## R03 targeted correction — home reference count (2026-12-04)
+
+### Confirmed live discrepancy
+- The open Stage24-A deployment reported build `v14.25-20261204-ram-photo-jeju-map-r02` and cache `fa3-v14-25-20261204-ram-photo-jeju-map-r02`.
+- Its home link displayed `촬영 사례 92건 · 장소 참고 0건`.
+- The separate archive page states that the location-reference list contains 179 records. The R02 JSON metadata also says `totalRecords: 179`, and the loaded `FRAME_ATLAS_SHOOT_LOCATION_REFERENCES` array contains 179 rows.
+
+### Root cause and correction
+- `index.html` attempted to read `window.FRAME_ATLAS_SHOOT_LOCATION_REFERENCE_META.totalRecords`, but the main page does not load or define that metadata object. It does load `assets/shoot-location-references.js`, which defines the 179-row array.
+- R03 adds `homeShootLocationReferenceCount()`: it uses the loaded reference-array length as the source of truth and only falls back to metadata if the array is unavailable.
+- The home link now derives the location-reference count from that helper. No reference rows or IDs were changed.
+
+### Scope and status
+- This is a one-defect display correction only. Place data, reference data, ShootCase data, map coordinates, personal-data storage, and all image assets are unchanged from R02.
+- Build: `v14.25-20261204-r03-home-reference-count-fix`; Service Worker cache: `fa3-v14-25-20261204-r03-home-reference-count-fix`.
+- Static verification is recorded in `VALIDATION_REPORT_20261204_R03.json`.
+- The R03 package is a separate review candidate. No GitHub push, Pages deployment, Cloudflare deployment, live Edge retest, or physical iPhone Safari test was performed.
+- Open items remain: RAM STUDIO thumbnail endpoint/app rendering is unverified; Jeju first-frame visual display is not yet confirmed in a real browser; full functional completeness and PC/iPhone personal-data backup/restore audit remain pending.

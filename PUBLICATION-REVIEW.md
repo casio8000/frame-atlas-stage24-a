@@ -78,3 +78,15 @@ A limited repair was applied to five catalog representative-image rows, nine loc
 - RAM STUDIO (`fa3-new-269` / `R-PL-028`) now points to a YouTube Open Graph thumbnail from a place-promotional video whose title/description identify the Paju studio and street address. The asset is classified only as a place-reference thumbnail, **not** an actual MV still. The image endpoint response/app render and reuse rights are unverified.
 - Nationwide initial bounds are the union of all valid national distribution catalog coordinates and currently visible pins (637 catalog records; 25 Jeju region records). Minimum zoom-out is 5.5; nationwide fit cap is 6.6; existing bottom-right +/- controls remain. Coordinate ledger and location IDs are unchanged.
 - Static checks are recorded in `VALIDATION_REPORT_20261204_R02.json`. Edge/iPhone visual checks, GitHub Pages deployment and Cloudflare deployment remain NOT RUN.
+
+
+## 2026-12-04 R03 — home location-reference count correction
+
+- Current observed Stage24-A/R02 home shortcut displayed 92 actual cases and 0 location references.
+- The archive page and the reference JSON/JS source contain 179 location-reference records.
+- Root cause: the home page read a metadata global not loaded by `index.html`, even though the 179-row reference array was loaded.
+- R03 reads the actual array length first and uses metadata only as a fallback.
+- Candidate build: `v14.25-20261204-r03-home-reference-count-fix`; Service Worker cache: `fa3-v14-25-20261204-r03-home-reference-count-fix`.
+- This is a local package correction only. Do not treat it as published or visually verified until a browser opens the R03 build.
+- Next priority: run the functional completeness audit against the R03 candidate (home, catalog/search/filter, map, detail, favorites, projects, ShootCase archive, Editorial, Rental, More, and backup/restore). Then prioritize mobile UI improvements and PC/iPhone backup-restore validation. Keep v14.09 as the official baseline and preserve existing user data.
+- Open issues: RAM STUDIO actual endpoint/rendering, Jeju real-browser first-frame verification, and the cross-device backup/restore test remain outstanding.

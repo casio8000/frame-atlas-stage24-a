@@ -1,13 +1,13 @@
 {
-  "build": "R09.14.9",
-  "cacheKey": "fa3-v14-25-20261204-ram-photo-jeju-map-r02",
-  "status": "GITHUB_SUBMISSION_READY_NOT_PUBLISHED",
-  "programBuildId": "v14.25-20261204-ram-photo-jeju-map-r02",
-  "serviceWorkerCacheKey": "fa3-v14-25-20261204-ram-photo-jeju-map-r02",
+  "build": "v14.25-20261204-r03-home-reference-count-fix",
+  "cacheKey": "fa3-v14-25-20261204-r03-home-reference-count-fix",
+  "status": "REVIEW_CANDIDATE_NOT_PUBLISHED",
+  "programBuildId": "v14.25-20261204-r03-home-reference-count-fix",
+  "serviceWorkerCacheKey": "fa3-v14-25-20261204-r03-home-reference-count-fix",
   "version": "v14.25",
   "buildDate": "2026-12-04",
   "sourceWorkspace": "APP_COMPLETENESS_DEV_20261201",
   "sourceArchiveSha256": "600129632039CC49F8F35599C7D8EDC18BD4079DDE7228264036A01BA543A48F",
-  "releaseName": "FRAME ATLAS v14.25 · RAM STUDIO image recovery + nationwide Jeju initial viewport R02",
-  "releaseNotes": "R02 targeted correction on the R01 submission package. RAM STUDIO (fa3-new-269 / R-PL-028) now uses a 1280x720 YouTube Open Graph thumbnail from a promotional video whose title and description identify Paju RAM STUDIO and its address; it is explicitly classified as a place-reference thumbnail, not a music-video still. The previous hk-ai.kr/_astro image URL was replaced because its source page/image host could not be fetched during this check. Nationwide map viewport bounds now include all valid national distribution catalog coordinates (including Jeju regional centers) in addition to currently visible exact-address pins; map minimum zoom-out was lowered to 5.5 and the initial national fit cap set to 6.6. IDs/data counts and coordinate ledger are preserved. Static source validation only; direct image endpoint rendering, Windows Edge visual QA, physical iPhone Safari test, GitHub upload/Pages deployment, and Cloudflare deployment were not performed. Image reuse rights remain unconfirmed."
+  "releaseName": "FRAME ATLAS v14.25 · home location-reference count correction R03",
+  "releaseNotes": "R03 is a targeted display correction based on the Stage24-A/R02 live discrepancy. The home shortcut previously read a metadata global that index.html never defines; the main page does load the 179-row location-reference array. R03 uses the loaded array length first and metadata as fallback. All catalog/reference/case/map/image data is preserved from R02. No GitHub Pages or Cloudflare deployment, Edge retest, or physical iPhone Safari test was performed."
 }

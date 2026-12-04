@@ -1,16 +1,23 @@
-# FRAME ATLAS 3.0 — GitHub Pages 제출용 통합 수정본
+# FRAME ATLAS 3.0 — R03 home reference-count correction
 
-- 통합 빌드: `v14.25-20261204-ram-photo-jeju-map-r02`
-- Service Worker cache: `fa3-v14-25-20261204-ram-photo-jeju-map-r02`
-- 상태: 제출용 파일 준비 완료 · GitHub 미게시 · 배포 미실시
-- 기반: 2026-12-03 장소 이미지·제주 전국지도 수정 후보
-- 반영: 기존 R01 내용 + 람스튜디오 장소 참고사진 후보 연결, 전국 지도 초기 범위에 제주 좌표 포함 및 초기 줌아웃 보정(R02)
-- 보존: 장소 637개, 기존 Place ID, 장소 참고목록 179개/Reference ID, 실제촬영사례 92건/ShootCase ID, 기존 지도 좌표 파일
+- Active candidate build: `v14.25-20261204-r03-home-reference-count-fix`
+- Service Worker cache: `fa3-v14-25-20261204-r03-home-reference-count-fix`
+- Base: Stage24-A/R02 candidate `v14.25-20261204-ram-photo-jeju-map-r02`
+- Status: separate review package · not deployed by this task
+- Targeted change: home-page location-reference count now derives from the loaded `FRAME_ATLAS_SHOOT_LOCATION_REFERENCES` array (179 rows), with metadata fallback only if the array is unavailable.
 
-## 게시 전 안내
+## Preserved data
 
-이 ZIP은 기존 GitHub Pages 웹 루트에 반영하기 위한 별도 제출 후보입니다. 기존 저장소나 사용자 PC의 원본 파일을 자동으로 덮어쓰지 않습니다. GitHub 업로드·커밋·배포는 수행되지 않았습니다. 게시 전 `SUBMISSION_REPORT_20261204.md`의 미검증 항목을 확인하세요.
+- Catalog places: 637
+- Location-reference records: 179
+- Actual ShootCase records: 92
+- Place IDs, reference IDs, ShootCase IDs, map coordinate ledger, image assets, and personal data structures are unchanged from R02.
 
-R02 추가사항: 람스튜디오 대표사진은 장소 홍보영상의 1280×720 썸네일 후보이며 실제 뮤직비디오 촬영컷이 아닙니다. 원격 이미지 엔드포인트 직접 응답과 앱 렌더링은 확인되지 않았습니다. 전국 지도는 카탈로그 전체 좌표와 현재 표시 핀의 합집합으로 초기 범위를 계산하고 최소 줌아웃을 5.5로 낮췄습니다.
+## Remaining verification
 
-Windows Edge/iPhone Safari 실제 화면 테스트는 수행하지 않았으며, JAN Beach 이미지 URL은 서명형 CDN 주소로 2026-12-31 만료 예정입니다. 이미지 출처 링크는 이미지 재사용 권리를 의미하지 않습니다.
+- The Stage24-A/R02 deployment previously showed 92 cases / 0 location references on the home shortcut, while the archive stated 179. R03 corrects the source expression; the R03 screen still needs a real browser render check after the candidate is opened.
+- RAM STUDIO's current thumbnail endpoint and app rendering remain unverified.
+- Jeju map first-frame rendering in Edge and iPhone Safari remains unverified.
+- No GitHub/Cloudflare deployment, Windows Edge retest, physical iPhone Safari test, or personal-data migration was performed.
+
+See `SUBMISSION_REPORT_20261204.md`, `PUBLICATION-REVIEW.md`, and `VALIDATION_REPORT_20261204_R03.json`.

@@ -1,5 +1,5 @@
 'use strict';
-const V="fa3-v14-25-20261204-ram-photo-jeju-map-r02";
+const V="fa3-v14-25-20261204-r03-home-reference-count-fix";
 const SHELL=[
   "./",
   "index.html",
