@@ -2,8 +2,8 @@
 
 이 패키지는 사용자가 제공한 `APP_COMPLETENESS_DEV_20261201` 작업본에서 웹앱 게시에 필요한 파일만 추려 만든 단일 교체 후보입니다.
 
-- 앱 빌드 표기: `v14.25-20261202-card-return-02`
-- 서비스워커 캐시: `fa3-v14-25-20261202-card-return-02-r01`
+- 앱 빌드 표기: `v14.25-20261203-targeted-images-jeju-r01`
+- 서비스워커 캐시: `fa3-v14-25-20261203-targeted-images-jeju-r01`
 - 게시 대상: 기존 GitHub Pages 저장소의 웹 루트
 - 서버 설치나 npm 패키지 설치는 필요하지 않은 정적 웹앱입니다.
 
@@ -15,3 +15,8 @@
 4. 게시 후 Edge에서 강력 새로고침하고 앱 빌드 표기와 주요 기능을 확인합니다.
 
 이 ZIP은 게시 준비물입니다. GitHub 저장소에 업로드하거나 Pages를 실제 배포한 결과물은 아닙니다.
+
+
+## 2026-12-03 targeted image/map repair
+
+See `REPAIR_SCOPE_REPORT_20261203.md` for the exact scope, provenance notes, preservation checks, and verification limits. This package is prepared for manual review and has not been deployed to GitHub Pages.

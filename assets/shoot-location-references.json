@@ -598,7 +598,8 @@
       "sourceType": "OFFICIAL_DESTINATION_GUIDE",
       "sourceUrls": [
         "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=191910",
-        "https://muse.cat/arcade/llrgh7vin4d8zx5"
+        "https://muse.cat/arcade/llrgh7vin4d8zx5",
+        "https://musecat.app/arcades/llrgh7vin4d8zx5"
       ],
       "evidenceLocator": "p.22",
       "evidenceSummary": "촬영지 명칭은 공개 근거에서 확인되나 현재 637개 런타임 Place의 name/en/aliases 정확 일치 없음. placeId=null / catalogLinkStatus=not-in-catalog로 유지; 유사 이름·주소 추정으로 ID 연결하지 않음. | KTO 안내서가 작품·장소 연결을 기재; 컷별 카메라 포인트·촬영 크레딧은 제한적.",
@@ -611,16 +612,38 @@
       "actualShootEvidenceStatus": "OFFICIAL_KTO_GUIDE_LINKED",
       "verificationLimit": "KTO 안내서의 작품-장소 관계를 확인했으나, 개별 컷의 정확한 지점·현행 운영·촬영 허가·사진 권리는 별도 확인.",
       "baseline18Match": "NO_EXACT_MATCH",
-      "referenceImageUrl": "https://db.muse.cat/api/files/j0i2rhjrf3g2lnz/cn4thwxgzq5112j/1geOibOXn3T_c9Pd3hU1aT.jpeg?thumb=0x840",
+      "referenceImageUrl": "https://musecat.app/api/arcades/llrgh7vin4d8zx5/photos/file?id=iyp3zl6uehge7mk&thumb=680x0",
       "referenceImageSourceUrl": "https://muse.cat/arcade/llrgh7vin4d8zx5",
       "referenceImageType": "PLACE_REFERENCE_IMAGE",
       "referenceImageAssetIds": [
-        "ASSET-r03-kto-06"
+        "ASSET-r03-kto-06",
+        "ASSET-ZZANG-GURI-MUSECAT-FALLBACK"
       ],
-      "referenceImageAuditStatus": "VENUE_NAME_AND_IMAGE_VISUALLY_REVIEWED",
-      "referenceImageCheckedAt": "2026-11-15",
-      "referenceImageAuditNote": "장소 참고사진이며 촬영컷·실제 촬영 지점의 증거가 아니다. 사례 ID만으로 연결하지 않고 이미지 자산의 placeName을 장소 레코드와 대조했다. 이미지 원본 페이지는 출처 링크에서 확인할 수 있다.",
-      "rightsStatus": "장소 참고 이미지. 원본 출처 링크 제공; 이미지 재배포·상업 이용 권리는 이 연결만으로 부여되지 않음."
+      "referenceImageAuditStatus": "SOURCE_PAGE_AND_IMAGE_PREVIEW_REVIEWED; DIRECT_HTTP_NOT_TESTED; APP_RENDER_NOT_TESTED",
+      "referenceImageCheckedAt": "2026-12-03",
+      "referenceImageAuditNote": "이미지 검색 미리보기와 출처 페이지를 대조한 후보. 직접 HTTP 응답·실제 앱 카드 표시·사진 재사용 권리는 이번 환경에서 확인하지 않음. 장소 참고사진이며 실제 촬영컷이 아님.",
+      "rightsStatus": "커뮤니티 매장 사진 링크. 재사용·상업 이용 권리 미확인.",
+      "referenceImageCaption": "짱오락실 구리돌다리점 매장 참고사진 · 실제 촬영컷 아님",
+      "referenceImageAssets": [
+        {
+          "assetId": "ASSET-r03-kto-06",
+          "url": "https://musecat.app/api/arcades/llrgh7vin4d8zx5/photos/file?id=iyp3zl6uehge7mk&thumb=680x0",
+          "sourcePageUrl": "https://muse.cat/arcade/llrgh7vin4d8zx5",
+          "type": "PLACE_REFERENCE_IMAGE",
+          "caption": "짱오락실 구리돌다리점 매장 참고사진 · 실제 촬영컷 아님",
+          "rightsStatus": "커뮤니티 매장 사진 링크. 재사용·상업 이용 권리 미확인.",
+          "auditStatus": "SOURCE_PAGE_AND_IMAGE_PREVIEW_REVIEWED; DIRECT_HTTP_NOT_TESTED; APP_RENDER_NOT_TESTED"
+        },
+        {
+          "assetId": "ASSET-ZZANG-GURI-MUSECAT-FALLBACK",
+          "url": "https://db.muse.cat/api/files/j0i2rhjrf3g2lnz/cn4thwxgzq5112j/1geOibOXn3T_c9Pd3hU1aT.jpeg?thumb=0x840",
+          "sourcePageUrl": "https://muse.cat/arcade/llrgh7vin4d8zx5",
+          "type": "PLACE_REFERENCE_IMAGE",
+          "caption": "짱오락실 구리돌다리점 매장 사진 대체 후보",
+          "rightsStatus": "재사용·상업 이용 권리 미확인",
+          "auditStatus": "FALLBACK_URL_NOT_HTTP_TESTED"
+        }
+      ]
     },
     {
       "refId": "R03-KTO-2829-178b68",
@@ -712,7 +735,8 @@
       "sourceType": "OFFICIAL_DESTINATION_GUIDE",
       "sourceUrls": [
         "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=191910",
-        "https://www.nhasfarmland.com/new/comm/comm06.php"
+        "https://www.nhasfarmland.com/new/comm/comm06.php",
+        "https://v.daum.net/v/uKJpDh0HJN?f=p"
       ],
       "evidenceLocator": "기존 사례 보강; 안내서 쪽수 재확인",
       "evidenceSummary": "촬영지 명칭은 공개 근거에서 확인되나 현재 637개 런타임 Place의 name/en/aliases 정확 일치 없음. placeId=null / catalogLinkStatus=not-in-catalog로 유지; 유사 이름·주소 추정으로 ID 연결하지 않음. | KTO 안내서가 작품·장소 연결을 기재; 컷별 카메라 포인트·촬영 크레딧은 제한적.",
@@ -725,17 +749,38 @@
       "actualShootEvidenceStatus": "OFFICIAL_KTO_GUIDE_LINKED",
       "verificationLimit": "KTO 안내서의 작품-장소 관계를 확인했으나, 개별 컷의 정확한 지점·현행 운영·촬영 허가·사진 권리는 별도 확인.",
       "baseline18Match": "NO_EXACT_MATCH",
-      "referenceImageUrl": "https://gnews.gg.go.kr/OP_UPDATA/UP_DATA/_FILEZ/201309/20130903191542116371967.jpg",
-      "referenceImageSourceUrl": "https://gnews.gg.go.kr/news/news_detail.do?number=201309021138527055C059&s_code=",
+      "referenceImageUrl": "https://img2.daumcdn.net/thumb/R658x0.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202603%2F14%2Fspeaktravel%2F20260314140003321nbdg.png",
+      "referenceImageSourceUrl": "https://v.daum.net/v/uKJpDh0HJN?f=p",
       "referenceImageType": "PLACE_REFERENCE_IMAGE",
       "referenceImageAssetIds": [
-        "ASSET-R07-ANSEONG-FARMLAND"
+        "ASSET-R07-ANSEONG-FARMLAND",
+        "ASSET-ANSEONG-GNEWS-FALLBACK"
       ],
-      "referenceImageAuditStatus": "SOURCE_PAGE_AND_PLACE_IDENTITY_CONFIRMED; WEB_PREVIEW_REVIEWED; APP_RENDER_NOT_TESTED",
-      "referenceImageCheckedAt": "2026-11-15",
-      "referenceImageAuditNote": "경기도 뉴스 원문에서 안성팜랜드를 명시한 과거 장소 사진. 2013년 자료이므로 현재 조경·시설 상태를 보장하지 않는다. 실제 촬영 컷이나 정확한 카메라 위치의 증거가 아니다.",
-      "referenceImageCaption": "안성팜랜드 목장·초원 장면 참고 (2013년 경기도 뉴스 사진)",
-      "rightsStatus": "경기도 뉴스 원문 사진 링크. 재배포·상업 이용 권리는 별도 확인되지 않았으므로 출처 페이지를 통해 확인한다."
+      "referenceImageAuditStatus": "SOURCE_PAGE_AND_IMAGE_PREVIEW_REVIEWED; DIRECT_HTTP_NOT_TESTED; APP_RENDER_NOT_TESTED",
+      "referenceImageCheckedAt": "2026-12-03",
+      "referenceImageAuditNote": "이미지 검색 미리보기와 출처 페이지를 대조한 후보. 직접 HTTP 응답·실제 앱 카드 표시·사진 재사용 권리는 이번 환경에서 확인하지 않음. 장소 참고사진이며 실제 촬영컷이 아님.",
+      "referenceImageCaption": "안성목장(안성팜랜드) 들판·목장 전경 참고사진 · 실제 촬영컷 아님",
+      "rightsStatus": "언론 보도 이미지 링크. 재사용·상업 이용 권리 미확인.",
+      "referenceImageAssets": [
+        {
+          "assetId": "ASSET-R07-ANSEONG-FARMLAND",
+          "url": "https://img2.daumcdn.net/thumb/R658x0.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202603%2F14%2Fspeaktravel%2F20260314140003321nbdg.png",
+          "sourcePageUrl": "https://v.daum.net/v/uKJpDh0HJN?f=p",
+          "type": "PLACE_REFERENCE_IMAGE",
+          "caption": "안성목장(안성팜랜드) 들판·목장 전경 참고사진 · 실제 촬영컷 아님",
+          "rightsStatus": "언론 보도 이미지 링크. 재사용·상업 이용 권리 미확인.",
+          "auditStatus": "SOURCE_PAGE_AND_IMAGE_PREVIEW_REVIEWED; DIRECT_HTTP_NOT_TESTED; APP_RENDER_NOT_TESTED"
+        },
+        {
+          "assetId": "ASSET-ANSEONG-GNEWS-FALLBACK",
+          "url": "https://gnews.gg.go.kr/OP_UPDATA/UP_DATA/_FILEZ/201309/20130903191542116371967.jpg",
+          "sourcePageUrl": "https://gnews.gg.go.kr/news/news_detail.do?number=201309021138527055C059&s_code=",
+          "type": "PLACE_REFERENCE_IMAGE",
+          "caption": "안성목장 기존 출처 사진 대체 후보",
+          "rightsStatus": "재사용·상업 이용 권리 미확인",
+          "auditStatus": "FALLBACK_URL_NOT_HTTP_TESTED"
+        }
+      ]
     },
     {
       "refId": "R03-KTO-2829-dfb141",
@@ -1817,7 +1862,8 @@
       "sourceType": "OFFICIAL_OPERATOR_ARCHIVE_SHOOT_CREDIT",
       "sourceUrls": [
         "https://plusjun.com/archive-detail.html?cate_no=86&display_group=1&product_no=1575",
-        "https://www.plusjun.com/archive-detail.html?cate_no=86&display_group=1&product_no=1575"
+        "https://www.plusjun.com/archive-detail.html?cate_no=86&display_group=1&product_no=1575",
+        "https://plusjun.com/product/studio-26.html"
       ],
       "evidenceLocator": "원문 Location 크레딧 / 운영자 공식 촬영 아카이브; 상세는 EVIDENCE_INDEX 및 SOURCE_REGISTER 참조",
       "evidenceSummary": "Vogue Korea × Hublot editorial — Lee Hanee. Plusjun operator archive names Layer 26 as shoot venue; photographer Kim Youngjun.",
@@ -1832,17 +1878,28 @@
       "actualShootEvidenceStatus": "OFFICIAL_OPERATOR_ARCHIVE_SHOOT_CREDIT",
       "verificationLimit": "과거 촬영 사실은 현재 대관·촬영 허가·이미지 이용권을 뜻하지 않음.",
       "baseline18Match": "NO_EXACT_MATCH",
-      "referenceImageUrl": "https://static.wixstatic.com/media/fe18dd_cf92bfde3e864a04800cb6cb38069975~mv2.jpg/v1/crop/x_0%2Cy_45%2Cw_1808%2Ch_969/fill/w_804%2Ch_431%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8_26_A.jpg",
-      "referenceImageSourceUrl": "https://www.plusjun.com/product/studio-26.html",
+      "referenceImageUrl": "https://plusjun.com/images/studios/layer26/26_a_01.jpg",
+      "referenceImageSourceUrl": "https://plusjun.com/product/studio-26.html",
       "referenceImageType": "PLACE_REFERENCE_IMAGE",
       "referenceImageAssetIds": [
         "ASSET-R07-LAYER26"
       ],
-      "referenceImageAuditStatus": "OFFICIAL_OPERATOR_PAGE_MATCHED; IMAGE_CDN_PREVIEW_FAILED_IN_RESEARCH; APP_RENDER_NOT_TESTED",
-      "referenceImageCheckedAt": "2026-11-15",
-      "referenceImageAuditNote": "운영사 Plusjun 페이지가 Layer26 Studio A/B 사진과 성수동2가 279-2 주소, 100평 철강공장 리모델링 공간임을 함께 표기한다. 이미지 CDN의 연구용 미리보기 요청은 실패했으므로 실제 앱 표시 여부는 추가 확인이 필요하다.",
-      "referenceImageCaption": "Layer 26 Studio A · 100평 규모 리모델링 스튜디오",
-      "rightsStatus": "운영사 페이지 이미지. 원문 링크 제공; 재배포·상업 이용 권리는 별도 확인되지 않았다."
+      "referenceImageAuditStatus": "SOURCE_PAGE_AND_IMAGE_PREVIEW_REVIEWED; DIRECT_HTTP_NOT_TESTED; APP_RENDER_NOT_TESTED",
+      "referenceImageCheckedAt": "2026-12-03",
+      "referenceImageAuditNote": "이미지 검색 미리보기와 출처 페이지를 대조한 후보. 직접 HTTP 응답·실제 앱 카드 표시·사진 재사용 권리는 이번 환경에서 확인하지 않음. 장소 참고사진이며 실제 촬영컷이 아님.",
+      "referenceImageCaption": "LAYER STUDIOS Layer 26 운영사 공간 사진 · 실제 촬영컷 아님",
+      "rightsStatus": "운영사 페이지 사진. 재사용·상업 이용 권리 미확인.",
+      "referenceImageAssets": [
+        {
+          "assetId": "ASSET-R07-LAYER26",
+          "url": "https://plusjun.com/images/studios/layer26/26_a_01.jpg",
+          "sourcePageUrl": "https://plusjun.com/product/studio-26.html",
+          "type": "PLACE_REFERENCE_IMAGE",
+          "caption": "LAYER STUDIOS Layer 26 운영사 공간 사진 · 실제 촬영컷 아님",
+          "rightsStatus": "운영사 페이지 사진. 재사용·상업 이용 권리 미확인.",
+          "auditStatus": "SOURCE_PAGE_AND_IMAGE_PREVIEW_REVIEWED; DIRECT_HTTP_NOT_TESTED; APP_RENDER_NOT_TESTED"
+        }
+      ]
     },
     {
       "refId": "R03-V05-LAYER20",
@@ -1893,7 +1950,8 @@
       "linkedCaseIds": [],
       "sourceType": "OFFICIAL_OPERATOR_ARCHIVE_SHOOT_CREDIT",
       "sourceUrls": [
-        "https://www.plusjun.com/archive-detail.html?cate_no=86&display_group=1&product_no=1605"
+        "https://www.plusjun.com/archive-detail.html?cate_no=86&display_group=1&product_no=1605",
+        "https://plusjun.com/product/studio-41.html"
       ],
       "evidenceLocator": "원문 Location 크레딧 / 운영자 공식 촬영 아카이브; 상세는 EVIDENCE_INDEX 및 SOURCE_REGISTER 참조",
       "evidenceSummary": "Vogue Korea × Louis Vuitton editorial — Lisa. Plusjun operator archive identifies Layer 41; photographer Jangdukhwa.",
@@ -1908,17 +1966,28 @@
       "actualShootEvidenceStatus": "OFFICIAL_OPERATOR_ARCHIVE_SHOOT_CREDIT",
       "verificationLimit": "과거 촬영 사실은 현재 대관·촬영 허가·이미지 이용권을 뜻하지 않음.",
       "baseline18Match": "NO_EXACT_MATCH",
-      "referenceImageUrl": "https://static.wixstatic.com/media/fe18dd_43761cfdd23a43899668f58f51c83a97~mv2.jpg/v1/crop/x_0%2Cy_45%2Cw_1808%2Ch_969/fill/w_804%2Ch_431%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-41-A.jpg",
-      "referenceImageSourceUrl": "https://www.layer-studios.com/%EB%B3%B5%EC%A0%9C-layer10",
+      "referenceImageUrl": "https://plusjun.com/images/studios/layer41/25_41_3_2.png",
+      "referenceImageSourceUrl": "https://plusjun.com/product/studio-41.html",
       "referenceImageType": "PLACE_REFERENCE_IMAGE",
       "referenceImageAssetIds": [
         "ASSET-R07-LAYER41"
       ],
-      "referenceImageAuditStatus": "OFFICIAL_OPERATOR_PAGE_IMAGE_LABEL_MATCHED; IMAGE_CDN_PREVIEW_FAILED_IN_RESEARCH; APP_RENDER_NOT_TESTED",
-      "referenceImageCheckedAt": "2026-11-15",
-      "referenceImageAuditNote": "운영사 Layer Studios 페이지에서 41번 스튜디오 Part A 사진으로 표시된다. 페이지는 Part A 826㎡·250평·높이 8.5m로 소개한다. 이미지 CDN의 연구용 미리보기 요청은 실패했으므로 실제 앱 표시 확인이 필요하다.",
-      "referenceImageCaption": "Layer 41 Part A · 대형 스튜디오 내부 참고",
-      "rightsStatus": "운영사 공식 이미지. 원문 링크 제공; 이미지 재배포·상업 이용 권리는 별도 확인되지 않았다."
+      "referenceImageAuditStatus": "SOURCE_PAGE_AND_IMAGE_PREVIEW_REVIEWED; DIRECT_HTTP_NOT_TESTED; APP_RENDER_NOT_TESTED",
+      "referenceImageCheckedAt": "2026-12-03",
+      "referenceImageAuditNote": "이미지 검색 미리보기와 출처 페이지를 대조한 후보. 직접 HTTP 응답·실제 앱 카드 표시·사진 재사용 권리는 이번 환경에서 확인하지 않음. 장소 참고사진이며 실제 촬영컷이 아님.",
+      "referenceImageCaption": "LAYER STUDIOS Layer 41 운영사 공간 사진 · 실제 촬영컷 아님",
+      "rightsStatus": "운영사 페이지 사진. 재사용·상업 이용 권리 미확인.",
+      "referenceImageAssets": [
+        {
+          "assetId": "ASSET-R07-LAYER41",
+          "url": "https://plusjun.com/images/studios/layer41/25_41_3_2.png",
+          "sourcePageUrl": "https://plusjun.com/product/studio-41.html",
+          "type": "PLACE_REFERENCE_IMAGE",
+          "caption": "LAYER STUDIOS Layer 41 운영사 공간 사진 · 실제 촬영컷 아님",
+          "rightsStatus": "운영사 페이지 사진. 재사용·상업 이용 권리 미확인.",
+          "auditStatus": "SOURCE_PAGE_AND_IMAGE_PREVIEW_REVIEWED; DIRECT_HTTP_NOT_TESTED; APP_RENDER_NOT_TESTED"
+        }
+      ]
     },
     {
       "refId": "R03-V05-SEOUL-BOHEMIAN-GYEONGHUIGUNG",
@@ -2933,7 +3002,9 @@
         "https://culture.seoul.go.kr/culture/culture/cultureSpace/view.do?facCode=100186&menuNo=200025",
         "https://www.much.go.kr/cooperation/net/sscm.do",
         "https://www.seoulfc.or.kr/LocationInSeoul/LocationManual/NatureCultureFacility/sports.asp",
-        "https://english.visitseoul.net/attractions/seodaemun-prison-history-hall/"
+        "https://english.visitseoul.net/attractions/seodaemun-prison-history-hall/",
+        "https://korean.visitseoul.net/walking-tour/Seodaemun-Encountered/KONof1cip",
+        "https://mediahub.seoul.go.kr/archives/1502924"
       ],
       "sourceRefs": [
         "SRC-060",
@@ -2944,7 +3015,7 @@
       "masterStatus": "NO_EXACT_MATCH_FOUND",
       "evidenceStatus": "SEE_RELATED_SHOOTCASE_RECORDS; NOT AUTOMATICALLY_A_CONFIRMED_VENUE",
       "permissionStatus": "Formal permission REQUIRED; exact usage and currently permitted zones UNKNOWN",
-      "rightsStatus": "한국관광공사 관광 페이지 이미지. 원문 출처 링크 제공; 앱 표시와 재사용 허용 범위는 별도 확인해야 한다.",
+      "rightsStatus": "서울시 미디어허브 사진 링크. 재배포·상업 이용 권리는 미확인.",
       "statusLabel": "보조 장소·시설 참고 · Place 연결 미확정",
       "sourceLineage": "v0.4",
       "sources": [
@@ -2988,16 +3059,35 @@
           "verification_status": "SOURCE_RETRIEVED_READ_ONLY"
         }
       ],
-      "referenceImageUrl": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=1a55c1ee-87c5-4efd-8cc8-c035483a63a6",
-      "referenceImageSourceUrl": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=2160d763-5d20-4c8c-b234-1dae5a5776fa",
+      "referenceImageUrl": "https://mediahub.seoul.go.kr/wp-content/uploads/editor/images/000320/%ED%98%95%EB%AC%B4-7542.jpg",
+      "referenceImageSourceUrl": "https://mediahub.seoul.go.kr/archives/1502924",
       "referenceImageType": "PLACE_REFERENCE_IMAGE",
       "referenceImageAssetIds": [
-        "ASSET-R08-SEODAEMUN-PRISON"
+        "ASSET-R08-SEODAEMUN-PRISON",
+        "ASSET-R08-SEODAEMUN-PRISON-FALLBACK"
       ],
-      "referenceImageAuditStatus": "VISITKOREA_PLACE_PAGE_AND_IMAGE_PREVIEW_REVIEWED; SEOUL_SOURCE_CORROBORATED; APP_RENDER_NOT_TESTED",
-      "referenceImageCheckedAt": "2026-11-15",
-      "referenceImageAuditNote": "한국관광공사 장소 상세 페이지와 이미지 미리보기에서 서대문형무소역사관 본관을 확인했다. 장소 자체 참고사진이며 촬영 사례의 실제 프레임을 의미하지 않는다.",
-      "referenceImageCaption": "서대문형무소역사관 본관 외관 (한국관광공사 사진)"
+      "referenceImageAuditStatus": "SEOUL_MEDIAHUB_IMAGE_PREVIEWS_OPENED; DIRECT_HTTP_BROWSER_TOOL_OPENED; APP_RENDER_NOT_TESTED",
+      "referenceImageCheckedAt": "2026-12-03",
+      "referenceImageAuditNote": "서울시 미디어허브의 서대문형무소역사관 입구 사진과 망루 사진을 직접 열어 장소를 대조했다. 사용자 Edge 앱 내 렌더링과 사진 재사용 권리는 별도 확인이 필요하다. 장소 참고사진이며 실제 촬영컷이 아니다.",
+      "referenceImageCaption": "서대문형무소역사관 정문·벽돌 본관 참고사진 · 실제 촬영컷 아님",
+      "referenceImageAssets": [
+        {
+          "assetId": "ASSET-R08-SEODAEMUN-PRISON",
+          "url": "https://mediahub.seoul.go.kr/wp-content/uploads/editor/images/000320/%ED%98%95%EB%AC%B4-7542.jpg",
+          "sourcePageUrl": "https://mediahub.seoul.go.kr/archives/1502924",
+          "type": "PLACE_REFERENCE_IMAGE",
+          "caption": "서대문형무소역사관 정문·벽돌 본관 참고사진 · 실제 촬영컷 아님",
+          "rightsStatus": "서울시 미디어허브 사진. 재사용·상업 이용 권리 미확인."
+        },
+        {
+          "assetId": "ASSET-R08-SEODAEMUN-PRISON-FALLBACK",
+          "url": "https://mediahub.seoul.go.kr/wp-content/uploads/editor/images/000320/%ED%98%95%EB%AC%B4-7539-.jpg",
+          "sourcePageUrl": "https://mediahub.seoul.go.kr/archives/1502924",
+          "type": "PLACE_REFERENCE_IMAGE",
+          "caption": "서대문형무소역사관 망루·외벽 참고사진 · 실제 촬영컷 아님",
+          "rightsStatus": "서울시 미디어허브 사진. 재사용·상업 이용 권리 미확인."
+        }
+      ]
     },
     {
       "refId": "P-EXT-20261104-NATIONALTHEATER",
@@ -4908,11 +4998,31 @@
       "masterStatus": "EXACT_MATCH_IN_V14_09",
       "evidenceStatus": "NOT_ESTABLISHED_BY_THIS_CANDIDATE_FILE",
       "permissionStatus": "공식 운영 사이트가 사진·브랜드 영상 등 촬영과 스튜디오 대관, 요금(시간당 88,000원 VAT 포함, 최소 6시간)을 안내. 화보별 이용조건·장비 반입·세트 제한은 예약 전 확인 필요.",
-      "rightsStatus": "미확인",
+      "rightsStatus": "운영사 공식 페이지 사진. 재사용·상업 이용 권리 미확인.",
       "statusLabel": "촬영 사례 근거 미확인 · 장소 탐색 후보",
       "candidateUnique": true,
       "sourceLineage": "FRAME_ATLAS_NEW_PLACE_CANDIDATES_56.csv",
-      "countAsConfirmedActualShootLocation": "NO"
+      "countAsConfirmedActualShootLocation": "NO",
+      "referenceImageSourceUrl": "https://www.hk-ai.kr/",
+      "referenceImageType": "PLACE_REFERENCE_IMAGE",
+      "referenceImageCaption": "RAM STUDIO 내부 공간 참고사진 · 실제 촬영컷 아님",
+      "referenceImageAuditStatus": "SOURCE_PAGE_AND_IMAGE_PREVIEW_REVIEWED; DIRECT_HTTP_NOT_TESTED; APP_RENDER_NOT_TESTED",
+      "referenceImageCheckedAt": "2026-12-03",
+      "referenceImageAuditNote": "이미지 검색 미리보기와 출처 페이지를 대조한 후보. 직접 HTTP 응답·실제 앱 카드 표시·사진 재사용 권리는 이번 환경에서 확인하지 않음. 장소 참고사진이며 실제 촬영컷이 아님.",
+      "referenceImageAssets": [
+        {
+          "assetId": "ASSET-R-PL-028-RAM-STUDIO",
+          "url": "https://hk-ai.kr/_astro/studio-wide.DmrdmPim_Zux2Ya.webp",
+          "sourcePageUrl": "https://www.hk-ai.kr/",
+          "type": "PLACE_REFERENCE_IMAGE",
+          "caption": "RAM STUDIO 내부 공간 참고사진 · 실제 촬영컷 아님",
+          "rightsStatus": "운영사 공식 페이지 사진. 재사용·상업 이용 권리 미확인.",
+          "auditStatus": "SOURCE_PAGE_AND_IMAGE_PREVIEW_REVIEWED; DIRECT_HTTP_NOT_TESTED; APP_RENDER_NOT_TESTED"
+        }
+      ],
+      "referenceImageAssetIds": [
+        "ASSET-R-PL-028-RAM-STUDIO"
+      ]
     },
     {
       "refId": "R-PL-029",
@@ -5962,25 +6072,38 @@
       "address": "서울 영등포구 당산동3가 555-5 1층",
       "locationProof": "약 500평, 독립된 공장동 3개, 옛 유리공장 질감, 실내·건물 외관·야드 촬영, 승용차 약 20대 주차 및 대형 탑차 진입 안내 | Visual: 산업·폐공장·메탈·빈티지 패션화보, 대형 군무, 차량/브랜드 필름 | Next: 3개 동별 촬영구역, 바닥·전기·천장 안전, 자연광 시간대, 주변 민원 확인",
       "sourceUrls": [
-        "https://www.spacecloud.kr/space/82111"
+        "https://www.spacecloud.kr/space/82111",
+        "https://www.filmmakers.co.kr/locationBank/31844827"
       ],
-      "referenceImageUrl": "https://kr.object.ncloudstorage.com/scloud-service/service/179438683_edbe7dcf28e4001efde240620d277f6d.png",
+      "referenceImageUrl": "https://www.filmmakers.co.kr/files/thumbnails/216/695/035/200x200.crop.jpg",
       "placeIds": [],
       "masterStatus": "NO_EXACT_MATCH_FOUND",
       "evidenceStatus": "NOT_ESTABLISHED_BY_THIS_CANDIDATE_FILE",
       "permissionStatus": "전체 대관만 가능하다고 기재. 상세 일정·실제 가동/공사·안전·촬영 허가 확인 필요",
-      "rightsStatus": "장소 참고 이미지. 원문 출처 링크 제공; 이미지 재배포·상업 이용 권리는 미확인.",
+      "rightsStatus": "공간 운영자 게시물 내 이미지 썸네일. 재사용·상업 이용 권리 미확인.",
       "statusLabel": "촬영 사례 근거 미확인 · 장소 탐색 후보",
       "candidateUnique": true,
       "sourceLineage": "FRAME_ATLAS_LOCATION_RESEARCH_CANDIDATES_2026-10-30_v3.csv",
       "countAsConfirmedActualShootLocation": "NO",
-      "referenceImageSourceUrl": "https://www.spacecloud.kr/space/82111",
+      "referenceImageSourceUrl": "https://www.filmmakers.co.kr/locationBank/31844827",
       "referenceImageType": "PLACE_REFERENCE_IMAGE",
-      "referenceImageAuditStatus": "VENUE_LISTING_AND_IMAGE_ASSET_MATCHED_VISUALLY",
-      "referenceImageCheckedAt": "2026-11-24",
-      "referenceImageAuditNote": "스페이스클라우드 공간 상세 페이지의 서로빛 스튜디오 전용 이미지 자산. 장소 자체 참고사진이며 실제 촬영컷의 증거가 아님. 촬영 사용 가능 구역·현장 운영 조건과 이미지 재사용 권리는 별도 확인.",
+      "referenceImageAuditStatus": "SOURCE_PAGE_AND_IMAGE_PREVIEW_REVIEWED; DIRECT_HTTP_NOT_TESTED; APP_RENDER_NOT_TESTED",
+      "referenceImageCheckedAt": "2026-12-03",
+      "referenceImageAuditNote": "200×200 썸네일이므로 구도 및 장소 식별용 참고사진으로만 연결; 고해상도 원본은 미확보. 이미지 검색 미리보기와 출처 페이지를 대조한 후보. 직접 HTTP 응답·실제 앱 카드 표시·사진 재사용 권리는 이번 환경에서 확인하지 않음. 장소 참고사진이며 실제 촬영컷이 아님.",
       "referenceImageAssetIds": [
         "ASSET-STAGE21-SEOROBIT-STUDIO"
+      ],
+      "referenceImageCaption": "서로빛 스튜디오 운영자 게시 사진 · 산업형 창고 공간 참고 · 실제 촬영컷 아님",
+      "referenceImageAssets": [
+        {
+          "assetId": "ASSET-STAGE21-SEOROBIT-STUDIO",
+          "url": "https://www.filmmakers.co.kr/files/thumbnails/216/695/035/200x200.crop.jpg",
+          "sourcePageUrl": "https://www.filmmakers.co.kr/locationBank/31844827",
+          "type": "PLACE_REFERENCE_IMAGE",
+          "caption": "서로빛 스튜디오 운영자 게시 사진 · 산업형 창고 공간 참고 · 실제 촬영컷 아님",
+          "rightsStatus": "공간 운영자 게시물 내 이미지 썸네일. 재사용·상업 이용 권리 미확인.",
+          "auditStatus": "SOURCE_PAGE_AND_IMAGE_PREVIEW_REVIEWED; DIRECT_HTTP_NOT_TESTED; APP_RENDER_NOT_TESTED"
+        }
       ]
     },
     {
@@ -6626,36 +6749,40 @@
       "address": "경기 남양주시 조안면 북한강변 사유지 (상세 위치는 예약 확정 후 공개)",
       "locationProof": "약 1,500㎡ 사유지 잔디 부지, 일출·일몰 명소, 일몰 매직아워의 뮤직비디오·캠핑 브랜드 촬영 사례. 전기 인입·간이화장실·캠핑카 진입 가능 안내 | Visual: 초원·강변·수평선·석양 무드의 패션 룩북, 캠페인, 뮤직비디오. 수도권 내 자연 지형 촬영지 | Next: 예약 전 상세 주소, 지번, 촬영구역 경계, 강변 안전, 초지 계절상태, 전기·주차, 상업화보 계약조건 확인",
       "sourceUrls": [
-        "https://spotee.co.kr/place/cmtb7m2bg0033ltuu6r3g8gwm"
+        "https://spotee.co.kr/place/cmtb7m2bg0033ltuu6r3g8gwm",
+        "https://www.welfarehello.com/community/hometownNews/41e59db0-9eff-4cc6-9e1b-1237b4973986"
       ],
-      "referenceImageUrl": "https://blog.kakaocdn.net/dna/bWQlgT/btsJAK69Lhp/AAAAAAAAAAAAAAAAAAAAAISs7uYNvbN7ufNSfm_71JFT6St0fSR7NmUTCRDAkdn7/img.jpg?allow_ip=&allow_referer=&credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1774969199&signature=B4uHcdWhbVuJ1PwMwxMMYIzugyk%3D",
+      "referenceImageUrl": "https://cdn.welfarehello.com/naver-blog/production/nyjloving/2024-08/223531735678/nyjloving_223531735678_0.jpg?f=webp&q=80&w=800",
       "placeIds": [],
       "masterStatus": "NO_EXACT_MATCH_FOUND",
       "evidenceStatus": "NOT_ESTABLISHED_BY_THIS_CANDIDATE_FILE",
       "permissionStatus": "예약형 사유지. 호스트 운영·촬영 사례가 있으나 날짜별 이용·대형팀·드론·차량·상업 광고 허가 재확인 필요",
-      "rightsStatus": "미확인; UNCONFIRMED",
+      "rightsStatus": "분위기 참고 이미지 링크. 실제 사유지의 현장 사진이 아니며 재사용·상업 이용 권리 미확인.",
       "statusLabel": "촬영 사례 근거 미확인 · 장소 탐색 후보",
       "candidateUnique": true,
       "sourceLineage": "FRAME_ATLAS_LOCATION_RESEARCH_CANDIDATES_2026-10-30_v3.csv",
       "countAsConfirmedActualShootLocation": "NO",
-      "referenceImageSourceUrl": "https://min545454.tistory.com/111",
+      "referenceImageSourceUrl": "https://www.welfarehello.com/community/hometownNews/41e59db0-9eff-4cc6-9e1b-1237b4973986",
       "referenceImageType": "MOOD_REFERENCE_IMAGE",
-      "referenceImageCaption": "남양주 강변 잔디 공원 분위기 참고 · 예약 대상 사유지와 동일 장소 아님",
+      "referenceImageCaption": "남양주 한강변 잔디·강변 분위기 참고 · 예약 대상 사유지와 동일 장소 아님",
       "referenceImageAssetIds": [
         "ASSET-R145-CAND-20261030-029"
       ],
       "referenceImageAssets": [
         {
           "assetId": "ASSET-R145-CAND-20261030-029",
-          "url": "https://blog.kakaocdn.net/dna/bWQlgT/btsJAK69Lhp/AAAAAAAAAAAAAAAAAAAAAISs7uYNvbN7ufNSfm_71JFT6St0fSR7NmUTCRDAkdn7/img.jpg?allow_ip=&allow_referer=&credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1774969199&signature=B4uHcdWhbVuJ1PwMwxMMYIzugyk%3D",
-          "sourcePageUrl": "https://min545454.tistory.com/111",
+          "url": "https://cdn.welfarehello.com/naver-blog/production/nyjloving/2024-08/223531735678/nyjloving_223531735678_0.jpg?f=webp&q=80&w=800",
+          "sourcePageUrl": "https://www.welfarehello.com/community/hometownNews/41e59db0-9eff-4cc6-9e1b-1237b4973986",
           "type": "MOOD_REFERENCE_IMAGE",
-          "caption": "남양주 강변 잔디 공원 분위기 참고 · 예약 대상 사유지와 동일 장소 아님",
-          "rightsStatus": "UNCONFIRMED"
+          "caption": "남양주 한강변 잔디·강변 분위기 참고 · 예약 대상 사유지와 동일 장소 아님",
+          "rightsStatus": "분위기 참고 이미지 링크. 실제 사유지의 현장 사진이 아니며 재사용·상업 이용 권리 미확인.",
+          "auditStatus": "SOURCE_PAGE_AND_IMAGE_PREVIEW_REVIEWED; DIRECT_HTTP_NOT_TESTED; APP_RENDER_NOT_TESTED"
         }
       ],
-      "referenceImageAuditStatus": "SOURCE_PAGE_LINKED_DIRECT_IMAGE_NOT_RUNTIME_VERIFIED",
-      "imageResolutionNote": "남양주 강변권 환경 참고"
+      "referenceImageAuditStatus": "SOURCE_PAGE_AND_IMAGE_PREVIEW_REVIEWED; DIRECT_HTTP_NOT_TESTED; APP_RENDER_NOT_TESTED",
+      "imageResolutionNote": "남양주 강변권 환경 참고",
+      "referenceImageCheckedAt": "2026-12-03",
+      "referenceImageAuditNote": "이미지 검색 미리보기와 출처 페이지를 대조한 후보. 직접 HTTP 응답·실제 앱 카드 표시·사진 재사용 권리는 이번 환경에서 확인하지 않음. 장소 참고사진이며 실제 촬영컷이 아님."
     },
     {
       "refId": "CAND-20261030-030",
@@ -6776,12 +6903,12 @@
         "https://photojob.co.kr/photojob/rentalstudioboard/?mod=document&uid=82908",
         "https://levantastudio.com/"
       ],
-      "referenceImageUrl": "https://www.filmmakers.co.kr/files/attach/images/2026/08/18/e9344b8a192de41aaffb6c27e5e67a7e.png",
+      "referenceImageUrl": "https://www.filmmakers.co.kr/files/attach/images/2023/11/23/a7d3129b38a4bced46c87df53fdc4dd3.jpg",
       "placeIds": [],
       "masterStatus": "NO_EXACT_MATCH_FOUND",
       "evidenceStatus": "NOT_ESTABLISHED_BY_THIS_CANDIDATE_FILE",
       "permissionStatus": "과거 대관·촬영 안내 확인. 2026년 현재 운영·예약 가능 여부, 상업 화보 허가, 전력·주차·층고 실측 재확인 필요",
-      "rightsStatus": "장소 참고 이미지. 정확 장소 원문 및 사진 연결은 확인했으나 이미지 재사용·상업 이용 권리는 별도 확인 전까지 미확인.",
+      "rightsStatus": "공간 게시 사진 링크. 재사용·상업 이용 권리 미확인.",
       "statusLabel": "촬영 사례 근거 미확인 · 장소 탐색 후보",
       "candidateUnique": true,
       "sourceLineage": "FRAME_ATLAS_LOCATION_RESEARCH_CANDIDATES_2026-10-30_v3.csv",
@@ -6791,9 +6918,21 @@
       "referenceImageAssetIds": [
         "ASSET-STAGE21-LEVANTA-STUDIO"
       ],
-      "referenceImageAuditStatus": "EXACT_VENUE_LISTING_NAMES_VENUE_AND_IMAGE_IS_IN_SAME_LISTING; APP_RENDER_NOT_TESTED",
-      "referenceImageCheckedAt": "2026-11-24",
-      "referenceImageAuditNote": "FilmMakers location-bank page explicitly identifies Levanta Studio and its Yongin address; selected image is from that same exact listing. The former domain now resolves to a domain-for-sale page, so the listing is retained as the image source. This is a place-reference image, not proof of an actual shoot; reuse/commercial rights are not independently confirmed."
+      "referenceImageAuditStatus": "SOURCE_PAGE_AND_IMAGE_PREVIEW_REVIEWED; DIRECT_HTTP_NOT_TESTED; APP_RENDER_NOT_TESTED",
+      "referenceImageCheckedAt": "2026-12-03",
+      "referenceImageAuditNote": "이미지 검색 미리보기와 출처 페이지를 대조한 후보. 직접 HTTP 응답·실제 앱 카드 표시·사진 재사용 권리는 이번 환경에서 확인하지 않음. 장소 참고사진이며 실제 촬영컷이 아님.",
+      "referenceImageCaption": "LEVANTA STUDIO 화이트 호리존·촬영장 내부 참고사진 · 실제 촬영컷 아님",
+      "referenceImageAssets": [
+        {
+          "assetId": "ASSET-STAGE21-LEVANTA-STUDIO",
+          "url": "https://www.filmmakers.co.kr/files/attach/images/2023/11/23/a7d3129b38a4bced46c87df53fdc4dd3.jpg",
+          "sourcePageUrl": "https://www.filmmakers.co.kr/locationBank/18623276",
+          "type": "PLACE_REFERENCE_IMAGE",
+          "caption": "LEVANTA STUDIO 화이트 호리존·촬영장 내부 참고사진 · 실제 촬영컷 아님",
+          "rightsStatus": "공간 게시 사진 링크. 재사용·상업 이용 권리 미확인.",
+          "auditStatus": "SOURCE_PAGE_AND_IMAGE_PREVIEW_REVIEWED; DIRECT_HTTP_NOT_TESTED; APP_RENDER_NOT_TESTED"
+        }
+      ]
     },
     {
       "refId": "CAND-20261030-034",

@@ -8,7 +8,7 @@
 - 원본 ZIP 크기: 10,010,839 bytes
 - 원본 ZIP SHA-256: `600129632039CC49F8F35599C7D8EDC18BD4079DDE7228264036A01BA543A48F`
 - 원본 ZIP 검사: CRC PASS, 221 ZIP 항목(파일 199개, 디렉터리 22개)
-- 앱 빌드 표기: `v14.25-20261202-card-return-02`
+- 앱 빌드 표기: `v14.25-20261203-targeted-images-jeju-r01`
 
 `APP_COMPLETENESS_DEV_20261201`은 작업 폴더명입니다. 내부 루트 `index.html`에는 2026-12-02의 `card-return-02` 빌드 표기가 들어 있습니다. 따라서 이 패키지는 폴더명을 근거로 순수 12월 1일 코드 스냅샷이라고 부르지 않습니다. 별도 보관된 `index-restore-20261201.html`은 2026-11-30 QA7 빌드 표기이며, 단독 HTML 파일이므로 연결된 나머지 앱 파일과 함께 완전한 12월 1일 릴리스라고 간주해 교체하지 않았습니다.
 
@@ -38,8 +38,8 @@
 
 ## 패키지 정합성 조치
 
-- 기존 앱 빌드 표기 `v14.25-20261202-card-return-02`는 유지했습니다.
-- `index.html`의 cache key 및 `sw.js`의 버전 키를 `fa3-v14-25-20261202-card-return-02-r01`로 함께 갱신했습니다. 원본 캐시 키는 2026-11-30 QA7 값으로 남아 있어, 기존 GitHub Pages의 캐시가 새 파일을 계속 제공하지 않는 상황을 막기 위한 패키지 수준 조치입니다.
+- 기존 앱 빌드 표기 `v14.25-20261203-targeted-images-jeju-r01`는 유지했습니다.
+- `index.html`의 cache key 및 `sw.js`의 버전 키를 `fa3-v14-25-20261203-targeted-images-jeju-r01`로 함께 갱신했습니다. 원본 캐시 키는 2026-11-30 QA7 값으로 남아 있어, 기존 GitHub Pages의 캐시가 새 파일을 계속 제공하지 않는 상황을 막기 위한 패키지 수준 조치입니다.
 - `DEPLOYMENT_BUILD.json`의 programBuildId/cacheKey/buildDate/status를 앱 빌드 표기와 맞췄습니다.
 - Service Worker precache: `./` 항목을 포함한 65개 항목(명시적 파일 경로 64개), 실제 파일 누락 0개.
 - 자동 회귀 테스트(원본 작업본에서 실행): 17/17 PASS.
@@ -55,3 +55,8 @@
 ## 최종 판정
 
 **파일 구성·매니페스트·개인정보 정리·자동 회귀검사는 패키지 내부 기준 PASS. 실제 GitHub 업로드/Pages 배포와 Edge/iPhone 실화면 검증은 NOT RUN.**
+
+
+## 2026-12-03 targeted image and nationwide-map repair
+
+A limited repair was applied to five catalog representative-image rows, nine location-reference rows, the QA7 suppression rule affecting three reference rows, and nationwide map bounds. See `REPAIR_SCOPE_REPORT_20261203.md`. The app has not been run in Edge/iPhone and the package has not been deployed. Remote image HTTP responses and browser rendering remain unverified; no image reuse rights are inferred.

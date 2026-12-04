@@ -2,7 +2,7 @@
 <html lang="ko" class="fa-editorial-refresh">
 <head><script>(function(){
 'use strict';
-window.__FRAME_ATLAS_BUILD__='v14.25-20261202-card-return-02';window.__FRAME_ATLAS_CACHE_KEY__='fa3-v14-25-20261202-card-return-02-r01';var __faLocalReviewHost=location.protocol==='http:'&&/^(localhost|127\.0\.0\.1|\[::1\])$/i.test(location.hostname);if(__faLocalReviewHost)document.documentElement.classList.add('fa-local-review');window.__faStartupErrors=window.__faStartupErrors||[];function __faIsOptionalSeedError(t){if(!t)return false;if(t.dataset&&t.dataset.faOptionalSeed==='1')return true;var u=String(t.currentSrc||t.src||t.href||'');return /\/local-migration\/seed-backup\.js(?:$|\?)/i.test(u);}window.addEventListener('error',function(e){var t=e&&e.target;if(t&&(t.tagName==='SCRIPT'||(t.tagName==='LINK'&&String(t.rel||'').toLowerCase()==='stylesheet'))){if(__faIsOptionalSeedError(t))return;window.__faStartupErrors.push({type:'resource-load-error',message:'필수 리소스 로드 실패: '+(t.src||t.href||'(경로 없음)'),filename:t.tagName,at:new Date().toISOString()});}else if(e&&e.message){window.__faStartupErrors.push({type:'script-error',message:e.message,filename:e.filename||'',lineno:e.lineno||0,at:new Date().toISOString()});}},true);window.addEventListener('unhandledrejection',function(e){window.__faStartupErrors.push({type:'unhandledrejection',message:String(e&&e.reason&&e.reason.message||e&&e.reason||'unknown'),filename:'promise',at:new Date().toISOString()});});
+window.__FRAME_ATLAS_BUILD__='v14.25-20261203-targeted-images-jeju-r01';window.__FRAME_ATLAS_CACHE_KEY__='fa3-v14-25-20261203-targeted-images-jeju-r01';var __faLocalReviewHost=location.protocol==='http:'&&/^(localhost|127\.0\.0\.1|\[::1\])$/i.test(location.hostname);if(__faLocalReviewHost)document.documentElement.classList.add('fa-local-review');window.__faStartupErrors=window.__faStartupErrors||[];function __faIsOptionalSeedError(t){if(!t)return false;if(t.dataset&&t.dataset.faOptionalSeed==='1')return true;var u=String(t.currentSrc||t.src||t.href||'');return /\/local-migration\/seed-backup\.js(?:$|\?)/i.test(u);}window.addEventListener('error',function(e){var t=e&&e.target;if(t&&(t.tagName==='SCRIPT'||(t.tagName==='LINK'&&String(t.rel||'').toLowerCase()==='stylesheet'))){if(__faIsOptionalSeedError(t))return;window.__faStartupErrors.push({type:'resource-load-error',message:'필수 리소스 로드 실패: '+(t.src||t.href||'(경로 없음)'),filename:t.tagName,at:new Date().toISOString()});}else if(e&&e.message){window.__faStartupErrors.push({type:'script-error',message:e.message,filename:e.filename||'',lineno:e.lineno||0,at:new Date().toISOString()});}},true);window.addEventListener('unhandledrejection',function(e){window.__faStartupErrors.push({type:'unhandledrejection',message:String(e&&e.reason&&e.reason.message||e&&e.reason||'unknown'),filename:'promise',at:new Date().toISOString()});});
 try{const _faReturnParams=new URLSearchParams(location.search);if((_faReturnParams.get('faReturnEditorial')==='1'||_faReturnParams.get('faReturnShootCase')==='1')&&_faReturnParams.get('faReturnPlace'))window.__faEditorialReturnGuard={placeId:_faReturnParams.get('faReturnPlace'),userNavigatedAway:false};}catch(_e){}
 window.__faStartupErrors=Array.isArray(window.__faStartupErrors)?window.__faStartupErrors:[];
 window.__faStartupErrorCaptureReady=true;
@@ -17,8 +17,8 @@ function memoryStore(){var d={};return{getItem:function(k){return Object.prototy
 <link rel="stylesheet" href="assets/stage22-map-project-darkmode.css">
 <link rel="stylesheet" href="v14.25-requested-completion.css">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="fa-build" content="v14.25-20261202-card-return-02">
-<meta name="fa-cache-key" content="fa3-v14-25-20261202-card-return-02-r01">
+<meta name="fa-build" content="v14.25-20261203-targeted-images-jeju-r01">
+<meta name="fa-cache-key" content="fa3-v14-25-20261203-targeted-images-jeju-r01">
 <meta name="theme-color" content="#102341"><meta name="msapplication-TileColor" content="#102341"><link rel="icon" type="image/x-icon" sizes="16x16 32x32" href="icons/favicon.ico"><link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16.png"><link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FRAME ATLAS"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>FRAME ATLAS 3.0 | Photo Location Scout</title>
 <style>
 :root{--bg:#f3f7fc;--panel:#fff;--ink:#142844;--muted:#607188;--line:#dce5ef;--navy:#102341;--navy2:#18395f;--accent:#3f66e8;--purple:#6556d9;--orange:#ed6948;--soft:#eaf0fb;--green:#0b7758;--warn:#f4bd4e;--shadow:0 12px 38px rgba(18,40,68,.08);--radius:22px;--navheight:72px}
@@ -2692,8 +2692,18 @@ function renderMap(){
         else mapInstance.setView([36.35,127.8],7);
       }
     }else{
-      if(mapLibrary!==window.L){mapInstance.setView([35.9,128.25],6.2);}else{try{mapInstance.fitBounds([[32.95,124.5],[38.85,132.0]],{padding:[[20,20],[20,20]]});}
-      catch(nationalBoundsError){console.warn('[FRAME ATLAS] national bounds fallback',nationalBoundsError);mapInstance.setView([36.35,127.8],7);}}
+      // Nationwide mode must frame the actual visible pin extents for both Leaflet and Kakao.
+      // If the visible layers are toggled off or empty, fall back to the validated nationwide catalog coordinates.
+      let nationwideCoords=coords;
+      if(nationwideCoords.length<2){
+        const catalogCoords=normalizedEntries.filter(e=>isValidLeafletPoint([Number(e.lat),Number(e.lon)])).map(e=>[Number(e.lat),Number(e.lon)]);
+        if(catalogCoords.length>1) nationwideCoords=catalogCoords;
+      }
+      if(nationwideCoords.length>1){
+        try{mapInstance.fitBounds(nationwideCoords,{padding:[[28,24],[28,24]],maxZoom:7});}
+        catch(nationalBoundsError){console.warn('[FRAME ATLAS] national bounds fallback',nationalBoundsError);mapInstance.setView([36.35,127.8],7);}
+      }else if(nationwideCoords.length===1){mapInstance.setView(nationwideCoords[0],7);}
+      else{mapInstance.setView([36.35,127.8],7);}
     }
     if(skippedMarkerCount)console.warn(`[FRAME ATLAS] 지도에 넣지 못한 좌표 그룹 ${skippedMarkerCount}개`);
   };

@@ -26,7 +26,7 @@ function referenceImageAssetsFor(r){
  return raw.map(a=>{const sourcePageUrl=safeURL(a.sourcePageUrl||r.referenceImageSourceUrl||(Array.isArray(r.sourceUrls)?r.sourceUrls[0]:''));return {...a,sourcePageUrl,url:safeImageURL(a.url||a.imageUrl||'',sourcePageUrl)};}).filter(a=>{if(!a.url)return false;const k=a.assetId||a.url;if(seen.has(k))return false;seen.add(k);return true;});
 }
 function imageTypeLabel(type){return type==='ACTUAL_SHOOT_IMAGE'?'실제 촬영 이미지 · 사례 참고':type==='MOOD_REFERENCE_IMAGE'?'분위기 참고':'장소 자체 참고';}
-const QA7_MISSING_PRIMARY=new Set(["R03-KTO-22-a3795d","R-PL-028","CAND-20261030-029"]);
+const QA7_MISSING_PRIMARY=new Set();
 const QA7_REPAIRED_EXTRA={
  'R-PL-053':{url:"https://ametage.com/images/sets/b/b-s01-01.jpg",sourcePageUrl:'https://ametage.com/',type:'PLACE_REFERENCE_IMAGE',caption:'AMETAGE 공식 B세트 전경'},
  'X-EXT-BLAUER-HONGJE-YUYEON':{url:"https://mediahub.seoul.go.kr/wp-content/uploads/editor/images/000376/0H1A8468.jpg",sourcePageUrl:'https://mediahub.seoul.go.kr/archives/1503291',type:'PLACE_REFERENCE_IMAGE',caption:'서울시 미디어허브 · 홍제유연 통행로 (임중빈) · 촬영컷 아님'}

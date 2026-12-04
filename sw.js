@@ -1,5 +1,5 @@
 'use strict';
-const V="fa3-v14-25-20261202-card-return-02-r01";
+const V="fa3-v14-25-20261203-targeted-images-jeju-r01";
 const SHELL=[
   "./",
   "index.html",
