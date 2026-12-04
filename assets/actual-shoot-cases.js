@@ -1875,7 +1875,7 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
     "publication": "Vogue Korea",
     "date": "발행일 미확인",
     "credit": "MINJI (NewJeans, as source labels); PAKBAE",
-    "imageUrl": "https://legacy.kpopping.com/e6/1/New-Jeans-Minji-x-Chanel-for-Vogue-Korea-August-Issue-documents-7.jpeg",
+    "imageUrl": "https://img.vogue.co.kr/vogue/2024/07/style_6698822fa8ba7-1120x1400.jpg",
     "sourceUrl": "https://plusjun.com/product/vogue/1594/",
     "locationProofStatus": "official-venue-portfolio",
     "proofLabel": "official_location_operator_archive / facility_exact",
@@ -1899,7 +1899,7 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
     "placeIds": [
       "fa3-new-138"
     ],
-    "imageSourceUrl": "https://kpopping.com/kpics/New-Jeans-Minji-x-Chanel-for-Vogue-Korea-August-2024-Digital-Issue",
+    "imageSourceUrl": "https://www.vogue.co.kr/2024/07/24/%EB%AF%BC%EC%A7%80-%EC%A0%9C%EA%B2%8C%EB%8A%94-%EB%89%B4%EC%A7%84%EC%8A%A4%EB%A1%9C-%EC%84%A0%EB%B3%B4%EC%9D%B4%EB%8A%94-%EB%AA%A8%EB%93%A0-%EA%B2%83%EC%9D%B4-%EC%83%88%EB%A1%AD%EA%B2%8C-%EB%8A%90/",
     "placeImageUrl": "",
     "placeImageSourceUrl": "",
     "actualShootImageAssets": [
@@ -1908,8 +1908,8 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
         "placeId": "fa3-new-138",
         "placeName": "LAYER STUDIOS Layer 26",
         "manifestPlaceName": "LAYER STUDIOS Layer 26",
-        "imageUrl": "https://legacy.kpopping.com/e6/1/New-Jeans-Minji-x-Chanel-for-Vogue-Korea-August-Issue-documents-7.jpeg",
-        "sourceUrl": "https://kpopping.com/kpics/New-Jeans-Minji-x-Chanel-for-Vogue-Korea-August-2024-Digital-Issue",
+        "imageUrl": "https://img.vogue.co.kr/vogue/2024/07/style_6698822fa8ba7-1120x1400.jpg",
+        "sourceUrl": "https://www.vogue.co.kr/2024/07/24/%EB%AF%BC%EC%A7%80-%EC%A0%9C%EA%B2%8C%EB%8A%94-%EB%89%B4%EC%A7%84%EC%8A%A4%EB%A1%9C-%EC%84%A0%EB%B3%B4%EC%9D%B4%EB%8A%94-%EB%AA%A8%EB%93%A0-%EA%B2%83%EC%9D%B4-%EC%83%88%EB%A1%AD%EA%B2%8C-%EB%8A%90/",
         "imageType": "ACTUAL_SHOOT_IMAGE",
         "visualPreviewStatus": "SEARCH_PREVIEW_RENDERED",
         "directHttpStatus": "NOT_VERIFIABLE_IN_CURRENT_ENVIRONMENT",
@@ -2474,29 +2474,45 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
       "v0.6"
     ],
     "catalogLinkStatus": "not-in-catalog",
-    "rightsNote": "UNKNOWN_REFERENCE_ONLY_NOT_CLEARED; 외부 링크는 증거 추적용이며 이미지 이용권을 부여하지 않음.",
+    "rightsNote": "UNKNOWN_REFERENCE_ONLY_NOT_CLEARED; 외부 링크는 증거 추적용이며 이미지 이용권을 부여하지 않음. 공식 현대제철 미디어룸이 제공하는 MV 스틸 후보를 별도로 연결했다. 이미지 직접 응답·앱 표시와 별도 재사용 권리는 아직 확인되지 않았다.",
     "shootingPermissionNote": "HOLD_ACCESS_RESTRICTED_ACTIVE_INDUSTRIAL_SITE; PRIOR_FILMING_DOES_NOT_IMPLY_CURRENT_PERMISSION; 과거 촬영 이력은 현재 허가나 대관권을 의미하지 않음.",
     "caseOrigin": "r03-image-backfill-pending",
     "placeIds": [],
     "imageSourceUrl": "",
-    "placeImageUrl": "https://www.dangjin.go.kr/images/tour/photo/sub040603_img04.jpg",
-    "placeImageSourceUrl": "https://www.dangjin.go.kr/prog/tursmCn/tour/sub02_01/view.do?cntno=145",
+    "placeImageUrl": "https://www.snmnews.com/news/photo/202505/551962_338068_5651.jpg",
+    "placeImageSourceUrl": "https://www.snmnews.com/news/articleView.html?idxno=551962",
     "placeImageAssets": [
       {
         "assetId": "ASSET-W2-SC-20261104-AESPA-DIRTY-WORK-MV-009",
         "placeId": "",
         "placeName": "Hyundai Steel Dangjin Steelworks (현대제철 당진제철소)",
         "manifestPlaceName": "Hyundai Steel Dangjin Steelworks (현대제철 당진제철소)",
-        "imageUrl": "https://www.dangjin.go.kr/images/tour/photo/sub040603_img04.jpg",
-        "sourceUrl": "https://www.dangjin.go.kr/prog/tursmCn/tour/sub02_01/view.do?cntno=145",
+        "imageUrl": "https://www.snmnews.com/news/photo/202505/551962_338068_5651.jpg",
+        "sourceUrl": "https://www.snmnews.com/news/articleView.html?idxno=551962",
         "imageType": "PLACE_REFERENCE_IMAGE",
         "visualPreviewStatus": "SEARCH_PREVIEW_RENDERED",
-        "directHttpStatus": "NOT_VERIFIABLE_IN_CURRENT_ENVIRONMENT",
+        "directHttpStatus": "HTTP_200_IMAGE_JPEG_2026_12_02",
         "localFileStatus": "DOWNLOAD_BLOCKED_DNS",
-        "appRenderStatus": "NOT_TESTED",
-        "assignmentNote": "Official Dangjin City image of Hyundai Steel Dangjin steelworks at dusk; not an aespa MV still.",
+        "appRenderStatus": "EDGE_DECODED_IN_2026_12_02_CHECKPOINT",
+        "assignmentNote": "Hyundai Steel Dangjin facility reference, not an aespa MV still. Reuse rights not cleared.",
         "assetFileName": "",
-        "localAssetPath": ""
+        "localAssetPath": "",
+        "previousImageEvidence": {
+          "assetId": "ASSET-W2-SC-20261104-AESPA-DIRTY-WORK-MV-009",
+          "placeId": "",
+          "placeName": "Hyundai Steel Dangjin Steelworks (현대제철 당진제철소)",
+          "manifestPlaceName": "Hyundai Steel Dangjin Steelworks (현대제철 당진제철소)",
+          "imageUrl": "https://www.dangjin.go.kr/images/tour/photo/sub040603_img04.jpg",
+          "sourceUrl": "https://www.dangjin.go.kr/prog/tursmCn/tour/sub02_01/view.do?cntno=145",
+          "imageType": "PLACE_REFERENCE_IMAGE",
+          "visualPreviewStatus": "SEARCH_PREVIEW_RENDERED",
+          "directHttpStatus": "NOT_VERIFIABLE_IN_CURRENT_ENVIRONMENT",
+          "localFileStatus": "DOWNLOAD_BLOCKED_DNS",
+          "appRenderStatus": "NOT_TESTED",
+          "assignmentNote": "Official Dangjin City image of Hyundai Steel Dangjin steelworks at dusk; not an aespa MV still.",
+          "assetFileName": "",
+          "localAssetPath": ""
+        }
       }
     ],
     "supportingSources": [
@@ -2526,7 +2542,73 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
         "summary": "aespa 공식 아티스트 채널의 Dirty Work 뮤직비디오 촬영 비하인드 영상. 별도 영상 참고자료이며 정지 이미지 수에는 포함하지 않습니다.",
         "evidenceRef": "turn109703youtube13"
       }
-    ]
+    ],
+    "actualShootImageAssets": [
+      {
+        "assetId": "ASSET-DIRTY-WORK-MV-STEEL-ROAD-01",
+        "placeId": "",
+        "placeName": "현대제철 당진제철소 · 전기로지구 메인 대로",
+        "manifestPlaceName": "Hyundai Steel Dangjin Steelworks — main road",
+        "imageUrl": "https://lh7-rt.googleusercontent.com/docsz/AD_4nXevI67vyAoJ8P1cANG72Q73SnVAsi3tqKOxgP7pJHcSkpbExIZOgzMLECygJBrcib-o3rhORfmH2I0IcgFFY5B8UXkjPBUn__CULvnmO4ZbhxzDMmrwoVKvRsyZ40dOhgT-OTiiYbnvA9hZhgku26o?key=ruZd07QMNTTdG5n12dgswQ",
+        "sourceUrl": "https://moment.hyundai-steel.com/moment-detail/50035",
+        "sourcePageUrl": "https://moment.hyundai-steel.com/moment-detail/50035",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "OFFICIAL_HYUNDAI_STEEL_ARTICLE_EMBEDDED_MV_STILL_CREDIT_CONFIRMED",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "현대제철 공식 미디어룸의 #1 전기로지구 메인 대로 섹션에 삽입된 aespa 'Dirty Work' MV 스틸(본문 © aespa MV 표기). 실제 MV 프레임으로 분류하되 직접 이미지 응답·Edge 표시 및 재사용 권리는 미확인이다."
+      },
+      {
+        "assetId": "ASSET-DIRTY-WORK-MV-RAW-MATERIAL-DOME-01",
+        "placeId": "",
+        "placeName": "현대제철 당진제철소 · 원료돔 내부",
+        "manifestPlaceName": "Hyundai Steel Dangjin Steelworks — raw-material dome",
+        "imageUrl": "https://lh7-rt.googleusercontent.com/docsz/AD_4nXc4ITDfzDWbOBy6YRM0sC61VN7ojhgLz7oMdhck2XJImh2U9yUo_Vuoe3hppdsCThOaWcEti4xASS59DpSSASFXebhvIDTNZKAn31y3Gtk8_ZyKrwyfedL16mkMVbNjaHYVGLyI9syniaCQc4iymOY?key=ruZd07QMNTTdG5n12dgswQ",
+        "sourceUrl": "https://moment.hyundai-steel.com/moment-detail/50035",
+        "sourcePageUrl": "https://moment.hyundai-steel.com/moment-detail/50035",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "OFFICIAL_HYUNDAI_STEEL_ARTICLE_EMBEDDED_MV_STILL_CREDIT_CONFIRMED",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "현대제철 공식 미디어룸의 #2 원료돔 내부 섹션에 삽입된 aespa 'Dirty Work' MV 스틸(본문 © aespa MV 표기). 실제 MV 프레임으로 분류하되 직접 이미지 응답·Edge 표시 및 재사용 권리는 미확인이다."
+      },
+      {
+        "assetId": "ASSET-DIRTY-WORK-MV-DOME-PASSAGE-01",
+        "placeId": "",
+        "placeName": "현대제철 당진제철소 · 원료돔 사잇길",
+        "manifestPlaceName": "Hyundai Steel Dangjin Steelworks — passage between domes",
+        "imageUrl": "https://lh7-rt.googleusercontent.com/docsz/AD_4nXeR5yWrcw62Lgvn_LTGqkO8npyeeo_PvqCrLsdV-JtkEyle-2NIuTsP3NHzbg8F8Br-5qm-tfzvycYDdq_fCU68mvYB-dki3bTlJqgnWH0fCR9UyinEidZHkrRTGTPRZCNsZMLdfFWOYucXy_CvNg?key=ruZd07QMNTTdG5n12dgswQ",
+        "sourceUrl": "https://moment.hyundai-steel.com/moment-detail/50035",
+        "sourcePageUrl": "https://moment.hyundai-steel.com/moment-detail/50035",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "OFFICIAL_HYUNDAI_STEEL_ARTICLE_EMBEDDED_MV_STILL_CREDIT_CONFIRMED",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "현대제철 공식 미디어룸의 #3 원료돔 사잇길 섹션에 삽입된 aespa 'Dirty Work' MV 스틸(본문 © aespa MV 표기). 실제 MV 프레임으로 분류하되 직접 이미지 응답·Edge 표시 및 재사용 권리는 미확인이다."
+      },
+      {
+        "assetId": "ASSET-DIRTY-WORK-MV-SCRAP-YARD-01",
+        "placeId": "",
+        "placeName": "현대제철 당진제철소 · 스크랩 야드장",
+        "manifestPlaceName": "Hyundai Steel Dangjin Steelworks — scrap yard",
+        "imageUrl": "https://lh7-rt.googleusercontent.com/docsz/AD_4nXfGQ9jOf64PwEQlumEQirK2mXOGOJuIbx_zJFGt0EjPxj6Pnnobxo2lUULwDeAxBP86Ektd4jOZ2bA1rGOY62HsF0yaMUF7fjCjvfswsQ_9ZDP2EuXk3tvyYdXsEShiARIi13Tg849XQQAZYp-zXCs?key=ruZd07QMNTTdG5n12dgswQ",
+        "sourceUrl": "https://moment.hyundai-steel.com/moment-detail/50035",
+        "sourcePageUrl": "https://moment.hyundai-steel.com/moment-detail/50035",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "OFFICIAL_HYUNDAI_STEEL_ARTICLE_EMBEDDED_MV_STILL_CREDIT_CONFIRMED",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "현대제철 공식 미디어룸의 #4 스크랩 야드장 섹션에 삽입된 aespa 'Dirty Work' MV 스틸(본문 © aespa MV 표기). 실제 MV 프레임으로 분류하되 직접 이미지 응답·Edge 표시 및 재사용 권리는 미확인이다."
+      }
+    ],
+    "previousPlaceImageEvidence": {
+      "url": "https://www.dangjin.go.kr/images/tour/photo/sub040603_img04.jpg",
+      "sourceUrl": "https://www.dangjin.go.kr/prog/tursmCn/tour/sub02_01/view.do?cntno=145"
+    }
   },
   {
     "id": "W2-SC-20261104-AESPA-DIRTY-WORK-TEASER-SUNCHEON-010",
@@ -3233,13 +3315,13 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
       "actual location reference"
     ],
     "catalogLinkStatus": "not-in-catalog",
-    "rightsNote": "KTO 안내서의 장소-작품 연결을 참조하는 기록이다. 사진·영상의 복제·재배포·2차 가공·상업 이용 권리를 부여하지 않으며 이미지 파일은 수집하지 않음.",
+    "rightsNote": "KTO 안내서의 장소-작품 연결을 참조하는 기록이다. 사진·영상의 복제·재배포·2차 가공·상업 이용 권리를 부여하지 않으며 이미지 파일은 수집하지 않음. 장소 참고사진은 Musecat의 현재 매장 사진으로 보완했다. 이 사진은 MV 실제 프레임이 아니며 재사용 권한은 미확인이다.",
     "shootingPermissionNote": "과거 촬영 이력은 현재 상업 촬영 허가·대관 가능 여부·운영 상태를 보장하지 않음. 실제 촬영 전 운영기관에 별도 확인 필요.",
     "caseOrigin": "r03-image-backfill-pending",
     "placeIds": [],
     "imageSourceUrl": "",
-    "placeImageUrl": "https://db.muse.cat/api/files/j0i2rhjrf3g2lnz/cn4thwxgzq5112j/1geOibOXn3T_c9Pd3hU1aT.jpeg?thumb=0x840",
-    "placeImageSourceUrl": "https://muse.cat/arcade/llrgh7vin4d8zx5",
+    "placeImageUrl": "",
+    "placeImageSourceUrl": "",
     "placeReferenceProposals": [
       {
         "name": "짱오락실 구리돌다리점",
@@ -3251,22 +3333,56 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
     ],
     "placeImageAssets": [
       {
-        "assetId": "ASSET-r03-kto-06",
+        "assetId": "ASSET-NCT127-REGULAR-ZZANG-GURI-PLACE-REF-01",
         "placeId": "",
         "placeName": "짱오락실 구리돌다리점",
-        "manifestPlaceName": "짱오락실 구리돌다리점",
-        "imageUrl": "https://db.muse.cat/api/files/j0i2rhjrf3g2lnz/cn4thwxgzq5112j/1geOibOXn3T_c9Pd3hU1aT.jpeg?thumb=0x840",
-        "sourceUrl": "https://muse.cat/arcade/llrgh7vin4d8zx5",
+        "manifestPlaceName": "Zzang Games Guri Doldari Branch",
+        "imageUrl": "https://musecat.app/_next/image?q=75&url=https%3A%2F%2Fdb-delta.musecat.app%2Fapi%2Ffiles%2Fz_legacy_photos%2Fcn4thwxgzq5112j%2F2qKWeIgtGCg_XxD19iQ7tv.jpeg%3Fthumb%3D680x0&w=3840",
+        "sourceUrl": "https://musecat.app/en/arcade/llrgh7vin4d8zx5",
+        "sourcePageUrl": "https://musecat.app/en/arcade/llrgh7vin4d8zx5",
         "imageType": "PLACE_REFERENCE_IMAGE",
-        "visualPreviewStatus": "WEB_IMAGE_PREVIEW_CONFIRMED",
-        "directHttpStatus": "IMAGE_PREVIEW_RENDERED_BY_WEB_REVIEW",
-        "localFileStatus": "EXTERNAL_URL_NOT_DOWNLOADED",
+        "visualPreviewStatus": "WEB_IMAGE_PREVIEW_RENDERED_VENUE_NAME_AND_ADDRESS_MATCHED",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
         "appRenderStatus": "NOT_TESTED",
-        "assignmentNote": "짱오락실 구리돌다리점 외관. 장소 참고사진.",
-        "assetFileName": "",
-        "localAssetPath": "",
-        "imageAuditDate": "2026-11-15",
-        "imageAuditStatus": "VENUE_MATCH_VISUALLY_REVIEWED"
+        "assignmentNote": "Musecat의 짱오락실 구리돌다리점 장소 페이지에서 확인되는 내부 오락기 참고사진. 현재 장소 내부 사진이며 NCT 127 MV 프레임이 아니다. MV 실제 촬영컷과 구분해 장소 참고 이미지로만 표시한다."
+      }
+    ],
+    "previousPlaceImageEvidence": {
+      "url": "https://db.muse.cat/api/files/j0i2rhjrf3g2lnz/cn4thwxgzq5112j/1geOibOXn3T_c9Pd3hU1aT.jpeg?thumb=0x840",
+      "sourceUrl": "https://muse.cat/arcade/llrgh7vin4d8zx5",
+      "assets": [
+        {
+          "assetId": "ASSET-r03-kto-06",
+          "placeId": "",
+          "placeName": "짱오락실 구리돌다리점",
+          "manifestPlaceName": "짱오락실 구리돌다리점",
+          "imageUrl": "https://db.muse.cat/api/files/j0i2rhjrf3g2lnz/cn4thwxgzq5112j/1geOibOXn3T_c9Pd3hU1aT.jpeg?thumb=0x840",
+          "sourceUrl": "https://muse.cat/arcade/llrgh7vin4d8zx5",
+          "imageType": "PLACE_REFERENCE_IMAGE",
+          "visualPreviewStatus": "WEB_IMAGE_PREVIEW_CONFIRMED",
+          "directHttpStatus": "IMAGE_PREVIEW_RENDERED_BY_WEB_REVIEW",
+          "localFileStatus": "EXTERNAL_URL_NOT_DOWNLOADED",
+          "appRenderStatus": "NOT_TESTED",
+          "assignmentNote": "짱오락실 구리돌다리점 외관. 장소 참고사진.",
+          "assetFileName": "",
+          "localAssetPath": "",
+          "imageAuditDate": "2026-11-15",
+          "imageAuditStatus": "VENUE_MATCH_VISUALLY_REVIEWED"
+        }
+      ],
+      "status": "UNAVAILABLE_IN_2026_12_02_CHECKPOINT_NO_VERIFIED_REPLACEMENT"
+    },
+    "supportingSources": [
+      {
+        "sourceId": "SRC-MUSECAT-ZZANG-GURI-PLACE-PHOTO",
+        "title": "짱오락실 구리돌다리점 — Musecat venue page",
+        "publisher": "Musecat",
+        "url": "https://musecat.app/en/arcade/llrgh7vin4d8zx5",
+        "mediaType": "VENUE_PHOTOGRAPH",
+        "role": "PLACE_REFERENCE_IMAGE_SOURCE",
+        "accessStatus": "IMAGE_SEARCH_PREVIEW_RENDERED; DIRECT_HTTP_AND_APP_RENDER_NOT_TESTED",
+        "summary": "구리시 검배로6번길 7에 있는 짱오락실 구리돌다리점의 현재 장소·내부 참고사진. NCT 127 MV 프레임으로 취급하지 않는다."
       }
     ]
   },
@@ -3618,18 +3734,36 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
         "placeId": "",
         "placeName": "인천아시아드주경기장",
         "manifestPlaceName": "인천아시아드주경기장",
-        "imageUrl": "https://www.ito.or.kr/images/bbs/galleryko/2021/middle/seogu_incheonasiadeujugyeonggijang_%282%29.jpg",
-        "sourceUrl": "https://www.ito.or.kr/bbs/bbsMsgDetail.do?bcd=galleryko&msg_seq=429&pgno=4",
+        "imageUrl": "https://www.insiseol.or.kr/sport/asiad/img/contents/facility.jpg",
+        "sourceUrl": "https://www.insiseol.or.kr/sport/asiad/introduce/facility.jsp",
         "imageType": "PLACE_REFERENCE_IMAGE",
         "visualPreviewStatus": "WEB_IMAGE_PREVIEW_CONFIRMED",
-        "directHttpStatus": "IMAGE_PREVIEW_RENDERED_BY_WEB_REVIEW",
+        "directHttpStatus": "HTTP_200_IMAGE_JPEG_2026_12_02",
         "localFileStatus": "EXTERNAL_URL_NOT_DOWNLOADED",
-        "appRenderStatus": "NOT_TESTED",
-        "assignmentNote": "NCT DREAM BOOM 복수 촬영지 중 인천아시아드주경기장 전용 대표사진. 기존 case.imageUrl은 다른 장소에 할당될 수 있으므로 장소 단위로 사용.",
+        "appRenderStatus": "EDGE_DECODED_IN_2026_12_02_CHECKPOINT",
+        "assignmentNote": "Official facility reference only, not a BOOM MV still. Reuse rights not cleared.",
         "assetFileName": "",
         "localAssetPath": "",
         "imageAuditDate": "2026-11-15",
-        "imageAuditStatus": "VENUE_MATCH_VISUALLY_REVIEWED"
+        "imageAuditStatus": "VENUE_MATCH_VISUALLY_REVIEWED",
+        "previousImageEvidence": {
+          "assetId": "ASSET-R03-KTO12-INCHON-ASiad",
+          "placeId": "",
+          "placeName": "인천아시아드주경기장",
+          "manifestPlaceName": "인천아시아드주경기장",
+          "imageUrl": "https://www.ito.or.kr/images/bbs/galleryko/2021/middle/seogu_incheonasiadeujugyeonggijang_%282%29.jpg",
+          "sourceUrl": "https://www.ito.or.kr/bbs/bbsMsgDetail.do?bcd=galleryko&msg_seq=429&pgno=4",
+          "imageType": "PLACE_REFERENCE_IMAGE",
+          "visualPreviewStatus": "WEB_IMAGE_PREVIEW_CONFIRMED",
+          "directHttpStatus": "IMAGE_PREVIEW_RENDERED_BY_WEB_REVIEW",
+          "localFileStatus": "EXTERNAL_URL_NOT_DOWNLOADED",
+          "appRenderStatus": "NOT_TESTED",
+          "assignmentNote": "NCT DREAM BOOM 복수 촬영지 중 인천아시아드주경기장 전용 대표사진. 기존 case.imageUrl은 다른 장소에 할당될 수 있으므로 장소 단위로 사용.",
+          "assetFileName": "",
+          "localAssetPath": "",
+          "imageAuditDate": "2026-11-15",
+          "imageAuditStatus": "VENUE_MATCH_VISUALLY_REVIEWED"
+        }
       }
     ],
     "actualShootImageAssets": [
@@ -5864,7 +5998,37 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
         "notes": "aespa Armageddon group dance scene; street/building number not specified in source."
       }
     ],
-    "rightsNote": "한국관광공사 안내서 27페이지에는 지하보도 장소 사진이 포함되나, 개별 원본 사진 URL을 별도 추출하지 못했다. 유사한 다른 지하보도 사진은 장소 일치가 확인되지 않아 미리보기로 연결하지 않았다."
+    "rightsNote": "한국관광공사 안내서 27페이지에는 지하보도 장소 사진이 포함되나, 개별 원본 사진 URL을 별도 추출하지 못했다. 유사한 다른 지하보도 사진은 장소 일치가 확인되지 않아 미리보기로 연결하지 않았다. Harian Disway의 MV 스틸을 실제 MV 이미지 후보로 연결했으며 별도 복제·재사용 권한은 확인되지 않았다. 개별 프레임과 정천 지하보도의 세부 촬영 지점은 아직 매핑하지 않았다.",
+    "actualShootImageAssets": [
+      {
+        "assetId": "ASSET-AESPA-ARMAGEDDON-MV-STILL-DISWAY-01",
+        "placeId": "",
+        "placeName": "aespa — Armageddon (Group Dance Scene)",
+        "manifestPlaceName": "aespa Armageddon MV corridor scene",
+        "imageUrl": "https://cms.disway.id/uploads/d3b0ba54de64c23dd844fa86bb18067b.png",
+        "sourceUrl": "https://harian.disway.id/read/788025/keren-abis-aespa-rilis-mv-armageddon-dengan-konsep-dark-dan-powerful",
+        "sourcePageUrl": "https://harian.disway.id/read/788025/keren-abis-aespa-rilis-mv-armageddon-dengan-konsep-dark-dan-powerful",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "WEB_IMAGE_PREVIEW_RENDERED_AND_ARTICLE_CAPTION_IDENTIFIES_MV_IMAGE",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "Harian Disway 2024-05-28 기사 본문에 삽입된 Armageddon MV 이미지로, 캡션이 YouTube SMTOWN MV 스틸임을 표시한다. 실제 MV 이미지로 연결하되 이 개별 프레임이 정천 지하보도의 특정 촬영 구간과 동일한지는 별도 매핑되지 않았다. 직접 HTTP·Edge 표시 및 재사용 권리는 미확인이다."
+      }
+    ],
+    "supportingSources": [
+      {
+        "sourceId": "SRC-HARIAN-DISWAY-ARMAGEDDON-MV-STILL-20240528",
+        "title": "Keren Abis! aespa Rilis MV Armageddon dengan Konsep Dark dan Powerful",
+        "publisher": "Harian Disway",
+        "publishedDate": "2024-05-28",
+        "url": "https://harian.disway.id/read/788025/keren-abis-aespa-rilis-mv-armageddon-dengan-konsep-dark-dan-powerful",
+        "mediaType": "ARTICLE_WITH_MV_STILL",
+        "role": "ACTUAL_MUSIC_VIDEO_STILL_SOURCE",
+        "accessStatus": "ARTICLE_REVIEWED; IMAGE_PREVIEW_RENDERED; DIRECT_HTTP_AND_APP_RENDER_NOT_TESTED",
+        "summary": "본문은 Armageddon MV 이미지와 YouTube SMTOWN 사진 크레딧을 표시한다. KTO의 별도 공식 가이드는 이 MV 그룹 댄스 장면의 촬영 장소로 수원 화서동 정천 지하보도를 명시한다. 이 개별 이미지의 정확한 촬영 지점 매핑은 단정하지 않는다."
+      }
+    ]
   },
   {
     "id": "chrome-r01-kto-gwangmyeong-cave-light-space",
@@ -7060,7 +7224,7 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
     "publication": "JYP Entertainment official video / VISITKOREA filming-location guide",
     "date": "2015-10-20 (official video publication; actual shoot date not stated)",
     "credit": "TWICE / JYP Entertainment; individual music-video location crew credits not shown in the inspected sources",
-    "imageUrl": "",
+    "imageUrl": "https://media.triple.guide/triple-cms/c_limit,f_auto,h_2048,w_2048/8cac2163-9041-42e9-a788-1c9f3823ca7a.png",
     "sourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=68&menuSn=862&vcontsId=217571",
     "locationProofStatus": "official-tourism-guide-explicit-mv-location-and-catalog-exact-match",
     "proofLabel": "KTO states TWICE “Like OOH-AHH” was filmed at Yongma Land; the 637 Place Master has an exact Yongma Land record.",
@@ -7142,6 +7306,21 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
         "locator": "JYP Entertainment official video index",
         "summary": "JYP official video index lists “OOH-AHH하게 (Like OOH-AHH)” with date 2015-10-20.",
         "strength": "ARTIST_LABEL_OFFICIAL"
+      }
+    ],
+    "imageSourceUrl": "https://world.nol.com/en/content/articles/6036d976-a7be-4ed6-8adc-8de0292403fb",
+    "actualShootImageAssets": [
+      {
+        "assetId": "IMG-B02-TWICE-OOHAHH-NOL-20261203",
+        "imageUrl": "https://media.triple.guide/triple-cms/c_limit,f_auto,h_2048,w_2048/8cac2163-9041-42e9-a788-1c9f3823ca7a.png",
+        "sourceUrl": "https://world.nol.com/en/content/articles/6036d976-a7be-4ed6-8adc-8de0292403fb",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "displayImageLabel": "뮤직비디오 장면 · 출처·이용권 확인 필요",
+        "assignmentNote": "NOL 원문이 공식 MV를 이미지 출처로 명시하고 용마랜드 회전목마 장면과 연결. 사진 재사용·상업 이용 권리 미확인.",
+        "originalWorkUrl": "https://youtu.be/0rtV5esQT6I",
+        "rightsStatus": "UNKNOWN_NOT_CLEARED",
+        "directHttpStatus": "HTTP_200_IMAGE_PNG_PNG_SIGNATURE_2026_12_03",
+        "appRenderStatus": "NOT_TESTED"
       }
     ]
   },

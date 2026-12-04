@@ -1,5 +1,5 @@
 'use strict';
-const V="fa3-v14-25-20261203-targeted-images-jeju-r01";
+const V="fa3-v14-25-20261204-ram-photo-jeju-map-r02";
 const SHELL=[
   "./",
   "index.html",
@@ -8,6 +8,7 @@ const SHELL=[
   "assets/stage21-visual-fixes.css",
   "assets/stage22-map-project-darkmode.css",
   "v14.25-requested-completion.css",
+  "assets/mobile-iphone-optimized-r01.css",
   "v14.20-user-requested-fixes.js",
   "v14.20-user-requested-fixes.css",
   "assets/geocoder-provider-config-v14.18.js",
@@ -67,7 +68,7 @@ const SHELL=[
   "icons/icon-512.png",
   "icons/icon-512-maskable.png"
 ];
-const COHORT=new Set(["assets/shootcase-evidence-v14.16.js","assets/location-resolution.R01.js","index.html","runtime-audit.js","v14.25-requested-completion.css","assets/map-coordinates-637-final.js","assets/map-engine-kakao-adapter-r0912.js","assets/address-coordinate-overrides-r0914-1-additions.js","shoot-case-library.html","editorial-reference-gallery.html","assets/place-content-relations.js","assets/shoot-case-library.js","assets/place-image-selection-r09-14-6.js","assets/place-image-repairs-r09-14-7.js","assets/location-resolution.R09.14.7-visual-reference-additions.js","assets/location-resolution.R09.14.7-place-image-index.js","assets/shoot-location-reference-library.js","assets/actual-shoot-cases.js","assets/shoot-location-references.js"]);
+const COHORT=new Set(["assets/shootcase-evidence-v14.16.js","assets/location-resolution.R01.js","index.html","runtime-audit.js","v14.25-requested-completion.css","assets/map-coordinates-637-final.js","assets/map-engine-kakao-adapter-r0912.js","assets/address-coordinate-overrides-r0914-1-additions.js","shoot-case-library.html","editorial-reference-gallery.html","assets/place-content-relations.js","assets/shoot-case-library.js","assets/place-image-selection-r09-14-6.js","assets/place-image-repairs-r09-14-7.js","assets/location-resolution.R09.14.7-visual-reference-additions.js","assets/location-resolution.R09.14.7-place-image-index.js","assets/shoot-location-reference-library.js","assets/actual-shoot-cases.js","assets/shoot-location-references.js","assets/mobile-iphone-optimized-r01.css"]);
 const shellUrl=f=>new URL(f,self.registration.scope).href;
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL.map(f=>new Request(shellUrl(f),{cache:'reload'}))))));
 // Do not take control of documents still open under the older release.

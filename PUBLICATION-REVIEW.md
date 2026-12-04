@@ -60,3 +60,21 @@
 ## 2026-12-03 targeted image and nationwide-map repair
 
 A limited repair was applied to five catalog representative-image rows, nine location-reference rows, the QA7 suppression rule affecting three reference rows, and nationwide map bounds. See `REPAIR_SCOPE_REPORT_20261203.md`. The app has not been run in Edge/iPhone and the package has not been deployed. Remote image HTTP responses and browser rendering remain unverified; no image reuse rights are inferred.
+
+
+## 2026-12-04 integrated submission candidate
+
+- Integrated build: `v14.25-20261204-submission-r01`; Service Worker cache `fa3-v14-25-20261204-submission-r01`.
+- Added iPhone responsive CSS as the last stylesheet on the three primary content pages and to the Service Worker shell/cohort.
+- Merged only selected R01C image-recovery fields into existing ShootCase IDs; no new ShootCase IDs were created.
+- Split Yangyang Janggyori Beach and JAN Beach into different URLs, source pages and image asset IDs while retaining both reference IDs and their existing case relation.
+- Static ID/inventory, syntax, Service Worker path, and data-byte preservation checks are recorded in `VALIDATION_REPORT_20261204.json`.
+- Actual Windows Edge/iPhone Safari rendering, GitHub upload/Pages deployment, Cloudflare deployment, and remote-image app rendering remain NOT RUN. External image reuse rights remain unconfirmed.
+
+
+## 2026-12-04 R02 follow-up — latest candidate
+
+- Current integrated build: `v14.25-20261204-ram-photo-jeju-map-r02`; Service Worker cache: `fa3-v14-25-20261204-ram-photo-jeju-map-r02`. This supersedes the R01 candidate identifiers above; R01 history is retained as a record.
+- RAM STUDIO (`fa3-new-269` / `R-PL-028`) now points to a YouTube Open Graph thumbnail from a place-promotional video whose title/description identify the Paju studio and street address. The asset is classified only as a place-reference thumbnail, **not** an actual MV still. The image endpoint response/app render and reuse rights are unverified.
+- Nationwide initial bounds are the union of all valid national distribution catalog coordinates and currently visible pins (637 catalog records; 25 Jeju region records). Minimum zoom-out is 5.5; nationwide fit cap is 6.6; existing bottom-right +/- controls remain. Coordinate ledger and location IDs are unchanged.
+- Static checks are recorded in `VALIDATION_REPORT_20261204_R02.json`. Edge/iPhone visual checks, GitHub Pages deployment and Cloudflare deployment remain NOT RUN.

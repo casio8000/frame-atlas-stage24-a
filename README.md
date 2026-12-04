@@ -1,22 +1,16 @@
-# FRAME ATLAS 3.0 — GitHub Pages 교체 패키지
+# FRAME ATLAS 3.0 — GitHub Pages 제출용 통합 수정본
 
-이 패키지는 사용자가 제공한 `APP_COMPLETENESS_DEV_20261201` 작업본에서 웹앱 게시에 필요한 파일만 추려 만든 단일 교체 후보입니다.
+- 통합 빌드: `v14.25-20261204-ram-photo-jeju-map-r02`
+- Service Worker cache: `fa3-v14-25-20261204-ram-photo-jeju-map-r02`
+- 상태: 제출용 파일 준비 완료 · GitHub 미게시 · 배포 미실시
+- 기반: 2026-12-03 장소 이미지·제주 전국지도 수정 후보
+- 반영: 기존 R01 내용 + 람스튜디오 장소 참고사진 후보 연결, 전국 지도 초기 범위에 제주 좌표 포함 및 초기 줌아웃 보정(R02)
+- 보존: 장소 637개, 기존 Place ID, 장소 참고목록 179개/Reference ID, 실제촬영사례 92건/ShootCase ID, 기존 지도 좌표 파일
 
-- 앱 빌드 표기: `v14.25-20261203-targeted-images-jeju-r01`
-- 서비스워커 캐시: `fa3-v14-25-20261203-targeted-images-jeju-r01`
-- 게시 대상: 기존 GitHub Pages 저장소의 웹 루트
-- 서버 설치나 npm 패키지 설치는 필요하지 않은 정적 웹앱입니다.
+## 게시 전 안내
 
-## 교체 절차
+이 ZIP은 기존 GitHub Pages 웹 루트에 반영하기 위한 별도 제출 후보입니다. 기존 저장소나 사용자 PC의 원본 파일을 자동으로 덮어쓰지 않습니다. GitHub 업로드·커밋·배포는 수행되지 않았습니다. 게시 전 `SUBMISSION_REPORT_20261204.md`의 미검증 항목을 확인하세요.
 
-1. 기존 GitHub 저장소를 별도 백업합니다.
-2. ZIP의 최상위 파일과 `assets/`, `icons/` 폴더를 저장소 웹 루트에 반영합니다.
-3. GitHub Pages가 저장소 루트(또는 기존 설정된 폴더)를 게시하도록 기존 설정을 유지합니다.
-4. 게시 후 Edge에서 강력 새로고침하고 앱 빌드 표기와 주요 기능을 확인합니다.
+R02 추가사항: 람스튜디오 대표사진은 장소 홍보영상의 1280×720 썸네일 후보이며 실제 뮤직비디오 촬영컷이 아닙니다. 원격 이미지 엔드포인트 직접 응답과 앱 렌더링은 확인되지 않았습니다. 전국 지도는 카탈로그 전체 좌표와 현재 표시 핀의 합집합으로 초기 범위를 계산하고 최소 줌아웃을 5.5로 낮췄습니다.
 
-이 ZIP은 게시 준비물입니다. GitHub 저장소에 업로드하거나 Pages를 실제 배포한 결과물은 아닙니다.
-
-
-## 2026-12-03 targeted image/map repair
-
-See `REPAIR_SCOPE_REPORT_20261203.md` for the exact scope, provenance notes, preservation checks, and verification limits. This package is prepared for manual review and has not been deployed to GitHub Pages.
+Windows Edge/iPhone Safari 실제 화면 테스트는 수행하지 않았으며, JAN Beach 이미지 URL은 서명형 CDN 주소로 2026-12-31 만료 예정입니다. 이미지 출처 링크는 이미지 재사용 권리를 의미하지 않습니다.
