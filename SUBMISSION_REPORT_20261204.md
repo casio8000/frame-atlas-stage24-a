@@ -100,3 +100,89 @@
 - Static verification is recorded in `VALIDATION_REPORT_20261204_R03.json`.
 - The R03 package is a separate review candidate. No GitHub push, Pages deployment, Cloudflare deployment, live Edge retest, or physical iPhone Safari test was performed.
 - Open items remain: RAM STUDIO thumbnail endpoint/app rendering is unverified; Jeju first-frame visual display is not yet confirmed in a real browser; full functional completeness and PC/iPhone personal-data backup/restore audit remain pending.
+
+
+## Static functional completeness check
+
+Source presence was confirmed for home/catalog/search/filter, detail/back, map + Leaflet/Kakao adapters, favorites/compare, projects, ShootCase and location-reference archives, editorial gallery, rental and production-spec filters, More and quality audit, and the JSON backup/restore safety flows. This is not proof that every interaction works in a browser.
+
+The existing backup system uses manual per-device JSON transfer; PC/iPhone changes do not auto-sync. Its internal backup/pre-update build markers still use the prior QA7 identifier even though the visible app build is R02/R03. Preserve that legacy compatibility until backup and restore round-trip tests prove a safe migration.
+
+The map data has 637 valid national coordinates, including 25 Jeju rows, and source code fits the initial nationwide bounds to all normalized catalog coordinates. Real Edge map rendering and Jeju visibility remain unverified. RAM STUDIO image loading also remains unverified.
+
+
+## R04 follow-up — personal-data backup build alignment
+
+The user-published Stage24-A R03 build was independently identified from GitHub Pages metadata. A read-only source audit then found that the app build marker and personal backup / pre-update snapshot / runtime diagnostics identities were not aligned. R04 is a separate candidate that corrects those labels and preserves old backup compatibility.
+
+- Unified app marker, pre-update snapshot identifier, JSON backup payload build, inline diagnostics, external `runtime-audit.js`, and Service Worker cache key to `v14.25-20261204-r04-backup-build-alignment`.
+- Preserved R03, R02, R01, QA7-era backups, known v14.20 backup formats, and tagged 3.0-v14.09–v14.25 backup compatibility.
+- Existing QA7 pre-update snapshots remain readable through the legacy download route; they are not removed. Legacy v2 partial backups remain merge-only.
+- Synthetic test verified 15 personal-data fields through JSON encode/decode and SHA-256 validation; tampered content was rejected. Fourteen backup build acceptance/rejection cases were checked.
+- 20 inline JavaScript blocks, 46 external JavaScript files, 7 CSS files, and all 66 service-worker shell paths passed static checks.
+- Core catalog, map coordinate, ShootCase, reference-list, and image-library files are byte-identical to the R03 parent. Inventory remains 637 places, 92 cases, 179 references.
+
+R04 has not been published. No personal browser storage, localStorage, IndexedDB, or user backup file was accessed. Windows Edge interaction, physical iPhone Safari, and personal-data restore testing remain NOT RUN.
+
+
+## R05 integrated pre-submission correction — 2026-12-04
+
+R05 was created after a broader review of the R04 candidate exposed additional omissions that had not been covered by its earlier, narrower validation:
+
+1. The main app build was R04 while the ShootCase archive's active review marker still read R03; the Editorial gallery had no matching build/cache metadata. All three served pages now declare the same R05 build, cache and review marker.
+2. R04's auto-snapshot download route checked only the current R04 and the QA7-era key. Although the restore converter accepted several legacy build versions, the download route could not discover all of those backups. R05 now scans all keys using the existing pre-update snapshot prefix, validates each wrapper and converted payload with the real restore converter, prefers R05, and otherwise selects the newest valid compatible snapshot. This discovery is read-only; existing snapshot entries are not overwritten or deleted.
+3. The R04 validator hardcoded catalog/case counts in its report and checked only the main HTML build marker. R05 dynamically executes the shipped source data to derive IDs, counts, coordinate validity and relation integrity, and checks build/cache metadata on all three served pages.
+
+### R05 source validation results
+
+- Place catalog 637/637 unique; ShootCase 92/92 unique; location references 179/179 unique.
+- 637 coordinate rows, 0 invalid/foreign coordinate rows; 25 Jeju catalog places.
+- 33 linked case relations, 0 unresolved case IDs; 0 ShootCase rows reference an unknown Place ID.
+- 24 inline JavaScript blocks, 46 external JavaScript files and 7 CSS files pass syntax/parse checks.
+- 66 Service Worker shell entries exist; all 20 cohort entries are in the shell.
+- Backup compatibility tests: 15 build cases; 15 synthetic personal-data fields round-trip; SHA-256 tampering rejected; legacy v2 backup remains merge-only.
+- Snapshot tests confirm current-build preference, newest-compatible fallback, corrupt/future/invalid entries skipped, and no storage mutation.
+- Six protected data files (catalog base/additions, map coordinates, actual ShootCases, location references and image library) are byte-identical to R03.
+
+### Outstanding warning and release boundary
+
+The broader link scan found seven literal report links in the admin/quality screen whose target files are absent from the supplied source package and return 404 on the current GitHub `main`. These are two Editorial visual-match documents and five v13.08 audit/review/repair documents. The paths are listed in the R05 validation JSON. Their original bytes were not available in the working container or current GitHub repository, so replacement content was not fabricated and the links were not silently removed. This is a known admin/quality-screen defect remaining open.
+
+RAM STUDIO's current thumbnail remains a place-promotional YouTube thumbnail, not an actual MV still; its endpoint and app rendering are unverified. R05 does not substitute an image from a different Paju cyclorama studio. Actual Edge, iPhone Safari, live Kakao map, live remote-image, live backup/restore, and GitHub Pages deployment checks were not performed.
+
+**R05 is a statically validated review candidate, not a release-cleared production package.** Do not treat the PASS results as proof of real browser/device operation or publish it as fully approved while the seven missing report links and the runtime/device checks remain unresolved.
+
+
+## R06 integrated recovery-safety correction — 2026-12-04
+
+R06 is based on the direct R05 parent. Additional source review found restore/snapshot protection gaps, so the following were fixed in the isolated candidate:
+
+- SHA-256 integrity now covers build and source context plus the personal-data payload; unsupported/absent hashes and incompatible build IDs fail closed.
+- Device type and same-origin storage context are evaluated before restore. Known cross-device-class imports are blocked; memo and direct-upload photos remain on the destination device when storage context is different or unknown.
+- Failed/volatile primary saves do not schedule IndexedDB mirrors or automatic snapshots. Mirror writes are sourced only from a verified primary store and are read back before reporting success.
+- Async IndexedDB recovery rechecks local primary state before applying a copy, avoiding overwriting a newer save.
+- Place deletion tombstones survive reload and older-backup merges; delete first requires a protection record. Custom Place IDs colliding with base/retired IDs are rejected.
+
+The R06 regression harness passed 14/14 synthetic cases. The full validator dynamically re-executed shipped data and confirms 637 places, 92 ShootCases, 179 location references, 33 resolved case links, 637 coordinate rows and 25 Jeju places. Six critical data files are byte-identical to both R03 and direct parent R05.
+
+**Remaining release blockers:** seven admin/quality links still target missing original reports; RAM STUDIO image rendering and Jeju live map viewport are unverified; JAN Beach has a reported signed-URL expiry of 2026-12-31; physical Windows Edge/iPhone Safari, real personal-data backup/restore, remote image checks and live deployment were not performed. Device context is not cryptographic hardware identity. R06 remains a review candidate and must not be described as published or fully accepted.
+
+
+## R07 — admin/quality report-link safeguard
+
+A further broad audit found seven historical admin/quality report targets absent from both the current package and the current Stage24-A `main` source. R07 changes those seven UI items from active anchors to disabled “원문 미확보” notices. Each notice retains the exact original relative path and its recorded historical SHA-256. `SOURCE_REPORT_RECOVERY_REGISTER_20261204.md` lists all seven and the exact restoration procedure.
+
+No original report content was fabricated, summarized in place of the original, or deleted from an available source archive. The historical report content gate remains open until the exact source files are recovered and SHA-verified. R07 adds two dedicated regression tests for the seven links and their recovery register.
+
+The previous R06 14/14 device-safe backup/restore synthetic regression tests and comprehensive data-integrity results are retained unchanged. The new R07 build/cache identity is `v14.25-20261204-r07-admin-links-safeguard` / `fa3-v14-25-20261204-r07-admin-links-safeguard`. Six protected catalog/map/case/reference/image files remain byte-identical to R05, R03 and prior candidate lineage.
+
+**R07 status:** static/source and synthetic checks only; review candidate, not release-cleared. RAM STUDIO actual image display, first-frame Jeju map visibility, JAN Beach expiring signed URL, external photo rights, live Edge/iPhone behavior, real personal-data backup/restore and live deployment are still not verified.
+
+
+## R08 — fail-closed backup/restore handler entry points
+
+A further failure-path audit found that the visible backup and restore event handlers used legacy fallback functions when the integrity-checked safety handlers were unavailable. The legacy versions did not enforce the current SHA-256 envelope, build provenance or device-local field policy. R08 removes these fallback calls from the main backup button, More-menu backup, photo-save recovery backup, and restore file input: if `window.exportBackup` or `window.handleRestore` is not initialized, the action stops and no older implementation is invoked. The existing verified handlers remain the only UI path.
+
+The automatic pre-update snapshot and photo-save recovery messages were corrected to say that a download was requested and must be checked in the browser download list, rather than asserting that the file had been saved. Six R08-specific regression tests pass. They cover the main backup button, More-menu backup, photo-save recovery backup, restore input, presence of the integrity-checked handlers, and the distinction between requesting a download and confirming that a file was saved. R07's seven disabled original-report links, their original paths and historical checksums remain intact.
+
+**R08 status:** source/synthetic verification only, not release-cleared. User records, Place IDs, maps and image datasets were not changed by the R08 handler patch.

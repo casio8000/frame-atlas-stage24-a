@@ -93,5 +93,76 @@
     "PC/iPhone personal-data backup/restore test",
     "RAM STUDIO image endpoint/app render verification",
     "Jeju first-frame map visual verification"
+  ],
+  "functional_completeness_static_inventory": {
+    "modules_present": {
+      "home_view": true,
+      "place_catalog_and_search": true,
+      "region_space_mood_image_filters": true,
+      "detail_view_and_navigation_return": true,
+      "map_view_leaflet_fallback": true,
+      "map_view_kakao_adapter": true,
+      "favorites": true,
+      "comparison": true,
+      "shoot_projects": true,
+      "actual_shoot_case_archive": true,
+      "location_reference_library": true,
+      "editorial_reference_gallery": true,
+      "rental_and_production_spec_filters": true,
+      "more_and_quality_audit": true,
+      "personal_data_json_export_import": true,
+      "backup_integrity_and_restore_preview": true,
+      "pre_mutation_local_guard_and_indexeddb_mirror": true
+    },
+    "search_regression_source_check": {
+      "query": "물의 정원",
+      "normalized_query": "물의정원",
+      "exact_local_mapping": "fa3-new-223",
+      "status": "STATIC_MAPPING_PRESENT_INTERACTION_NOT_RUN"
+    },
+    "map_source_check": {
+      "distribution_rows": 637,
+      "valid_coordinate_rows": 637,
+      "jeju_rows": 25,
+      "jeju_valid_coordinate_rows": 25,
+      "nationwide_fitbounds_uses_all_normalized_catalog_coordinates": true,
+      "edge_visual_first_view_jeju_confirmation": "NOT_RUN"
+    },
+    "personal_data_safety_check": {
+      "export_schema": "v3 JSON; personal record arrays/objects and uploaded photo records included by safety export path",
+      "restore_controls": "validate + SHA-256 check + preview + merge/replace options + rollback checks present",
+      "local_preupdate_snapshot": "present",
+      "indexeddb_mirror_and_six_hour_snapshot_logic": "present",
+      "cross_device_auto_sync": "NOT_PRESENT; UI states PC/iPhone changes do not automatically sync",
+      "backup_internal_build_marker": "still v14.25-r09.14.9-requested-completion-2026-11-30-image-qa7 while visible app build is R02/R03; do not change without preserving compatibility for existing backups and pre-update snapshots"
+    },
+    "runtime_interaction_status": "NOT_RUN",
+    "runtime_interaction_blocker": "Automation browser run did not start because the connected browser-automation wallet balance was -0.02 USD. Existing connected Edge tab access is read-only; no clicks or data mutations were attempted."
+  },
+  "next_priorities": [
+    {
+      "priority": "P0",
+      "item": "Open the R03 candidate in Edge and verify the home link reads 92 cases / 179 location references; also inspect startup errors and cache identity."
+    },
+    {
+      "priority": "P0",
+      "item": "Run non-destructive Edge smoke tests for map first viewport/Jeju, map +/- controls, search/filter, detail/back, favorites, projects, case archive, editorial, rental, More."
+    },
+    {
+      "priority": "P0",
+      "item": "Audit backup build marker migration and run backup export → hash check → merge preview → rollback-safe restore tests on separate test profiles; preserve QA7-era backup compatibility."
+    },
+    {
+      "priority": "P1",
+      "item": "Verify RAM STUDIO image endpoint and actual app rendering; keep unresolved until directly loaded."
+    },
+    {
+      "priority": "P1",
+      "item": "Verify mobile iPhone Safari layout and PC/iPhone backup/restore transfer. Cross-device automatic sync is not currently implemented."
+    },
+    {
+      "priority": "P2",
+      "item": "After functionality passes, prioritize mobile screen composition and simplify More menu per the revised project plan."
+    }
   ]
 }
