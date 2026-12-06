@@ -1,5 +1,5 @@
 'use strict';
-const V="fa3-v14-30-20261206-r14-comprehensive-redesign";
+const V="fa3-v14-32-20261206-r15-p1-detail-only-video-thumbnails";
 const SHELL=[
   "./",
   "index.html",
@@ -32,6 +32,7 @@ const SHELL=[
   "assets/place-image-workflow-repair-r10.js",
   "assets/place-image-stability-r12.js",
   "assets/place-image-r14-fixes.js",
+  "assets/r15-image-recovery.js",
   "assets/r14-design-system.css",
   "assets/r14-smart-features.js",
   "assets/image-original-archive-g6-r01.js",
@@ -83,6 +84,7 @@ const COHORT=new Set(["assets/image-original-archive-g6-r01.js","assets/shootcas
   "assets/place-image-workflow-repair-r10.js",
   "assets/place-image-stability-r12.js",
   "assets/place-image-r14-fixes.js",
+  "assets/r15-image-recovery.js",
   "assets/r14-design-system.css",
   "assets/r14-smart-features.js",
   "assets/c13-c14-safe-workflow-v1.js","assets/image-asset-trust-v14.25.js","assets/location-resolution.R09.14.7-visual-reference-additions.js","assets/location-resolution.R09.14.7-place-image-index.js","assets/shoot-location-reference-library.js","assets/actual-shoot-cases.js","assets/shoot-location-references.js","assets/mobile-iphone-optimized-r01.css"]);
