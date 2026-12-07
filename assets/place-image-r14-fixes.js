@@ -247,8 +247,9 @@
  shootCasePosterFixes.forEach(function(pf){
   var c=cases.find(function(x){return x&&x.id===pf.id;});
   if(!c)return;
-  var existing=arr(c.actualShootImageAssets).filter(function(a){return a&&a.assetId!==pf.assetId;});
-  c.actualShootImageAssets=[{
+  var existingPosters=arr(c.officialPosterAssets).filter(function(a){return a&&a.assetId!==pf.assetId;});
+  c.actualShootImageAssets=arr(c.actualShootImageAssets).filter(function(a){return a&&a.assetId!==pf.assetId&&a.imageType!=='OFFICIAL_POSTER'&&a.displayImageType!=='OFFICIAL_POSTER';});
+  c.officialPosterAssets=[{
    assetId:pf.assetId,
    imageUrl:pf.imageUrl,
    url:pf.imageUrl,
@@ -259,7 +260,7 @@
    displayImageLabel:pf.label,
    placeName:pf.placeName,
    assignmentNote:pf.note
-  }].concat(existing);
+  }].concat(existingPosters);
   updatedShootCases.push(pf.id);
  });
 

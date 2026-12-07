@@ -157,8 +157,16 @@
       var pts=(bounds&&Array.isArray(bounds.points))?bounds.points:(Array.isArray(bounds)?bounds:[]);if(!pts.length)return this;
       var b=new km.LatLngBounds();pts.forEach(function(p){if(Number.isFinite(Number(p[0]))&&Number.isFinite(Number(p[1])))b.extend(latLng(p));});
       var pad=options&&options.padding,top=0,right=0,bottom=0,left=0;
-      if(Array.isArray(pad)&&pad.length===2){top=Number(pad[0][0])||0;left=Number(pad[0][1])||0;bottom=Number(pad[1][0])||0;right=Number(pad[1][1])||0;}
-      this.native.setBounds(b,top,right,bottom,left);return this;
+      if(Array.isArray(pad)&&pad.length===2){
+        if(Array.isArray(pad[0])){top=Number(pad[0][0])||0;left=Number(pad[0][1])||0;bottom=Number(pad[1][0])||0;right=Number(pad[1][1])||0;}
+        else{top=bottom=Number(pad[0])||0;left=right=Number(pad[1])||0;}
+      }
+      this.native.setBounds(b,top,right,bottom,left);
+      if(options&&Number.isFinite(Number(options.maxZoom))){
+        var minAllowedLevel=Math.max(this._minLevel,Math.min(this._maxLevel,Math.round(18-Number(options.maxZoom))));
+        if(Number(this.native.getLevel())<minAllowedLevel){this.native.setLevel(minAllowedLevel);}
+      }
+      return this;
     };
     MapFacade.prototype.invalidateSize=function(){try{this.native.relayout();}catch(_e){}return this;};
     MapFacade.prototype.on=function(name,fn){(this._events[name]||(this._events[name]=[])).push(fn);return this;};

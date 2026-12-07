@@ -1,11 +1,10 @@
-/* FRAME ATLAS v14.20 — failure-safe split data bootstrap.
+/* FRAME ATLAS v14.30 — failure-safe split data bootstrap with synchronous bundled library fallback.
  * Public editorial reference data only. Does not read or write personal records.
- * Candidate only; remote Cloudflare release is not published/configured yet.
  */
 (function (window, document) {
   'use strict';
   const CONFIG = Object.freeze({
-    release: 'v14.20',
+    release: 'v14.30',
     immutableReleasePath: '/frame-atlas/data/fa-data-14.20-r01-studio-sym-place-refs-20261121/',
     localAssetPath: 'assets/editorial-reference-runtime-v14.20-r01.json',
     fileName: 'assets/editorial-reference-runtime-v14.20-r01.json',
@@ -96,7 +95,7 @@
       await cache.put(key, new Response(bytes.slice(0), {
         headers: { 'Content-Type': 'application/json; charset=utf-8', 'X-FA-Release': CONFIG.release, 'X-FA-SHA256': CONFIG.sha256 }
       }));
-    } catch (error) {
+    } catch (_error) {
       // Public-data cache is best-effort; a valid network response remains usable.
     }
   }
@@ -110,27 +109,73 @@
     return decodeAndVerify(await response.arrayBuffer(), 'last-known-good cache');
   }
 
+  function loadScript(src) {
+    return new Promise(function (resolve, reject) {
+      var sc = document.createElement('script');
+      sc.src = src;
+      sc.onload = function () { resolve(true); };
+      sc.onerror = function () { reject(new Error('Failed to load ' + src)); };
+      document.head.appendChild(sc);
+    });
+  }
+  function buildBundledPayload() {
+    var tax = window.FRAME_ATLAS_EDITORIAL_TAXONOMY || {};
+    var refsObj = window.FRAME_ATLAS_EDITORIAL_REFERENCES || {};
+    var cats = window.FRAME_ATLAS_EDITORIAL_CATEGORIES || [];
+    var refs = Object.values(refsObj);
+    if (!refs.length) throw new Error('Bundled editorial references unavailable.');
+    return validatePayload({
+      majorCategories: tax.majorCategories || [],
+      subcategories: tax.subcategories || [],
+      facets: tax.facets || {},
+      references: refs,
+      frameAtlasCategoryMap: cats,
+      classificationGuardrails: [
+        '에디토리얼 참고자료는 구도·빛·색감·포즈 연구용이며, 원문 확인 없이 특정 장소의 실제 촬영 사례로 단정하지 않습니다.'
+      ],
+      placeLinkPolicy: {
+        description: '장소 대표사진과 에디토리얼 참고 화보를 분리하여 관리합니다.',
+        linkageRules: ['확인된 촬영지 관계(confirmedPlaceIds / relation)만 장소 연결 근거로 사용합니다.']
+      }
+    });
+  }
+  async function loadBundledScriptFallback() {
+    if (!window.FRAME_ATLAS_EDITORIAL_TAXONOMY || !window.FRAME_ATLAS_EDITORIAL_CATEGORIES) {
+      await loadScript('assets/editorial-reference-meta.js');
+    }
+    if (!window.FRAME_ATLAS_EDITORIAL_REFERENCES || !Object.keys(window.FRAME_ATLAS_EDITORIAL_REFERENCES).length) {
+      await loadScript('assets/editorial-reference-library.js');
+    }
+    return buildBundledPayload();
+  }
+
   setStatus('분류·참고자료 데이터 연결 중입니다. 정적 미리보기는 먼저 표시됩니다.', false);
   window.FRAME_ATLAS_EDITORIAL_DATA_CONFIG = CONFIG;
   window.FRAME_ATLAS_EDITORIAL_DATA_READY = (async function () {
+    // Under file:// or when bundled scripts are already loaded, use verified bundled data immediately if fetch/cache cannot run.
+    if (window.location && window.location.protocol === 'file:' && window.FRAME_ATLAS_EDITORIAL_TAXONOMY && window.FRAME_ATLAS_EDITORIAL_REFERENCES) {
+      return buildBundledPayload();
+    }
     let networkError;
     try {
       return await fetchAndVerify(primaryUrl());
     } catch (error) {
       networkError = error;
     }
-    // If an immutable Cloudflare origin is configured but unreachable/CORS-blocked,
-    // try the same-origin bundled copy before the last-known-good cache.
     if (window.FRAME_ATLAS_DATA_BASE_URL) {
       try { return await fetchAndVerify(new URL(CONFIG.localAssetPath, window.location.href).href); }
       catch (fallbackError) { networkError = new Error(String(networkError && networkError.message || networkError) + ' | bundled fallback: ' + String(fallbackError && fallbackError.message || fallbackError)); }
     }
     try { return await loadLastKnownGood(); }
-    catch (cacheError) {
-      throw new Error(String(networkError && networkError.message || networkError) + ' | cache fallback: ' + String(cacheError && cacheError.message || cacheError));
+    catch (_cacheError) {
+      try { return await loadBundledScriptFallback(); }
+      catch (scriptError) {
+        throw new Error(String(networkError && networkError.message || networkError) + ' | script fallback: ' + String(scriptError && scriptError.message || scriptError));
+      }
     }
   })().then(function (data) {
     if (statusNode) statusNode.hidden = true;
+    document.documentElement.classList.remove('gallery-data-unavailable');
     return data;
   }).catch(function (error) {
     setStatus('분류 데이터 연결 또는 검증에 실패했습니다. 정적 미리보기와 원문 링크는 유지되며 검색·필터는 사용할 수 없습니다. (' + String(error && error.message || error) + ')', true);

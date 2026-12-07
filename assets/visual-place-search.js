@@ -162,9 +162,14 @@
       status('참고 이미지, 키워드 또는 시각 조건 중 한 가지 이상을 입력·선택하세요.');return;
     }
     const criteria={query,region,tagIds,categoryIds,paletteHints,categories:getCategories()};
+    const host=$('faVpsResults');if(!host)return;
+    if(!window.__faEditorialLibraryFullLoaded&&typeof window.__faEnsureEditorialReferenceLibrary==='function'){
+      status('에디토리얼 참고자료 데이터를 불러오는 중입니다…');
+      window.__faEnsureEditorialReferenceLibrary().then(()=>{runSearch();});
+      return;
+    }
     const rows=ENGINE.rankPlaces(getPlaces(),criteria,getReferences(),getTaxonomy(),12);
     state.results=rows;state.hasSearched=true;
-    const host=$('faVpsResults');if(!host)return;
     if(!rows.length){
       host.innerHTML='<div class="fa-vps-empty">입력한 조건과 직접 연결되는 장소가 없습니다. 조건을 조금 줄이거나 유사한 표현의 키워드를 사용해 보세요. 장소 분류·시각 특성 데이터가 아직 충분하지 않은 곳은 결과에서 빠질 수 있습니다.</div>';
       status('일치하는 장소가 없습니다. 조건을 넓혀 다시 검색해 보세요.');return;
@@ -207,6 +212,7 @@
     document.addEventListener('click',onClick);
     document.addEventListener('change',onChange);
     document.addEventListener('input',onInput);
+    document.addEventListener('toggle',e=>{if(e.target&&e.target.id==='faVisualPlaceSearch'&&e.target.open&&!window.__faEditorialLibraryFullLoaded&&typeof window.__faEnsureEditorialReferenceLibrary==='function')window.__faEnsureEditorialReferenceLibrary();},true);
     ['dragenter','dragover','dragleave','drop'].forEach(type=>document.addEventListener(type,onDrag));
     const app=document.getElementById('appContent');
     if(app){const observer=new MutationObserver(()=>{if(document.getElementById('searchPanel')&&!document.getElementById('faVisualPlaceSearch'))mount();});observer.observe(app,{childList:true,subtree:true});}

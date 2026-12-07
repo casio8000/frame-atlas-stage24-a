@@ -22,7 +22,7 @@
    var started=Date.now(),done=false,timer=null,img;
    try{img=new ImageCtor();}catch(error){resolve({status:'probe_error',loadMs:0,width:0,height:0,error:cleanText(error&&error.message||error,240)});return;}
    function finish(status){if(done)return;done=true;if(timer)clearTimeout(timer);if(img){img.onload=null;img.onerror=null;img.onabort=null;}var width=img?Number(img.naturalWidth)||0:0,height=img?Number(img.naturalHeight)||0:0;try{if(img)img.src='';}catch(_e){}resolve({status:status,loadMs:Math.max(0,Date.now()-started),width:width,height:height});}
-   img.onload=function(){finish(img.naturalWidth>0&&img.naturalHeight>0?'loaded':'empty_image');};
+   img.onload=function(){if(!(img.naturalWidth>0&&img.naturalHeight>0)){finish('empty_image');return;}if(typeof img.decode==='function'){img.decode().then(function(){finish('loaded');},function(){finish('probe_error');});}else finish('loaded');};
    img.onerror=function(){finish('load_failed_or_blocked');};
    img.onabort=function(){finish('aborted');};
    timer=setTimeout(function(){finish('timeout');},options.timeoutMs||TIMEOUT_MS);
