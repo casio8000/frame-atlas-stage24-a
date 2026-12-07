@@ -1,7 +1,19 @@
+# FRAME ATLAS 3.0 — R10 review candidate
+
+- Current candidate: `v14.27-20261206-r10-intro-home-image-repair`
+- Status: `REVIEW_CANDIDATE_NOT_PUBLISHED`
+- Input archive: `FRAME_ATLAS_R08_IMAGE_TRUST_WORK_COMPLETE_20261205(2).zip`
+- Input SHA-256: `0fc73cb2bade962100edb5ef844b0e449fc13c38ed64cbf1392216e205a6a34b`
+- Validation: 48/48 automated tests; 637 Places / 92 ShootCases / 179 location references; six protected source files byte-identical
+- This candidate corrects the intro, home primary cards, RAM STUDIO cover/reference image, LAYER names, Taekwondowon image priority and selected shoot-case media display.
+- External image display, G6 browser IndexedDB behavior, Edge/iPhone visual checks and publication are not verified/performed.
+
+---
+
 # FRAME ATLAS 3.0 — R08 fail-closed backup and restore handlers
 
-- Candidate build: `v14.25-20261204-r08-fail-closed-backup-handlers`
-- Service Worker cache: `fa3-v14-25-20261204-r08-fail-closed-backup-handlers`
+- Candidate build: `v14.25-20261205-r08-image-asset-trust-complete`
+- Service Worker cache: `fa3-v14-25-20261205-r08-image-asset-trust-complete`
 - Direct parent: R07 `v14.25-20261204-r07-admin-links-safeguard`
 - Official preserved baseline: FRAME ATLAS 3.0 v14.09
 - Status: **isolated review candidate — not published, not production-approved**
@@ -64,3 +76,12 @@ No official v14.09 source, R03/R05 parent, live GitHub repository, browser stora
 - The pre-update snapshot and photo-save recovery messages describe a download request, not an already completed save. The user is instructed to verify the file in the browser download list.
 - Six R08-specific regression tests cover the main backup button, More-menu backup, photo-save recovery backup, restore input, integrity-checked handler presence and non-premature download/save wording.
 - R07 historical admin-report notices and their SHA-256 recovery register remain unchanged.
+
+
+## R12 update · 2026-12-06
+
+- Intro creator credit remains visible on desktop and mobile; one “장소 탐색 시작하기” action and original app icon are retained.
+- Home starts with a randomized designated-cover location, labels the recent section “새로 추가한 장소”, and uses four equal navigation cards, one full-width explanation row, and four equal metric cards.
+- The R12 image layer is scoped to the 15 reported Place IDs. Existing unrelated catalog images and the six protected data files are preserved. Common Ground uses the Seoul City tourism source, not VisitKorea.
+- Janglim Port uses the Saha District official tourism image, with the Busan Tourism archive image as a fallback. Venue-only images, actual-shoot photos, and video thumbnails remain distinct media types.
+- Build: `v14.28-20261206-r12-home-image-stability`. This is a review candidate, not a published build.

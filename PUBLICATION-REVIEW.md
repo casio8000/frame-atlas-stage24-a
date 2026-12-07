@@ -1,3 +1,20 @@
+# FRAME ATLAS v14.27 R10 공개 전 검토 기록
+
+## 최신 후보 상태 (2026-12-06)
+
+- 현재 후보: `v14.27-20261206-r10-intro-home-image-repair`
+- 입력: `FRAME_ATLAS_R08_IMAGE_TRUST_WORK_COMPLETE_20261205(2).zip`
+- 입력 SHA-256: `0fc73cb2bade962100edb5ef844b0e449fc13c38ed64cbf1392216e205a6a34b`
+- 자동 회귀 테스트: 48/48 통과
+- 데이터: 장소 637 / 촬영 사례 92 / 장소 참고 179, ID 수량 보존
+- 보호 핵심 데이터 6개 파일: 업로드 원본과 바이트 동일
+- 브라우저 표시·외부 사진 URL·G6 IndexedDB·Edge/iPhone 시각 검증: 미확인
+- GitHub/Cloudflare 게시: 미실시. 이 패키지는 공개 승인본이 아님.
+
+아래의 기존 검토 내용은 이전 작업본과 이전 후보에 대한 이력이며, 이번 R10 입력본을 설명하는 내용이 아니다.
+
+---
+
 # FRAME ATLAS 공개 교체 패키지 검토 기록
 
 작성일: 2026-12-03 (KST)
@@ -184,3 +201,12 @@ R07 remains `REVIEW_CANDIDATE_NOT_PUBLISHED`; no GitHub Pages/Cloudflare deploym
 R08 is derived directly from R07. It removes the runtime fallback from every reviewed backup and restore UI entry point to older functions that do not enforce the current integrity envelope and device-local restore policy. The main backup button, More-menu backup and photo-save recovery backup now stop if the safe export handler is unavailable; the restore file input stops if the safe restore handler is unavailable. The pre-update snapshot and photo-save recovery messages no longer claim a file is saved merely because a download link was clicked. Six dedicated regression tests cover the main backup button, More-menu backup, photo-save recovery backup, restore input, integrity-checked handler presence and download/save wording.
 
 R07's disabled historical report notices and the exact-source recovery register are preserved. The seven source reports remain unavailable, so historical admin/quality content recovery remains `HOLD`. R08 is a review candidate only; no Edge/iPhone/remote image/live deployment test was performed.
+
+
+## R12 publication review · 2026-12-06
+
+**Decision: HOLD / REVIEW CANDIDATE ONLY.**
+
+The requested intro creator credit, four-card home layout, random first home feature, recent section label and aligned image-status metrics are present in the source. The R12 image repair layer is scoped to the reported venue records, marks rejected URLs explicitly, and avoids VisitKorea sources for Common Ground. Six protected data files match the uploaded R08 source byte-for-byte; inventories remain 637/92/179. Automated regression tests pass 58/58.
+
+**Not release-cleared:** external image URLs have not been tested for successful loading in the target Edge/iPhone browsers; no live screenshot/visual confirmation has been performed; G6 IndexedDB behavior has not been validated in the user's browser; no GitHub/Cloudflare publication has been made.
