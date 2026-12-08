@@ -87,8 +87,8 @@
   }
 
   .top-actions .btn {
-    min-height: 40px !important;
-    min-width: 40px !important;
+    min-height: 44px !important;
+    min-width: 44px !important;
     padding: 8px 9px !important;
     font-size: 10px !important;
     white-space: nowrap !important;
@@ -395,7 +395,7 @@
   #appContent .hero-reference-links a {
     display: inline-flex !important;
     align-items: center !important;
-    min-height: 36px !important;
+    min-height: 44px !important;
     font-size: 10px !important;
     line-height: 1.4 !important;
   }
@@ -503,7 +503,8 @@
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
-    min-height: 42px !important;
+    min-height: 44px !important;
+    min-width: 44px !important;
     padding: 8px 9px !important;
     font-size: 10px !important;
     line-height: 1.35 !important;
@@ -529,7 +530,8 @@
   #appContent .chip,
   #appContent .sort-chip {
     flex: 0 0 auto !important;
-    min-height: 40px !important;
+    min-height: 44px !important;
+    min-width: 44px !important;
     padding: 8px 11px !important;
     font-size: 10px !important;
   }
@@ -621,7 +623,8 @@
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
-    min-height: 42px !important;
+    min-height: 44px !important;
+    min-width: 44px !important;
     max-width: 100% !important;
     padding: 8px 10px !important;
     font-size: 10px !important;
@@ -636,8 +639,8 @@
   }
 
   #appContent .location-card .card-image-search a {
-    min-width: 38px !important;
-    min-height: 38px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
   }
 
   #appContent .section {
@@ -776,7 +779,8 @@
 
   #appContent .fa19-map-toolbar button,
   #appContent .fa19-map-toolbar-r098 button {
-    min-height: 40px !important;
+    min-height: 44px !important;
+    min-width: 44px !important;
   }
 
   /* Detail, projects, compare and More: stack columns without shrinking controls. */
@@ -1031,7 +1035,8 @@
   }
 
   .top-actions .btn {
-    min-width: 38px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
     padding-inline: 7px !important;
     font-size: 9px !important;
   }
@@ -1178,7 +1183,8 @@
 
   body:has(.shell .results) .filter {
     flex: 0 0 auto !important;
-    min-height: 40px !important;
+    min-height: 44px !important;
+    min-width: 44px !important;
     padding: 8px 11px !important;
     font-size: 10px !important;
     white-space: nowrap !important;
@@ -1262,7 +1268,7 @@
   body:has(.shell .results) .actions a {
     display: inline-flex !important;
     align-items: center !important;
-    min-height: 42px !important;
+    min-height: 44px !important;
     font-size: 11px !important;
   }
 }
@@ -1305,7 +1311,8 @@
 
   body:has(.toolbarline) button,
   body:has(.toolbarline) .filter-actions a {
-    min-height: 40px !important;
+    min-height: 44px !important;
+    min-width: 44px !important;
     font-size: 11px !important;
   }
 }
@@ -1314,5 +1321,129 @@
   body:has(.toolbarline) .static-grid,
   body:has(.toolbarline) .cards {
     grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+
+/* Stage 2 iPhone Touch Target & Inline-Cascade Override (44x44px minimum + responsive landscape safety) */
+@media (max-width: 760px), (max-width: 932px) and (orientation: landscape) and (pointer: coarse) {
+  html body .topbar .top-actions .btn,
+  html body .topbar .top-actions a,
+  html.fa-editorial-refresh body .topbar .top-actions .btn {
+    min-width: 44px !important;
+    min-height: 44px !important;
+  }
+
+  html body #appContent .chip,
+  html body #appContent .sort-chip,
+  html body #appContent .scout-preset,
+  html body #appContent .home-quick-actions a,
+  html body #appContent .home-quick-actions button,
+  html body #appContent .hero-reference-links a,
+  html body #appContent .fa-unified-toolbar .btn,
+  html body #appContent .home-photo-action-summary {
+    min-height: 44px !important;
+    min-width: 44px !important;
+  }
+
+  html body #appContent .location-card .card-image-search a,
+  html body #appContent .location-card .card-image-search a[data-search-link],
+  html body #appContent .location-card .card-search-icons a[data-search-link],
+  html body #appContent .location-card .favorite-btn,
+  html body #appContent .location-card .card-open,
+  html body #appContent .location-card .card-open-side .card-open,
+  html body #appContent .card-compare-btn,
+  html body #appContent .compare-mobile-place-actions .btn {
+    min-width: 44px !important;
+    min-height: 44px !important;
+  }
+
+  html body #appContent .location-card .favorite-btn {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  html body #appContent .fa19-map-toolbar button,
+  html body #appContent .fa19-map-toolbar-r098 button,
+  html body #appContent .fa19-region-btn,
+  html body #appContent .fa19-region-btn-r098,
+  html.fa-editorial-refresh body #appContent .fa19-region-btn,
+  html.fa-editorial-refresh body #appContent .fa19-region-btn-r098,
+  html body #appContent .leaflet-control-zoom a {
+    min-height: 44px !important;
+    min-width: 44px !important;
+  }
+
+  html body #appContent .search-submit,
+  html body #appContent .search-clear,
+  html body #appContent .fa-vps-controls .btn,
+  html body #appContent .fa-vps-controls a,
+  html body #appContent .map-route-mode select,
+  html body #faFloat button,
+  html body .fa-compare-ready-close,
+  html body #modalOverlay button,
+  html body #modalOverlay .btn,
+  html body #modalOverlay .modal-close,
+  html body:has(.toolbarline) .gallery-floating-controls a,
+  html body:has(.toolbarline) .gallery-floating-controls button,
+  html body:has(.shell .results) .location-ref-section > summary,
+  html body:has(.shell .results) .load-more-btn,
+  html body:has(.shell .results) .case-reference-assets > summary,
+  html body:has(.shell .results) #caseResults .case section[aria-label="장소 관계"] a,
+  html body:has(.shell .results) .location-ref-tools .filters .filter,
+  html body:has(.shell .results) .location-ref-more > summary,
+  html body:has(.shell .results) .location-ref-more-content details.case-analysis > summary,
+  html body:has(.shell .results) #caseResults .case-summary .case-detail-open,
+  html body #appContent .detail-action-row .btn,
+  html body #appContent .back-link,
+  html body #appContent .location-address-actions .btn,
+  html body #appContent .detail-map-actions .btn,
+  html body #appContent .photo-upload-pick,
+  html body #appContent .photo-manager-details > summary,
+  html body #appContent .cover-select-btn,
+  html body #appContent #qualityAuditPanel .button-row .btn,
+  html body #appContent .catalog-batch-audit-card .button-row .btn,
+  html body #appContent #openEditorialQualityAudit,
+  html body #photoCandidateModal .search-links .btn,
+  html body #photoCandidateModal button,
+  html body .modal button,
+  html body .modal .modal-close {
+    min-height: 44px !important;
+    min-width: 44px !important;
+  }
+
+  html body:has(.shell .results) .filter,
+  html body:has(.shell .results) .actions a,
+  html body:has(.toolbarline) button,
+  html body:has(.toolbarline) .chip,
+  html body:has(.toolbarline) .filter-actions a {
+    min-height: 44px !important;
+    min-width: 44px !important;
+  }
+
+
+  html body #appContent .location-card .card-image-search a,
+  html body #appContent .location-card .card-search-icons a[data-search-link],
+  html body #appContent .fa-vps-controls a,
+  html body .gallery-floating-controls a,
+  html body:has(.shell .results) .actions a,
+  html body:has(.shell .results) #caseResults .case section[aria-label="장소 관계"] a,
+  html body:has(.toolbarline) .filter-actions a {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+  }
+
+  html body {
+    padding-bottom: calc(var(--fa-mobile-nav-height, 62px) + env(safe-area-inset-bottom, 0px) + 12px) !important;
+    overflow-x: clip !important;
+  }
+
+  html body #appContent,
+  html body #appContent .location-card,
+  html body #appContent .fa19-map-page,
+  html body #appContent .fa19-map-toolbar-r098 {
+    max-width: 100% !important;
+    min-width: 0 !important;
   }
 }

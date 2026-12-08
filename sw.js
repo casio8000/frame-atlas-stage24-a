@@ -1,14 +1,19 @@
 'use strict';
-const V="fa3-v14-32-20261207-b-unified-image-fix";
+const V="fa3-v15-25-adaptive-20261208-sw2";
 const SHELL=[
   "./",
   "index.html",
+  "assets/address-coordinate-queue-stage23-r09-6.js",
+  "assets/address-coordinate-overrides-stage23-r09-5.js",
+  "assets/app-shell.css",
   "runtime-audit.js",
   "assets/place-content-relations.js",
+  "assets/place-save-bridge.js",
   "assets/stage21-visual-fixes.css",
   "assets/stage22-map-project-darkmode.css",
   "v14.25-requested-completion.css",
   "assets/mobile-iphone-optimized-r01.css",
+  "assets/mobile-iphone-optimized-r02.css",
   "v14.20-user-requested-fixes.js",
   "v14.20-user-requested-fixes.css",
   "assets/geocoder-provider-config-v14.18.js",
@@ -33,6 +38,11 @@ const SHELL=[
   "assets/place-image-stability-r12.js",
   "assets/place-image-r14-fixes.js",
   "assets/r15-image-recovery.js",
+  "assets/image-asset-local-index.js",
+  "assets/images/fallback/fa3-001__c5cd07bbbf.jpg",
+  "assets/images/fallback/fa3-004__4f529c99f5.jpg",
+  "assets/images/fallback/fa3-012__df26a93cae.jpg",
+  "assets/image-asset-runtime-v15.js",
   "assets/r14-design-system.css",
   "assets/r14-smart-features.js",
   "assets/image-original-archive-g6-r01.js",
@@ -77,9 +87,15 @@ const SHELL=[
   "icons/favicon.ico",
   "icons/icon-192.png",
   "icons/icon-512.png",
-  "icons/icon-512-maskable.png"
+  "icons/icon-512-maskable.png",
+  "assets/home-layout-v15.11-r08.css",
+  "assets/ui-cleanup-v15.12-r09.css",
+  "assets/ui-consistency-v15.13-r10.css",
+  "assets/ui-polish-v15.14-r11.css",
+  "assets/ui-arrows-v15.15-r12.css"
 ];
-const COHORT=new Set(["assets/image-original-archive-g6-r01.js","assets/shootcase-evidence-v14.16.js","assets/location-resolution.R01.js","index.html","runtime-audit.js","v14.25-requested-completion.css","assets/map-coordinates-637-final.js","assets/map-engine-kakao-adapter-r0912.js","assets/address-coordinate-overrides-r0914-1-additions.js","shoot-case-library.html","editorial-reference-gallery.html","assets/place-content-relations.js","assets/shoot-case-library.js","assets/place-image-selection-r09-14-6.js","assets/place-image-repairs-r09-14-7.js",
+const COHORT=new Set(["assets/image-original-archive-g6-r01.js","assets/shootcase-evidence-v14.16.js","assets/location-resolution.R01.js","index.html","runtime-audit.js","v14.25-requested-completion.css","assets/map-coordinates-637-final.js","assets/map-engine-kakao-adapter-r0912.js","assets/address-coordinate-overrides-r0914-1-additions.js","shoot-case-library.html","editorial-reference-gallery.html","assets/place-content-relations.js",
+  "assets/place-save-bridge.js","assets/shoot-case-library.js","assets/place-image-selection-r09-14-6.js","assets/place-image-repairs-r09-14-7.js",
   "assets/place-image-repairs-r09-14-10.js",
   "assets/place-image-workflow-repair-r10.js",
   "assets/place-image-stability-r12.js",
@@ -87,11 +103,35 @@ const COHORT=new Set(["assets/image-original-archive-g6-r01.js","assets/shootcas
   "assets/r15-image-recovery.js",
   "assets/r14-design-system.css",
   "assets/r14-smart-features.js",
-  "assets/c13-c14-safe-workflow-v1.js","assets/image-asset-trust-v14.25.js","assets/location-resolution.R09.14.7-visual-reference-additions.js","assets/location-resolution.R09.14.7-place-image-index.js","assets/shoot-location-reference-library.js","assets/actual-shoot-cases.js","assets/shoot-location-references.js","assets/mobile-iphone-optimized-r01.css"]);
+  "assets/c13-c14-safe-workflow-v1.js","assets/image-asset-trust-v14.25.js","assets/location-resolution.R09.14.7-visual-reference-additions.js","assets/location-resolution.R09.14.7-place-image-index.js","assets/shoot-location-reference-library.js","assets/actual-shoot-cases.js","assets/shoot-location-references.js","assets/mobile-iphone-optimized-r01.css","assets/mobile-iphone-optimized-r02.css","assets/image-asset-local-index.js","assets/image-asset-runtime-v15.js","assets/home-layout-v15.11-r08.css","assets/ui-cleanup-v15.12-r09.css","assets/ui-consistency-v15.13-r10.css",
+  "assets/ui-polish-v15.14-r11.css","assets/ui-arrows-v15.15-r12.css","assets/visual-place-search.css","assets/visual-place-search-engine.js","assets/visual-place-search.js"]);
 const shellUrl=f=>new URL(f,self.registration.scope).href;
-self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL.map(f=>new Request(shellUrl(f),{cache:'reload'})))));});
-// Do not take control of documents still open under the older release.
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('fa3-')&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL.map(f=>new Request(shellUrl(f),{cache:'reload'})))).then(()=>self.skipWaiting()));});
+// Do not take control of documents still open under the older release; delete old caches only after full SHELL verification.
+self.addEventListener('activate', e => e.waitUntil((async () => {
+  if (!(await caches.has(V))) return;
+
+  const cur = await caches.open(V);
+  const missing = [];
+
+  for (const file of SHELL) {
+    const response = await cur.match(shellUrl(file));
+    if (!response || !response.ok) missing.push(file);
+  }
+
+  if (missing.length) {
+    console.error('[FRAME ATLAS SW] Incomplete shell cache:', missing);
+    return;
+  }
+
+  if (self.clients && typeof self.clients.claim === 'function') { await self.clients.claim().catch(()=>{}); }
+  const keys = await caches.keys();
+  await Promise.all(
+    keys
+      .filter(key => key.startsWith('fa3-') && key !== V)
+      .map(key => caches.delete(key))
+  );
+})()));
 self.addEventListener('fetch',e=>{
  const u=new URL(e.request.url),scope=new URL(self.registration.scope);
  if(e.request.method!=='GET'||u.origin!==scope.origin||!u.pathname.startsWith(scope.pathname))return;

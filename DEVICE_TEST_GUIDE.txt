@@ -1,0 +1,31 @@
+FRAME ATLAS v15.25 — 실기기 검증용 실행 안내서
+====================================================
+기준 빌드: v15.25-adaptive-20261208-ui4
+서비스 워커: fa3-v15-25-adaptive-20261208-sw2
+
+1. Windows PC 압축 해제 및 로컬 서버 실행 (PC Edge용)
+- 본 ZIP을 새 폴더(예: D:\Liberal\Downloads\FRAME_ATLAS_v15_25_DEVICE_TEST)에 압축 해제합니다.
+  (기존 개인 데이터 보존을 위해 동일 브라우저 프로필에서 실행하되, 원본 v15.24 폴더는 덮어쓰지 마세요.)
+- PowerShell 또는 명령 프롬프트에서 압축 해제한 폴더로 이동한 뒤 아래 명령을 실행합니다:
+  python -m http.server 63325 --bind 0.0.0.0
+  (Node.js만 있는 경우: npx http-server -p 63325 -a 0.0.0.0 -c-1)
+- PC Microsoft Edge에서 아래 주소로 접속합니다:
+  http://127.0.0.1:63325/
+
+2. PC Edge 실기기 점검 순서
+- F12(DevTools) → Application → Service Workers에서 fa3-v15-25-adaptive-20261208-sw2 활성화 확인
+- Cache Storage에서 SHELL(92개)·COHORT(42개) 및 app-shell.css 포함 여부 확인
+- shoot-case-library.html, editorial-reference-gallery.html 온라인/오프라인 재진입 확인
+- 대체 이미지 5곳(fa3-012, fa3-new-198, fa3-new-051, fa3-093, fa3-new-122) 실표시 확인
+- 지도 화면 Kakao SDK 인증 또는 Leaflet 자동 폴백 확인
+- 기존 즐겨찾기·비교·프로젝트·메모 보존 확인
+
+3. iPhone Safari 접속 방법 (같은 Wi-Fi)
+- Windows PowerShell에서 `ipconfig` 명령으로 PC의 IPv4 주소(예: 192.168.x.x)를 확인합니다.
+- Windows 방화벽에서 TCP 63325 포트 인바운드 허용(또는 개인 네트워크 허용)을 확인합니다.
+- iPhone Safari에서 아래 주소로 접속합니다:
+  http://<PC의_IPv4_주소>:63325/
+  - 확인 가능 항목: 모바일 레이아웃, 하단 탭·우측 하단 화살표(↑/←) Safe Area, 가로 넘침, 사진 보관함(HEIC 포함) 업로드·적응형 검색, 이미지 표시.
+- [주의] iPhone Safari에서 서비스 워커(sw2) 및 오프라인 캐시까지 테스트하려면 보안 컨텍스트(HTTPS)가 필요합니다.
+  - localhost가 아닌 LAN IP의 HTTP 주소에서는 iOS Safari가 Service Worker 등록을 제한합니다.
+  - 오프라인·SW 테스트 시 Cloudflare Tunnel(`cloudflared tunnel --url http://127.0.0.1:63325`) 또는 mkcert/ngrok 같은 임시 HTTPS 터널 주소를 열어 Safari로 접속하세요.
