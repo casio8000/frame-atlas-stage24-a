@@ -1,13 +1,13 @@
 {
-  "build": "v15.25-adaptive-20261208-ui4",
-  "serviceWorkerCacheKey": "fa3-v15-25-adaptive-20261208-sw2",
-  "generatedAt": "2026-12-08T15:01:03+09:00",
-  "fileCount": 109,
+  "build": "v15.25-adaptive-20261208-address-r09",
+  "serviceWorkerCacheKey": "fa3-v15-25-adaptive-address-20261208-sw1",
+  "generatedAt": "2026-12-08T17:20:00+09:00",
+  "fileCount": 110,
   "files": [
     {
       "path": "DEPLOYMENT_BUILD.json",
-      "size": 1285,
-      "sha256": "eb353eafe486f467964c757c93e68b3349d0cac05aa402fc3bc39d5c0c37beb0"
+      "size": 1773,
+      "sha256": "8d8dcb39f3c4f03e22cda6573aef2ac55a36e1cfc216812242b1bb08721d3474"
     },
     {
       "path": "PACKAGE_README.txt",
@@ -46,8 +46,8 @@
     },
     {
       "path": "index.html",
-      "size": 1508684,
-      "sha256": "0a8dc034a71bc9c7f0ff9611e7927cc74cc688bef116d82f01514fab52a9a907"
+      "size": 1513604,
+      "sha256": "a1c83ab92821c09efe823dc510a22324cf89c7658399f44075bbb4eeea41b8c9"
     },
     {
       "path": "manifest.webmanifest",
@@ -56,13 +56,13 @@
     },
     {
       "path": "places-200.js",
-      "size": 1325054,
-      "sha256": "b8d88c35cc413a580055add7db568f1051532c423cb758dc671ac0f4f9107eb0"
+      "size": 1355949,
+      "sha256": "a680a5030a75169c85645bc1cde008ff8e1087530fa01f68db61be8b9a8b86ec"
     },
     {
       "path": "places-additions.js",
-      "size": 4630866,
-      "sha256": "86cf8bfe233225760e53ddaac29955ec0c670928418c1cd33e16c20f6f9d48da"
+      "size": 4655909,
+      "sha256": "4477f50eca104a7a3f5e08acf22b08ebf117ed19805eb834649f2c3389d0edac"
     },
     {
       "path": "runtime-audit.js",
@@ -76,8 +76,8 @@
     },
     {
       "path": "sw.js",
-      "size": 7928,
-      "sha256": "ba6de6ef17f2e3d9349e788ae0bd4ddef84466128dad82a3d636460d6f954f37"
+      "size": 7986,
+      "sha256": "648f3404af54db1128db6850a28e56bf1b232093c7987641fd58837553b763a5"
     },
     {
       "path": "v14.20-user-requested-fixes.css",
@@ -548,6 +548,11 @@
       "path": "icons/icon-512.png",
       "size": 169307,
       "sha256": "8ac8ceb5784e66a9eb2a430863d34aa0ce4ed27783090cd06d08fe27edb4b8e0"
+    },
+    {
+      "path": "assets/place-address-research-stage22-r09.js",
+      "size": 36287,
+      "sha256": "f2be1af25a938b55b9b3346affacb04370bce3d3508329352f2d43aa729711c7"
     }
   ]
 }

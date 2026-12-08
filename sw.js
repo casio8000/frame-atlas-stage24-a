@@ -1,5 +1,5 @@
 'use strict';
-const V="fa3-v15-25-adaptive-20261208-sw2";
+const V="fa3-v15-25-adaptive-20261208-sw3";
 const SHELL=[
   "./",
   "index.html",
@@ -65,6 +65,7 @@ const SHELL=[
   "assets/place-address-research-stage22-r05.js",
   "assets/place-address-research-stage22-r06.js",
   "assets/place-address-research-stage22-r08.js",
+  "assets/place-address-research-stage22-r09.js",
   "assets/editorial-similarity.js",
   "assets/visual-place-search.css",
   "assets/visual-place-search-engine.js",
