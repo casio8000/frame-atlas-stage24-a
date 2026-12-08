@@ -735,15 +735,20 @@
     state.images.splice(index,1);
     if (state.focusImageIndex >= state.images.length) state.focusImageIndex = Math.max(0, state.images.length - 1);
     state.pendingAiBatch=null;renderPartialChoice();
+    const fi=$('faVpsFileInput');if(fi&&!state.images.length)fi.value='';
     state.analysisMode = state.images.length ? 'local' : 'none';
     state.aiSummary='';state.aiConflictNote='';state.aiTextVsImageNote='';state.aiPerImageNotes=[];
     state.aiCategories=[];state.aiTags=[];state.aiStructureTerms=[];state.aiSeasonTerms=[];state.aiTimeWeatherTerms=[];state.aiKeywords=[];state.aiAnalyzedCount=0;
+    if(!state.images.length){
+      state.palette=null;state.inferredHints={tagIds:[],details:[]};state.adaptiveData=null;
+    }
     updateLocalAnalysis();
     renderPreviews();
     if(state.images.length || String(state.query||'').trim() || Object.keys(state.taxSelections).length || state.selectedTags.size || state.selectedCategories.size){runSearch();}
     else{
+      state.allRankedRows=[];state.results=[];state.baseCandidatePool=[];
       const host=$('faVpsResults');if(host)host.innerHTML='<div class="fa-vps-empty">항목을 선택하거나 이미지를 올리면 조건에 맞는 촬영 후보를 찾습니다.</div>';
-      status('이미지를 모두 제거했습니다.');
+      status('이미지를 모두 제거했습니다. 새 이미지를 올리거나 조건을 선택해 다시 검색할 수 있습니다.');
     }
   }
 
@@ -1451,12 +1456,14 @@ Rules:
     }
     const clear=e.target.closest&&e.target.closest('#faVpsClearImages');if(clear){
       state.images.forEach(x=>{try{URL.revokeObjectURL(x.url);}catch(_e){}});
+      const fi=$('faVpsFileInput');if(fi)fi.value='';
       state.images=[];state.focusImageIndex=0;state.palette=null;state.inferredHints={tagIds:[],details:[]};state.adaptiveData=null;
       state.analysisMode='none';state.aiSummary='';state.aiConflictNote='';state.aiTextVsImageNote='';state.aiPerImageNotes=[];state.aiAnalyzedCount=0;
       renderPreviews();renderProfile();renderAdaptiveBoard();
       if(String(state.query||'').trim()||Object.keys(state.taxSelections).length||state.selectedTags.size||state.selectedCategories.size) runSearch(); else {
+        state.allRankedRows=[];state.results=[];state.baseCandidatePool=[];
         const host=$('faVpsResults');if(host)host.innerHTML='<div class="fa-vps-empty">항목을 선택하거나 이미지를 올리면 조건에 맞는 촬영 후보를 찾습니다.</div>';
-        status('이미지를 모두 제거했습니다.');
+        status('이미지를 모두 제거했습니다. 새 이미지를 올려 다시 검색할 수 있습니다.');
       }
       return;
     }
