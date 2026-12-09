@@ -1,12 +1,12 @@
 {
   "build": "v15.25-adaptive-20261208",
-  "cacheKey": "fa3-v15-25-adaptive-address-20261209-rental-r03",
-  "baseSource": "FRAME_ATLAS_STAGE24_A_ISCOMPARED_FIXED_20261209.zip + followup P0/P1/P2 fixes (r03)",
+  "cacheKey": "fa3-v15-25-adaptive-address-20261209-rental-r04",
+  "baseSource": "FRAME_ATLAS_STAGE24_A_FOLLOWUP_FIXED_20261209.zip + r04 P1/P2 fixes & upgrades",
   "fileCount": 113,
   "files": {
     "DEPLOYMENT_BUILD.json": {
-      "sha256": "5f9b93afb9b447a862c9eccb6e7004aa8e702a89b3adcc42b13fa65f93557b48",
-      "bytes": 2416
+      "sha256": "7e42f1995d9d54570e8bb90d2038f45b67182ad7a1e2e0c7de87c77c47ad72a6",
+      "bytes": 2738
     },
     "DEVICE_TEST_GUIDE.txt": {
       "sha256": "74d3f70c838fc44758aee24cd5c4c0f89ad5387e0627614d973a4cbc02d6936d",
@@ -317,8 +317,8 @@
       "bytes": 35294
     },
     "assets/rental-personal-refresh-v1.js": {
-      "sha256": "30d61a3c03a9fa24fbc24d473c69fe5bebe5f19e66238a637b8382b01df0d768",
-      "bytes": 10292
+      "sha256": "7fca4ab542d23245297c75b27ed2473922f9cb3508c178ced9db45c88da5fe0d",
+      "bytes": 14159
     },
     "assets/shoot-case-library.js": {
       "sha256": "0e1c77859f3d031b5cb139acced35cd76da340d390713271463ff15f3ffb1ecf",
@@ -385,8 +385,8 @@
       "bytes": 42650
     },
     "editorial-reference-gallery.html": {
-      "sha256": "b1ddf75e7544b33b9294142cdb84121792b901f089f62e3b82a70dca133f3b5f",
-      "bytes": 835451
+      "sha256": "e5aec10598d8002e34536b0e96a4bf0d9dbccbca4ed63d993c7a9571976fe79e",
+      "bytes": 835418
     },
     "icons/apple-touch-icon.png": {
       "sha256": "9804018cea14b3bb0e1d2e3791b8371b4314bfc06b1fd86872a70c51de357ecd",
@@ -417,8 +417,8 @@
       "bytes": 169307
     },
     "index.html": {
-      "sha256": "c4465a70d843a6cb7eedc2cc11b458581e36a40304675c8163d588b444a96959",
-      "bytes": 1527483
+      "sha256": "e208683645f5f055daa8cb6ad8def4176b4345b46d8740fab6dea25d8ba88985",
+      "bytes": 1530131
     },
     "manifest.webmanifest": {
       "sha256": "946ce111bce1866c403f3745846a62973ad578e33c7c1ac70974bd576496749f",
@@ -441,7 +441,7 @@
       "bytes": 50569
     },
     "sw.js": {
-      "sha256": "b229db3676a74941faad0044931a0b7c3240599dee9d5194fc51b2f5da0db1e5",
+      "sha256": "4588678c3bcdd71130d1600fbcd9204326219a3c563f8a9e1e36cc9e1c6c19e4",
       "bytes": 8074
     },
     "v14.20-user-requested-fixes.css": {

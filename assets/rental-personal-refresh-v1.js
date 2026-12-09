@@ -202,6 +202,24 @@
         diffBox.appendChild(currentWrap);
       }
     }
+    if (!diffBox.querySelector('.fa-rental-quick-actions')) {
+      var quickRow = document.createElement('div');
+      quickRow.className = 'fa-rental-quick-actions';
+      var reconfirmBtn = document.createElement('button');
+      reconfirmBtn.type = 'button';
+      reconfirmBtn.className = 'btn btn-outline btn-sm';
+      reconfirmBtn.setAttribute('data-rental-reconfirm', placeId);
+      reconfirmBtn.textContent = record.checkedAt === localDateISO() ? '오늘 확인 완료됨' : '오늘 날짜로 재확인 완료';
+      if (record.checkedAt === localDateISO()) reconfirmBtn.disabled = true;
+      var copyBtn = document.createElement('button');
+      copyBtn.type = 'button';
+      copyBtn.className = 'btn btn-outline btn-sm';
+      copyBtn.setAttribute('data-rental-copy', placeId);
+      copyBtn.textContent = '대관료 요약 복사';
+      quickRow.appendChild(reconfirmBtn);
+      quickRow.appendChild(copyBtn);
+      diffBox.appendChild(quickRow);
+    }
     var historyList = diffBox.querySelector('ul');
     var history = Array.isArray(record.history) ? record.history.slice().reverse() : [];
     if (historyList) {
@@ -219,19 +237,75 @@
     document.querySelectorAll('.rental-info-panel').forEach(decorateRentalPanel);
   }
 
+  function reconfirmRentalToday(placeId) {
+    ensureRentalState();
+    var previousMap = state.rentalUpdates;
+    var previous = previousMap[placeId];
+    if (!previous) return;
+    var today = localDateISO();
+    if (previous.checkedAt === today) {
+      showMessage('이미 오늘(' + today + ') 날짜로 확인되어 있습니다.');
+      return;
+    }
+    var history = Array.isArray(previous.history) ? previous.history.slice() : [];
+    history.push(historySnapshot(previous));
+    var next = Object.assign({}, previous, { checkedAt: today, history: history });
+    state.rentalUpdates = Object.assign({}, previousMap, (function () { var o = {}; o[placeId] = next; return o; })());
+    if (typeof saveState !== 'function' || saveState() !== true) {
+      state.rentalUpdates = previousMap;
+      return;
+    }
+    showMessage('확인일을 오늘(' + today + ')로 갱신했습니다.');
+    var place = typeof placeById === 'function' ? placeById(placeId) : null;
+    if (place && typeof view !== 'undefined' && view === 'detail' && typeof renderDetail === 'function') renderDetail(place);
+  }
+
+  function copyRentalSummary(placeId) {
+    var record = state && state.rentalUpdates && state.rentalUpdates[placeId];
+    if (!record) return;
+    var place = typeof placeById === 'function' ? placeById(placeId) : null;
+    var unitMap = { hour: '/시간', booking: '/회', day: '/일', half_day: '/반일', full_day: '/종일' };
+    var parts = [
+      '[' + (place && place.name ? place.name : placeId) + ']',
+      (record.offerName || '기본 대관 상품') + ': ' + (record.amount || '문의') + (unitMap[record.unit] || ''),
+      record.statusLabel || '',
+      record.vatLabel || '',
+      record.minHours ? '최소 ' + record.minHours + '시간' : '',
+      record.deposit ? '보증금 ' + record.deposit : '',
+      record.permissionNote ? '허가: ' + record.permissionNote : '',
+      record.extraConditions || '',
+      '확인일 ' + (record.checkedAt || localDateISO()),
+      record.sourceUrl || record.sourceNote || ''
+    ].filter(Boolean);
+    var text = parts.join(' · ');
+    if (typeof navigator !== 'undefined' && navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      navigator.clipboard.writeText(text).then(function () {
+        showMessage('대관료 요약을 클립보드에 복사했습니다.');
+      }).catch(function () {
+        showMessage('클립보드 복사에 실패했습니다.');
+      });
+      return;
+    }
+    showMessage('대관료 요약: ' + text);
+  }
+
   document.addEventListener('click', function (event) {
-    var target = event.target && event.target.closest ? event.target.closest('[data-rental-save],[data-rental-reset]') : null;
+    var target = event.target && event.target.closest ? event.target.closest('[data-rental-save],[data-rental-reset],[data-rental-reconfirm],[data-rental-copy]') : null;
     if (!target) return;
     event.preventDefault();
     event.stopPropagation();
     if (typeof event.stopImmediatePropagation === 'function') event.stopImmediatePropagation();
     var saveId = target.getAttribute('data-rental-save');
     var resetId = target.getAttribute('data-rental-reset');
+    var reconfirmId = target.getAttribute('data-rental-reconfirm');
+    var copyId = target.getAttribute('data-rental-copy');
     if (saveId) {
       var form = Array.prototype.find.call(document.querySelectorAll('[data-rental-form]'), function (node) { return node.getAttribute('data-rental-form') === saveId; });
       if (!form) { showMessage('대관료 입력 영역을 찾지 못했습니다. 화면을 다시 연 뒤 시도해 주세요.'); return; }
       saveRentalRecord(saveId, form);
     } else if (resetId) resetRentalRecord(resetId);
+    else if (reconfirmId) reconfirmRentalToday(reconfirmId);
+    else if (copyId) copyRentalSummary(copyId);
   }, true);
 
   var appRoot = document.getElementById('appContent');
@@ -242,6 +316,6 @@
   decorateAll();
 
   var style = document.createElement('style');
-  style.textContent = '.fa-rental-source-link{display:inline-flex;align-items:center;gap:4px;margin:3px 6px 3px 0;color:var(--accent,#3f66e8);font-size:11px;font-weight:800;text-decoration:underline;text-underline-offset:2px}.rental-update-form [data-rf="sourceUrl"]{width:100%;min-width:0}';
+  style.textContent = '.fa-rental-quick-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.fa-rental-source-link{display:inline-flex;align-items:center;gap:4px;margin:3px 6px 3px 0;color:var(--accent,#3f66e8);font-size:11px;font-weight:800;text-decoration:underline;text-underline-offset:2px}.rental-update-form [data-rf="sourceUrl"]{width:100%;min-width:0}';
   document.head.appendChild(style);
 })();
