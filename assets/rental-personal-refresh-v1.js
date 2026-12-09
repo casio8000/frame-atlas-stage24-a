@@ -7,6 +7,11 @@
   if (window.__faRentalPersonalRefreshV1) return;
   window.__faRentalPersonalRefreshV1 = true;
 
+  function nextHistoryWarnedThreshold(historyLen, prevWarnedCount) {
+    var threshold = Math.floor((Number(historyLen) || 0) / 50) * 50;
+    var prev = Number(prevWarnedCount) || 0;
+    return threshold >= 50 && threshold > prev ? threshold : 0;
+  }
   var TRACKED_FIELDS = [
     'offerName', 'importance', 'statusLabel', 'unit', 'amount', 'vatLabel',
     'minHours', 'deposit', 'permissionNote', 'checkedAt', 'extraConditions',
@@ -111,6 +116,10 @@
     var history = previous && Array.isArray(previous.history) ? previous.history.slice() : [];
     if (previous && changed(previous, next)) history.push(historySnapshot(previous));
     next.history = history;
+    var prevWarned = previous && Number(previous.historyWarnedCount) ? Number(previous.historyWarnedCount) : 0;
+    var crossedSaveThreshold = nextHistoryWarnedThreshold(next.history.length, prevWarned);
+    if (crossedSaveThreshold) next.historyWarnedCount = crossedSaveThreshold;
+    else if (prevWarned > 0) next.historyWarnedCount = prevWarned;
 
     state.rentalUpdates = Object.assign({}, previousMap, (function () {
       var item = {}; item[placeId] = next; return item;
@@ -121,7 +130,8 @@
       return;
     }
 
-    showMessage('이 기기에 최신 대관료 확인 기록을 저장했습니다.');
+    if (crossedSaveThreshold) { showMessage('대관료 확인 기록을 저장했습니다. (이력 ' + next.history.length + '건 누적 · ' + crossedSaveThreshold + '건 도달 — 더보기 > JSON 백업을 권장합니다)'); }
+    else showMessage('이 기기에 최신 대관료 확인 기록을 저장했습니다.');
     var place = typeof placeById === 'function' ? placeById(placeId) : null;
     if (place && typeof view !== 'undefined' && view === 'detail' && typeof renderDetail === 'function') renderDetail(place);
   }
@@ -249,13 +259,18 @@
     }
     var history = Array.isArray(previous.history) ? previous.history.slice() : [];
     history.push(historySnapshot(previous));
+    var prevWarnedReconfirm = previous && Number(previous.historyWarnedCount) ? Number(previous.historyWarnedCount) : 0;
+    var crossedReconfirmThreshold = nextHistoryWarnedThreshold(history.length, prevWarnedReconfirm);
     var next = Object.assign({}, previous, { checkedAt: today, history: history });
+    if (crossedReconfirmThreshold) next.historyWarnedCount = crossedReconfirmThreshold;
+    else if (prevWarnedReconfirm > 0) next.historyWarnedCount = prevWarnedReconfirm;
     state.rentalUpdates = Object.assign({}, previousMap, (function () { var o = {}; o[placeId] = next; return o; })());
     if (typeof saveState !== 'function' || saveState() !== true) {
       state.rentalUpdates = previousMap;
       return;
     }
-    showMessage('확인일을 오늘(' + today + ')로 갱신했습니다.');
+    if (crossedReconfirmThreshold) { showMessage('확인일을 오늘(' + today + ')로 갱신했습니다. (이력 ' + next.history.length + '건 누적 · ' + crossedReconfirmThreshold + '건 도달 — JSON 백업을 권장합니다)'); }
+    else showMessage('확인일을 오늘(' + today + ')로 갱신했습니다.');
     var place = typeof placeById === 'function' ? placeById(placeId) : null;
     if (place && typeof view !== 'undefined' && view === 'detail' && typeof renderDetail === 'function') renderDetail(place);
   }

@@ -94,6 +94,7 @@
   function cleanPhotoUrl(url){
     const s = String(url == null ? '' : url).trim();
     if (!s || s === 'undefined' || s === 'null') return '';
+    if (window.FRAME_ATLAS_IMAGE_POLICY && window.FRAME_ATLAS_IMAGE_POLICY.isBlockedImageUrl(s)) return '';
     if (/^(?:https?:)?\/\//i.test(s) || /^assets\//i.test(s) || /^\.\//i.test(s) || /^data:image\//i.test(s) || /^blob:/i.test(s)) return s;
     return '';
   }
