@@ -1,5 +1,5 @@
 'use strict';
-const V="fa3-v15-25-adaptive-address-20261209-rental-r07";
+const V="fa3-v15-25-adaptive-address-20261209-r4-p0";
 const SHELL=[
   "./",
   "index.html",
@@ -136,6 +136,7 @@ self.addEventListener('activate', e => e.waitUntil((async () => {
 })()));
 self.addEventListener('fetch',e=>{
  const u=new URL(e.request.url),scope=new URL(self.registration.scope);
+ if(/(?:^|\.)(?:visitkorea\.or\.kr|kto\.or\.kr)$/i.test(u.hostname))return;
  if(e.request.method!=='GET'||u.origin!==scope.origin||!u.pathname.startsWith(scope.pathname))return;
  const file=u.pathname.slice(scope.pathname.length)||'index.html';
  // A migration seed may be deliberately unavailable; leave its existing network-only load path alone.

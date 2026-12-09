@@ -7,23 +7,23 @@ $ErrorActionPreference = "Stop"
 $SourceDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 
 $SyncFiles = @(
-    @{ RelPath = "sw.js"; ExpectedSha = "99352a691e83b8dd86df8e14be762ae94a26aa36844835a4d7e7ef9963a6f0c0" },
+    @{ RelPath = "sw.js"; ExpectedSha = "a01eb56cc74815dd3a60bee1098423a1330e9b18ebb68c9dfa8984c396a6a7d8" },
     @{ RelPath = "shoot-case-library.html"; ExpectedSha = "6cf2910add50f23645a4bba8f96b7e200d95d3049cdc60d42bc0fe3dfe4f5024" },
-    @{ RelPath = "editorial-reference-gallery.html"; ExpectedSha = "1c73022cc8f753124616a08a778c77f80a8bc146bb2b9a1cf5ef772011c08964" },
+    @{ RelPath = "editorial-reference-gallery.html"; ExpectedSha = "62b59dd37928fd5a95a7a0da64d44886c6d21b0861ddf8c10b695344292d9abf" },
     @{ RelPath = "PACKAGE_README.txt"; ExpectedSha = "2a8e429135ae64df5218e0d204c8d852ff892ee42b9c7654cf6987069090b18a" },
     @{ RelPath = "places-200.js"; ExpectedSha = "a680a5030a75169c85645bc1cde008ff8e1087530fa01f68db61be8b9a8b86ec" },
     @{ RelPath = "places-additions.js"; ExpectedSha = "4477f50eca104a7a3f5e08acf22b08ebf117ed19805eb834649f2c3389d0edac" },
     @{ RelPath = "assets\image-library.js"; ExpectedSha = "b5ce4a9da6e58c248460ed12904bbeddd11985d41c37fb588a82813dcf4c01c7" },
     @{ RelPath = "assets\place-save-bridge.js"; ExpectedSha = "f89649ec2be9b0178917ee4472f5e98e481fb04e9d6df8cf9fe1309d24c30df0" },
     @{ RelPath = "assets\rental-personal-refresh-v1.js"; ExpectedSha = "e9f7cd818c88b7a96f7e2fbb8245ef954648cb72b8abfa52d799ac0cf7c37c83" },
-    @{ RelPath = "DEPLOYMENT_BUILD.json"; ExpectedSha = "1e6e51bafe54bb1d2734380f66ab35a5d231f494fcd72bd69dc58c1f59afd7a7" },
-    @{ RelPath = "DEVICE_TEST_GUIDE.txt"; ExpectedSha = "66993595366bfeb6808ed379502670c1d896c1b2b7d16c51238870155b07419e" }
+    @{ RelPath = "DEPLOYMENT_BUILD.json"; ExpectedSha = "e2f7bf982c7e4d02d5ebfb2df6ddb4142fb31d356c3ebaf38d2a79e9db63be46" },
+    @{ RelPath = "DEVICE_TEST_GUIDE.txt"; ExpectedSha = "72fe4f51e6ab1d861531148b8ef144fabc7be2760104eb893398fbd9813c1b21" }
 )
 
 $Ui4Files = @(
-    @{ RelPath = "index.html"; ExpectedSha = "ce560eccd598ec6bedcc44901023d8d3375c2c9377e474d0e966d5bf9aae2015" },
+    @{ RelPath = "index.html"; ExpectedSha = "f5eb099af5482f7ce1264b29c923dc100f8d5f324cfaecbbb7afe0649c9a1019" },
     @{ RelPath = "assets\visual-place-search-engine.js"; ExpectedSha = "fecdf70e2b1bf0177228db4e94293e692f8b14f29f552b534024a1397a224d6a" },
-    @{ RelPath = "assets\visual-place-search.js"; ExpectedSha = "1d8150300e4b8a2f872a8472ed422aef8152ff1cc8c68e6680826b0557f45189" },
+    @{ RelPath = "assets\visual-place-search.js"; ExpectedSha = "746d42edcaae5a2dc05056349a2a52c6119b3cabffeec907ea21201f4427fee9" },
     @{ RelPath = "assets\visual-place-search.css"; ExpectedSha = "4b5a48b4b2def7581311cf437f82c56b24cd520111d03b722da249d8f7022c10" }
 )
 

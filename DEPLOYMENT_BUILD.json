@@ -1,9 +1,9 @@
 {
   "build": "v15.25-adaptive-20261208",
-  "cacheKey": "fa3-v15-25-adaptive-address-20261209-rental-r07",
+  "cacheKey": "fa3-v15-25-adaptive-address-20261209-r4-p0",
   "status": "LOCAL_FOLLOWUP_PATCH_READY_GITHUB_PAGES_PUBLISHED_DEVICE_VALIDATION_PENDING",
   "programBuildId": "v15.25-adaptive-20261208",
-  "serviceWorkerCacheKey": "fa3-v15-25-adaptive-address-20261209-rental-r07",
+  "serviceWorkerCacheKey": "fa3-v15-25-adaptive-address-20261209-r4-p0",
   "version": "15.25-ADAPTIVE",
   "buildDate": "2026-12-09",
   "releaseName": "FRAME ATLAS v15.25 ADAPTIVE · Address Precision & Multi-point Access Refinement",
@@ -22,7 +22,9 @@
     "Follow-up r04 (2026-12-09): Added state.rentalUpdates to JSON backup/snapshot/restore, surfaced personal rental updates in compareFieldValue, removed query string from editorial-reference-gallery.html, added delegated detail workflow actions, compare scouting print/PDF view, and 1-tap rental reconfirm/copy tools.",
     "Follow-up r05 candidate (2026-12-09): Fixed locationReference save/unsave in place-save-bridge.js, removed 24-item storage truncation while keeping home display limit, included frameAtlas3SavedMediaItems_v1 and frameAtlas3FavoriteSources_v1 in JSON backup/snapshot/restore with rollback, synced editorial gallery count (412 total / 352 active), added non-destructive rental history backup threshold notice, and updated DEVICE_TEST_GUIDE.txt & INSTALL_AND_VERIFY.ps1.",
     "Follow-up r06 (2026-12-09): Added project budget & scouting brief print/PDF (unit-separated subtotals, inquiry separation, personal rentalUpdates priority), added home rental needs-recheck filter using shared 30/60/90-day local date logic, deduplicated 50-item rental history toast per session, and extended INSTALL_AND_VERIFY.ps1 with Node.js syntax/HTML/SW/manifest verification.",
-    "Follow-up r07 (2026-12-09): Persisted rental history 50/100/150+ warning threshold in state.rentalUpdates[placeId].historyWarnedCount, fixed mobile More 2-column grid with full-width audit card, added mobile Field Quick Log bottom sheet (single-transaction save + full rollback across notes/rentalUpdates/fieldChecks/edits), and connected C-12 shootingPermission/parking/productionNotes filters without estimating unknown data."
+    "Follow-up r07 (2026-12-09): Persisted rental history 50/100/150+ warning threshold in state.rentalUpdates[placeId].historyWarnedCount, fixed mobile More 2-column grid with full-width audit card, added mobile Field Quick Log bottom sheet (single-transaction save + full rollback across notes/rentalUpdates/fieldChecks/edits), and connected C-12 shootingPermission/parking/productionNotes filters without estimating unknown data.",
+    "Follow-up r09 (2026-12-09): Fixed fieldChecks permission/parking semantic classification, optimized iPhone detail first-screen hero height (265px), consolidated duplicate detail actions, added 2-second scouting summary bar, added mobile compareTray collapse pill & keyboard-safe #faFloat hiding, added 1-tap active filter reset button, and aligned detail panel numbering.",
+    "R4 P0 Integrated Fix (2026-12-09): Fixed ShootCase undefined esc() crash (92/92 cards), expanded main Saved view & detail save buttons for Place/Editorial/ShootCase with persistent storage & backup, added dedicated Editorial Detail View (?record=<id>) with per-card 상세보기 button & list-state restore, made Editorial linked places clickable to Place Detail, and added ?place=<id> fallback handling."
   ],
   "deploymentState": {
     "liveSiteUrl": "https://casio8000.github.io/frame-atlas-stage24-a/",

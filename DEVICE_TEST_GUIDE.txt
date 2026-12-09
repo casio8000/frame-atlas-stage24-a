@@ -1,7 +1,7 @@
-FRAME ATLAS v15.25 — 실기기 검증용 실행 안내서 (r07)
+FRAME ATLAS v15.25 — 실기기 검증용 실행 안내서 (r08)
 ====================================================
 기준 빌드: v15.25-adaptive-20261208
-서비스 워커 캐시 키: fa3-v15-25-adaptive-address-20261209-rental-r07
+서비스 워커 캐시 키: fa3-v15-25-adaptive-address-20261209-r4-p0
 검증 상태: PC Edge 및 iPhone Safari 실기기 검증 대기 (미실시)
 
 1. Windows PC 압축 해제 및 로컬 서버 실행 (PC Edge용)
@@ -15,7 +15,7 @@ FRAME ATLAS v15.25 — 실기기 검증용 실행 안내서 (r07)
   http://127.0.0.1:63325/
 
 2. PC Edge 실기기 점검 순서
-- F12(DevTools) → Application → Service Workers에서 fa3-v15-25-adaptive-address-20261209-rental-r07 활성화 확인
+- F12(DevTools) → Application → Service Workers에서 fa3-v15-25-adaptive-address-20261209-r4-p0 활성화 확인
 - Cache Storage에서 SHELL(94개)·COHORT(43개) 및 assets/rental-personal-refresh-v1.js, assets/place-save-bridge.js 포함 여부 확인
 - shoot-case-library.html에서 촬영지·장소 참고목록(locationReference) 저장 → 새로고침 유지 → 해제 동작 확인
 - editorial-reference-gallery.html 온라인/오프라인 재진입 및 전체 412건·활성 352건 수량 표시 확인
@@ -29,6 +29,6 @@ FRAME ATLAS v15.25 — 실기기 검증용 실행 안내서 (r07)
 - iPhone Safari에서 아래 주소로 접속합니다:
   http://<PC의_IPv4_주소>:63325/
   - 확인 가능 항목: 모바일 레이아웃, 하단 탭·우측 하단 화살표(↑/←) Safe Area, 가로 넘침, 사진 보관함(HEIC 포함) 업로드·적응형 검색, 대관료 갱신, 이미지 표시.
-- [주의] iPhone Safari에서 서비스 워커(r07) 및 오프라인 캐시까지 테스트하려면 보안 컨텍스트(HTTPS)가 필요합니다.
+- [주의] iPhone Safari에서 서비스 워커(r08) 및 오프라인 캐시까지 테스트하려면 보안 컨텍스트(HTTPS)가 필요합니다.
   - localhost가 아닌 LAN IP의 HTTP 주소에서는 iOS Safari가 Service Worker 등록을 제한합니다.
   - 오프라인·SW 테스트 시 Cloudflare Tunnel(`cloudflared tunnel --url http://127.0.0.1:63325`) 또는 mkcert/ngrok 같은 임시 HTTPS 터널 주소를 열어 Safari로 접속하세요.
