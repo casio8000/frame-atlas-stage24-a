@@ -1,9 +1,9 @@
 {
   "build": "v15.25-adaptive-20261208",
-  "cacheKey": "fa3-v15-25-adaptive-address-20261208-rental-r01",
+  "cacheKey": "fa3-v15-25-adaptive-address-20261209-rental-r02",
   "status": "LOCAL_V1525_ADAPTIVE_REBUILD_READY_NOT_DEPLOYED_DEVICE_VALIDATION_PENDING",
   "programBuildId": "v15.25-adaptive-20261208",
-  "serviceWorkerCacheKey": "fa3-v15-25-adaptive-address-20261208-rental-r01",
+  "serviceWorkerCacheKey": "fa3-v15-25-adaptive-address-20261209-rental-r02",
   "version": "15.25-ADAPTIVE",
   "buildDate": "2026-12-08",
   "releaseName": "FRAME ATLAS v15.25 ADAPTIVE · Address Precision & Multi-point Access Refinement",

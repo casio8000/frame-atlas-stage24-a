@@ -1,5 +1,5 @@
 'use strict';
-const V="fa3-v15-25-adaptive-address-20261208-rental-r01";
+const V="fa3-v15-25-adaptive-address-20261209-rental-r02";
 const SHELL=[
   "./",
   "index.html",

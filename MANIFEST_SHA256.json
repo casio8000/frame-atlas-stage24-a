@@ -1,11 +1,11 @@
 {
   "build": "v15.25-adaptive-20261208",
-  "cacheKey": "fa3-v15-25-adaptive-address-20261208-rental-r01",
-  "baseSource": "Google Drive GitHub 게시/httpscasio8000.github.ioframe-atlas-stage24-a/FRAME_ATLAS_v15.25_FINAL_INTEGRATED_20261208-A.zip (사용자 지정 대체 기준본)",
+  "cacheKey": "fa3-v15-25-adaptive-address-20261209-rental-r02",
+  "baseSource": "Google Drive GitHub 게시/httpscasio8000.github.ioframe-atlas-stage24-a/FRAME_ATLAS_v15.25_FINAL_INTEGRATED_20261208-A.zip + rental-personal-refresh-v1 + isComparedPlace fix",
   "fileCount": 113,
   "files": {
     "DEPLOYMENT_BUILD.json": {
-      "sha256": "4747513d5941861a53eeab9e954cdc5554bcd65303c44e5e985e48ed11160a87",
+      "sha256": "667d1522ed709c625182fa0db4e80036e0f65a228023992835c273c92288c42c",
       "bytes": 1787
     },
     "DEVICE_TEST_GUIDE.txt": {
@@ -417,8 +417,8 @@
       "bytes": 169307
     },
     "index.html": {
-      "sha256": "030bfa884ce27d2f33777aabdb36adcb15d157f3cafad835abd21bf979685a95",
-      "bytes": 1526080
+      "sha256": "b07c602cc41f46b6da27c29c880d0bd7fc3d6aaddc8f43257f09667c49e3cc93",
+      "bytes": 1526089
     },
     "manifest.webmanifest": {
       "sha256": "946ce111bce1866c403f3745846a62973ad578e33c7c1ac70974bd576496749f",
@@ -441,7 +441,7 @@
       "bytes": 50569
     },
     "sw.js": {
-      "sha256": "d6b88ab6e8fc6f4cf828ef3f58b02151e8d2bfdf5c9ce99f56ba0010489652c6",
+      "sha256": "a8c2d3065fdcdf478ca06328b746783eb5eec4fda598b811993076b56b3058c2",
       "bytes": 8074
     },
     "v14.20-user-requested-fixes.css": {
