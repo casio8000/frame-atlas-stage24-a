@@ -1,20 +1,20 @@
 {
   "build": "v15.25-adaptive-20261208",
-  "cacheKey": "fa3-v15-25-adaptive-address-20261209-rental-r04",
-  "baseSource": "FRAME_ATLAS_STAGE24_A_FOLLOWUP_FIXED_20261209.zip + r04 P1/P2 fixes & upgrades",
+  "cacheKey": "fa3-v15-25-adaptive-address-20261209-rental-r07",
+  "baseSource": "r05 candidate + r06 + r07 (historyWarnedCount persistent threshold, mobile More 2-col, mobile Field Quick Log bottom sheet, C-12 permission/parking/productionNotes filter)",
   "fileCount": 113,
   "files": {
     "DEPLOYMENT_BUILD.json": {
-      "sha256": "7e42f1995d9d54570e8bb90d2038f45b67182ad7a1e2e0c7de87c77c47ad72a6",
-      "bytes": 2738
+      "sha256": "1e6e51bafe54bb1d2734380f66ab35a5d231f494fcd72bd69dc58c1f59afd7a7",
+      "bytes": 4036
     },
     "DEVICE_TEST_GUIDE.txt": {
-      "sha256": "74d3f70c838fc44758aee24cd5c4c0f89ad5387e0627614d973a4cbc02d6936d",
-      "bytes": 2433
+      "sha256": "66993595366bfeb6808ed379502670c1d896c1b2b7d16c51238870155b07419e",
+      "bytes": 3050
     },
     "INSTALL_AND_VERIFY.ps1": {
-      "sha256": "d70adfb404dc84ac955b871f81a0aa4b13c5ddbaec92d863528b4de72649b69b",
-      "bytes": 7710
+      "sha256": "3378f5ebaa21f43e3001e55c02b446938fe7acdbcc32f64f3e356d67713734c5",
+      "bytes": 11103
     },
     "PACKAGE_README.txt": {
       "sha256": "2a8e429135ae64df5218e0d204c8d852ff892ee42b9c7654cf6987069090b18a",
@@ -301,8 +301,8 @@
       "bytes": 18082
     },
     "assets/place-save-bridge.js": {
-      "sha256": "c2c2b0237e897531a207054c07fe8455567523559642d851733ddbc66b14b031",
-      "bytes": 7806
+      "sha256": "f89649ec2be9b0178917ee4472f5e98e481fb04e9d6df8cf9fe1309d24c30df0",
+      "bytes": 7847
     },
     "assets/r14-design-system.css": {
       "sha256": "abc540f092a782050c34fc06ade508e5c149c6cc232bf5eead74186fd871edfd",
@@ -317,8 +317,8 @@
       "bytes": 35294
     },
     "assets/rental-personal-refresh-v1.js": {
-      "sha256": "7fca4ab542d23245297c75b27ed2473922f9cb3508c178ced9db45c88da5fe0d",
-      "bytes": 14159
+      "sha256": "e9f7cd818c88b7a96f7e2fbb8245ef954648cb72b8abfa52d799ac0cf7c37c83",
+      "bytes": 15639
     },
     "assets/shoot-case-library.js": {
       "sha256": "0e1c77859f3d031b5cb139acced35cd76da340d390713271463ff15f3ffb1ecf",
@@ -385,8 +385,8 @@
       "bytes": 42650
     },
     "editorial-reference-gallery.html": {
-      "sha256": "e5aec10598d8002e34536b0e96a4bf0d9dbccbca4ed63d993c7a9571976fe79e",
-      "bytes": 835418
+      "sha256": "1c73022cc8f753124616a08a778c77f80a8bc146bb2b9a1cf5ef772011c08964",
+      "bytes": 835433
     },
     "icons/apple-touch-icon.png": {
       "sha256": "9804018cea14b3bb0e1d2e3791b8371b4314bfc06b1fd86872a70c51de357ecd",
@@ -417,8 +417,8 @@
       "bytes": 169307
     },
     "index.html": {
-      "sha256": "e208683645f5f055daa8cb6ad8def4176b4345b46d8740fab6dea25d8ba88985",
-      "bytes": 1530131
+      "sha256": "ce560eccd598ec6bedcc44901023d8d3375c2c9377e474d0e966d5bf9aae2015",
+      "bytes": 1566873
     },
     "manifest.webmanifest": {
       "sha256": "946ce111bce1866c403f3745846a62973ad578e33c7c1ac70974bd576496749f",
@@ -441,7 +441,7 @@
       "bytes": 50569
     },
     "sw.js": {
-      "sha256": "4588678c3bcdd71130d1600fbcd9204326219a3c563f8a9e1e36cc9e1c6c19e4",
+      "sha256": "99352a691e83b8dd86df8e14be762ae94a26aa36844835a4d7e7ef9963a6f0c0",
       "bytes": 8074
     },
     "v14.20-user-requested-fixes.css": {
@@ -456,5 +456,6 @@
       "sha256": "2ef4e79029de298d31c4059e1bb33535551a257f3e97a7ab0a7fc4cca144fe6e",
       "bytes": 2928
     }
-  }
+  },
+  "generatedAt": "2026-12-09T02:17:08.699Z"
 }

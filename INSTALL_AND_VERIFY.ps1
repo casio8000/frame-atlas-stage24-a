@@ -1,5 +1,5 @@
 param(
-    [string]$TargetDir = "D:\Liberal\Downloads\FRAME_ATLAS_v15_25_ADAPTIVE_REBUILD_20261208",
+    [string]$TargetDir = "D:\Liberal\Downloads\어사이드 프로젝트\FRAME_ATLAS_v15_25_WINDOWS_SYNC_20261208",
     [string]$ServerBaseUrl = "http://127.0.0.1:63325"
 )
 
@@ -7,19 +7,23 @@ $ErrorActionPreference = "Stop"
 $SourceDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 
 $SyncFiles = @(
-    @{ RelPath = "sw.js"; ExpectedSha = "ba6de6ef17f2e3d9349e788ae0bd4ddef84466128dad82a3d636460d6f954f37" },
+    @{ RelPath = "sw.js"; ExpectedSha = "99352a691e83b8dd86df8e14be762ae94a26aa36844835a4d7e7ef9963a6f0c0" },
     @{ RelPath = "shoot-case-library.html"; ExpectedSha = "6cf2910add50f23645a4bba8f96b7e200d95d3049cdc60d42bc0fe3dfe4f5024" },
-    @{ RelPath = "editorial-reference-gallery.html"; ExpectedSha = "e2db3eafab7f951d2c540e73c1e8e2beb6b0f3d7ea926fb9ab85b78dd4132f9f" },
+    @{ RelPath = "editorial-reference-gallery.html"; ExpectedSha = "1c73022cc8f753124616a08a778c77f80a8bc146bb2b9a1cf5ef772011c08964" },
     @{ RelPath = "PACKAGE_README.txt"; ExpectedSha = "2a8e429135ae64df5218e0d204c8d852ff892ee42b9c7654cf6987069090b18a" },
-    @{ RelPath = "places-200.js"; ExpectedSha = "b8d88c35cc413a580055add7db568f1051532c423cb758dc671ac0f4f9107eb0" },
-    @{ RelPath = "places-additions.js"; ExpectedSha = "86cf8bfe233225760e53ddaac29955ec0c670928418c1cd33e16c20f6f9d48da" },
-    @{ RelPath = "assets\image-library.js"; ExpectedSha = "b5ce4a9da6e58c248460ed12904bbeddd11985d41c37fb588a82813dcf4c01c7" }
+    @{ RelPath = "places-200.js"; ExpectedSha = "a680a5030a75169c85645bc1cde008ff8e1087530fa01f68db61be8b9a8b86ec" },
+    @{ RelPath = "places-additions.js"; ExpectedSha = "4477f50eca104a7a3f5e08acf22b08ebf117ed19805eb834649f2c3389d0edac" },
+    @{ RelPath = "assets\image-library.js"; ExpectedSha = "b5ce4a9da6e58c248460ed12904bbeddd11985d41c37fb588a82813dcf4c01c7" },
+    @{ RelPath = "assets\place-save-bridge.js"; ExpectedSha = "f89649ec2be9b0178917ee4472f5e98e481fb04e9d6df8cf9fe1309d24c30df0" },
+    @{ RelPath = "assets\rental-personal-refresh-v1.js"; ExpectedSha = "e9f7cd818c88b7a96f7e2fbb8245ef954648cb72b8abfa52d799ac0cf7c37c83" },
+    @{ RelPath = "DEPLOYMENT_BUILD.json"; ExpectedSha = "1e6e51bafe54bb1d2734380f66ab35a5d231f494fcd72bd69dc58c1f59afd7a7" },
+    @{ RelPath = "DEVICE_TEST_GUIDE.txt"; ExpectedSha = "66993595366bfeb6808ed379502670c1d896c1b2b7d16c51238870155b07419e" }
 )
 
 $Ui4Files = @(
-    @{ RelPath = "index.html"; ExpectedSha = "0a8dc034a71bc9c7f0ff9611e7927cc74cc688bef116d82f01514fab52a9a907" },
-    @{ RelPath = "assets\visual-place-search-engine.js"; ExpectedSha = "fecdf70e2b1bf0177228db4e9293e692f8b14f29f552b534024a1397a224d6a" },
-    @{ RelPath = "assets\visual-place-search.js"; ExpectedSha = "efc04f8d2b1dffa04ee286b585eb34f5a498bb447887a0b2d4d9e8dfca364e0f" },
+    @{ RelPath = "index.html"; ExpectedSha = "ce560eccd598ec6bedcc44901023d8d3375c2c9377e474d0e966d5bf9aae2015" },
+    @{ RelPath = "assets\visual-place-search-engine.js"; ExpectedSha = "fecdf70e2b1bf0177228db4e94293e692f8b14f29f552b534024a1397a224d6a" },
+    @{ RelPath = "assets\visual-place-search.js"; ExpectedSha = "1d8150300e4b8a2f872a8472ed422aef8152ff1cc8c68e6680826b0557f45189" },
     @{ RelPath = "assets\visual-place-search.css"; ExpectedSha = "4b5a48b4b2def7581311cf437f82c56b24cd520111d03b722da249d8f7022c10" }
 )
 
@@ -161,4 +165,68 @@ $SyncFiles | ForEach-Object {
 if (-not $Ui4Ok) {
     throw "WARNING: One or more ui4 files did not match expected SHA-256."
 }
-Write-Host "ALL 7 FILES INSTALLED & VERIFIED SUCCESSFULLY." -ForegroundColor Green
+
+Write-Host "`n=== [7/7] Extended Syntax, HTML, SW & Manifest Check ===" -ForegroundColor Cyan
+if (Get-Command node -ErrorAction SilentlyContinue) {
+    $nodeCheckScript = @'
+const fs = require("fs");
+const path = require("path");
+const vm = require("vm");
+const crypto = require("crypto");
+const { execFileSync } = require("child_process");
+const root = process.argv[1];
+
+// 1. JS syntax check on all .js files
+const jsFiles = [];
+(function walk(dir) {
+  for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, ent.name);
+    if (ent.isDirectory() && !ent.name.startsWith("_backup")) walk(full);
+    else if (ent.isFile() && ent.name.endsWith(".js")) jsFiles.push(full);
+  }
+})(root);
+for (const jf of jsFiles) execFileSync("node", ["--check", jf]);
+
+// 2. index.html inline script syntax check
+const idxHtml = fs.readFileSync(path.join(root, "index.html"), "utf8");
+const scriptRe = /<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/gi;
+let m, inlineCount = 0;
+while ((m = scriptRe.exec(idxHtml)) !== null) {
+  inlineCount++;
+  new vm.Script(m[1], { filename: `index.html#inline-${inlineCount}` });
+}
+
+// 3. HTML local static resource existence check
+for (const hf of ["index.html", "editorial-reference-gallery.html", "shoot-case-library.html"]) {
+  const hc = fs.readFileSync(path.join(root, hf), "utf8");
+  for (const rm of hc.matchAll(/<(?:script|link)\b[^>]+(?:src|href)=["']([^"']+)["']/gi)) {
+    const u = rm[1];
+    if (/^(?:https?:|data:|${)/i.test(u)) continue;
+    const rel = u.split("?")[0].split("#")[0];
+    if (rel && !fs.existsSync(path.join(root, rel))) throw new Error(`Missing HTML asset in ${hf}: ${rel}`);
+  }
+}
+
+// 4. sw.js SHELL & COHORT paths exist on disk
+const swCode = fs.readFileSync(path.join(root, "sw.js"), "utf8");
+for (const sm of swCode.matchAll(/"([^"]+\.(?:js|css|html|json|png|svg|ico|webp|woff2))"/g)) {
+  if (!fs.existsSync(path.join(root, sm[1]))) throw new Error(`Missing SW asset on disk: ${sm[1]}`);
+}
+
+// 5. MANIFEST_SHA256.json SHA-256 verification
+const man = JSON.parse(fs.readFileSync(path.join(root, "MANIFEST_SHA256.json"), "utf8"));
+for (const [rel, meta] of Object.entries(man.files || {})) {
+  const full = path.join(root, rel);
+  if (!fs.existsSync(full)) throw new Error(`Missing manifest file: ${rel}`);
+  const actual = crypto.createHash("sha256").update(fs.readFileSync(full)).digest("hex");
+  if (actual !== meta.sha256) throw new Error(`Manifest SHA-256 mismatch: ${rel}`);
+}
+console.log(`EXTENDED_OK: js=${jsFiles.length}, inline=${inlineCount}, manifest=${Object.keys(man.files || {}).length}`);
+'@
+    $extOut = node -e $nodeCheckScript "$TargetDir"
+    Write-Host "  [EXT OK] $extOut" -ForegroundColor Green
+} else {
+    Write-Host "  [SKIP] Node.js not installed; extended JS/HTML/SW/Manifest check skipped." -ForegroundColor Yellow
+}
+
+Write-Host "ALL FILES INSTALLED & VERIFIED SUCCESSFULLY." -ForegroundColor Green
