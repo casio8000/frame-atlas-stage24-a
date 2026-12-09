@@ -1,11 +1,11 @@
 {
   "build": "v15.25-adaptive-20261208",
-  "cacheKey": "fa3-v15-25-adaptive-address-20261209-rental-r02",
-  "status": "LOCAL_V1525_ADAPTIVE_REBUILD_READY_NOT_DEPLOYED_DEVICE_VALIDATION_PENDING",
+  "cacheKey": "fa3-v15-25-adaptive-address-20261209-rental-r03",
+  "status": "LOCAL_FOLLOWUP_PATCH_READY_GITHUB_PAGES_PUBLISHED_DEVICE_VALIDATION_PENDING",
   "programBuildId": "v15.25-adaptive-20261208",
-  "serviceWorkerCacheKey": "fa3-v15-25-adaptive-address-20261209-rental-r02",
+  "serviceWorkerCacheKey": "fa3-v15-25-adaptive-address-20261209-rental-r03",
   "version": "15.25-ADAPTIVE",
-  "buildDate": "2026-12-08",
+  "buildDate": "2026-12-09",
   "releaseName": "FRAME ATLAS v15.25 ADAPTIVE · Address Precision & Multi-point Access Refinement",
   "parentBuild": "v15.24-final-20261207-637-taxonomy",
   "baseLineage": "v15.16-20261207-integrated-r13 (GitHub casio8000/FRAME_ATLAS_STAGE2_TEST_20261207 main @ 87ba8519890c427af8f850df77f259bd8e1efe60)",
@@ -17,6 +17,17 @@
     "Linked 16 verified actual shoot photo cases (total 48/92 with actualShootImageAssets) reusing existing Asset IDs.",
     "Added R09 address research overlay, synchronized researched addresses/status/source evidence into the 637-place catalog, and surfaced distinct multipoint access records in place details.",
     "Corrected AYU Space official road/lot address; added Mureung Byeolyucheonji and VA Studio Hanam separate access addresses.",
-    "Unresolved, restricted and private places remain explicitly unpinned; area/facility references are not represented as verified filming entrances."
-  ]
+    "Unresolved, restricted and private places remain explicitly unpinned; area/facility references are not represented as verified filming entrances.",
+    "Follow-up r03 (2026-12-09): Fixed detail workflow toggleComparePlace -> toggleCompare, unified visual-place-search SW cache paths, hardened fallback rental save handler, unified Korean local calendar date calculations, and separated live GitHub Pages vs pending device validation metadata."
+  ],
+  "deploymentState": {
+    "liveSiteUrl": "https://casio8000.github.io/frame-atlas-stage24-a/",
+    "liveRepository": "casio8000/frame-atlas-stage24-a",
+    "liveSitePublished": true,
+    "localFollowupPackagePublished": false,
+    "deviceValidationStatus": {
+      "pcEdge": "PENDING",
+      "iphoneSafari": "PENDING"
+    }
+  }
 }
